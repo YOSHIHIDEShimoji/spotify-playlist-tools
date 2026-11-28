@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-27T23:52:14.815842+00:00",
+  "generated_at": "2026-11-28T22:20:17.087515+00:00",
   "totals": {
-    "artists": 1394,
-    "days": 2170,
+    "artists": 1405,
+    "days": 2171,
     "ms": 12440720283,
-    "plays": 66105,
+    "plays": 66157,
     "since": "2019-09-05",
-    "tracks": 4857
+    "tracks": 4878
   },
   "tracks": [
     {
       "artists": [
         "SPITZ"
       ],
-      "count": 654,
+      "count": 655,
       "first": "2023-05-19",
       "id": "3RauRsiIxUOQTS8h9sVWcP",
       "image": "https://i.scdn.co/image/ab67616d000048515992d6d168443e5a1b166b7b",
-      "last": "2026-11-27",
+      "last": "2026-11-28",
       "ms": 132558904,
       "name": "美しい鰭",
       "short": 76,
@@ -25,7 +25,7 @@
         "2023": 238,
         "2024": 309,
         "2025": 81,
-        "2026": 26
+        "2026": 27
       }
     },
     {
@@ -50,18 +50,18 @@
       "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
-      "count": 335,
+      "count": 337,
       "first": "2024-10-30",
       "id": "3tRgmNTaFYgtbt7XCy6Les",
       "image": "https://i.scdn.co/image/ab67616d000048517fc0a89cd15b03e603fb4016",
-      "last": "2026-11-17",
+      "last": "2026-11-28",
       "ms": 76809147,
       "name": "Same Blue",
       "short": 29,
       "years": {
         "2024": 81,
         "2025": 229,
-        "2026": 25
+        "2026": 27
       }
     },
     {
@@ -252,17 +252,17 @@
       "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
-      "count": 173,
+      "count": 174,
       "first": "2025-02-09",
       "id": "75fYFVXHzzwfc5yzFWlIlZ",
       "image": "https://i.scdn.co/image/ab67616d000048511ce13e03759fd585b8115476",
-      "last": "2026-11-17",
+      "last": "2026-11-28",
       "ms": 56035939,
       "name": "Laughter",
       "short": 25,
       "years": {
         "2025": 151,
-        "2026": 22
+        "2026": 23
       }
     },
     {
@@ -353,11 +353,11 @@
       "artists": [
         "SPITZ"
       ],
-      "count": 160,
+      "count": 161,
       "first": "2023-05-21",
       "id": "1ihCiJaXRl4f6Sy4LJov5z",
       "image": "https://i.scdn.co/image/ab67616d00004851ca6cb1176913264c1f402f68",
-      "last": "2026-11-27",
+      "last": "2026-11-28",
       "ms": 34458898,
       "name": "チェリー",
       "short": 121,
@@ -365,7 +365,7 @@
         "2023": 98,
         "2024": 37,
         "2025": 21,
-        "2026": 4
+        "2026": 5
       }
     },
     {
@@ -2130,6 +2130,23 @@
     },
     {
       "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "count": 101,
+      "first": "2025-01-30",
+      "id": "3ouZoixdw9pSbIq8aHDh3V",
+      "image": "https://i.scdn.co/image/ab67616d000048516a4326912dec0528b4a0eb83",
+      "last": "2026-11-28",
+      "ms": 27113254,
+      "name": "宿命",
+      "short": 31,
+      "years": {
+        "2025": 96,
+        "2026": 5
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 100,
@@ -2192,23 +2209,6 @@
         "2024": 7,
         "2025": 21,
         "2026": 18
-      }
-    },
-    {
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "count": 100,
-      "first": "2025-01-30",
-      "id": "3ouZoixdw9pSbIq8aHDh3V",
-      "image": "https://i.scdn.co/image/ab67616d000048516a4326912dec0528b4a0eb83",
-      "last": "2026-11-17",
-      "ms": 27113254,
-      "name": "宿命",
-      "short": 31,
-      "years": {
-        "2025": 96,
-        "2026": 4
       }
     },
     {
@@ -2591,6 +2591,24 @@
     },
     {
       "artists": [
+        "Novelbright"
+      ],
+      "count": 93,
+      "first": "2024-10-28",
+      "id": "3y3gIFisu61Qc3NtRE7a2r",
+      "image": "https://i.scdn.co/image/ab67616d0000485140781807ae18e93b50cd98e3",
+      "last": "2026-11-28",
+      "ms": 20324505,
+      "name": "アイビー",
+      "short": 12,
+      "years": {
+        "2024": 1,
+        "2025": 46,
+        "2026": 46
+      }
+    },
+    {
+      "artists": [
         "Alan Walker"
       ],
       "count": 92,
@@ -2632,24 +2650,6 @@
         "2024": 17,
         "2025": 7,
         "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "Novelbright"
-      ],
-      "count": 92,
-      "first": "2024-10-28",
-      "id": "3y3gIFisu61Qc3NtRE7a2r",
-      "image": "https://i.scdn.co/image/ab67616d0000485140781807ae18e93b50cd98e3",
-      "last": "2026-11-21",
-      "ms": 20324505,
-      "name": "アイビー",
-      "short": 12,
-      "years": {
-        "2024": 1,
-        "2025": 46,
-        "2026": 45
       }
     },
     {
@@ -2738,6 +2738,23 @@
         "2024": 23,
         "2025": 9,
         "2026": 9
+      }
+    },
+    {
+      "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "count": 91,
+      "first": "2025-02-09",
+      "id": "7sc873fPEG8xnU3r1CDDhI",
+      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
+      "last": "2026-11-28",
+      "ms": 27150396,
+      "name": "SOULSOUP",
+      "short": 13,
+      "years": {
+        "2025": 84,
+        "2026": 7
       }
     },
     {
@@ -2962,23 +2979,6 @@
         "2024": 7,
         "2025": 5,
         "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "count": 90,
-      "first": "2025-02-09",
-      "id": "7sc873fPEG8xnU3r1CDDhI",
-      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
-      "last": "2026-11-17",
-      "ms": 27150396,
-      "name": "SOULSOUP",
-      "short": 13,
-      "years": {
-        "2025": 84,
-        "2026": 6
       }
     },
     {
@@ -3593,6 +3593,23 @@
     },
     {
       "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "count": 85,
+      "first": "2025-02-09",
+      "id": "4bM39Z3rhnPdYrgpG9VuCb",
+      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
+      "last": "2026-11-28",
+      "ms": 28282258,
+      "name": "日常",
+      "short": 18,
+      "years": {
+        "2025": 78,
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 84,
@@ -3700,23 +3717,6 @@
         "2024": 18,
         "2025": 6,
         "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "count": 84,
-      "first": "2025-02-09",
-      "id": "4bM39Z3rhnPdYrgpG9VuCb",
-      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
-      "last": "2026-06-06",
-      "ms": 28282258,
-      "name": "日常",
-      "short": 18,
-      "years": {
-        "2025": 78,
-        "2026": 6
       }
     },
     {
@@ -4949,6 +4949,23 @@
     },
     {
       "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "count": 75,
+      "first": "2025-04-25",
+      "id": "4SmhIMQMZjjUQq7i2fWWz2",
+      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
+      "last": "2026-11-28",
+      "ms": 18084602,
+      "name": "キャッチボール",
+      "short": 14,
+      "years": {
+        "2025": 70,
+        "2026": 5
+      }
+    },
+    {
+      "artists": [
         "SPITZ"
       ],
       "count": 75,
@@ -5124,23 +5141,6 @@
         "2024": 18,
         "2025": 7,
         "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "count": 74,
-      "first": "2025-04-25",
-      "id": "4SmhIMQMZjjUQq7i2fWWz2",
-      "image": "https://i.scdn.co/image/ab67616d0000485176daf130b080f6ac6b2c4ad2",
-      "last": "2026-06-06",
-      "ms": 18084602,
-      "name": "キャッチボール",
-      "short": 14,
-      "years": {
-        "2025": 70,
-        "2026": 4
       }
     },
     {
@@ -6060,6 +6060,24 @@
     },
     {
       "artists": [
+        "Novelbright"
+      ],
+      "count": 68,
+      "first": "2024-10-28",
+      "id": "1VHL1PIkhDwWbFc65xHwOr",
+      "image": "https://i.scdn.co/image/ab67616d000048517b5dacdec4e8cc4ce9b93665",
+      "last": "2026-11-28",
+      "ms": 14208755,
+      "name": "愛とか恋とか",
+      "short": 10,
+      "years": {
+        "2024": 1,
+        "2025": 44,
+        "2026": 23
+      }
+    },
+    {
+      "artists": [
         "back number"
       ],
       "count": 68,
@@ -6206,6 +6224,23 @@
       "years": {
         "2025": 1,
         "2026": 66
+      }
+    },
+    {
+      "artists": [
+        "OFFICIAL HIGE DANDISM"
+      ],
+      "count": 67,
+      "first": "2025-02-09",
+      "id": "5D8UugGdM9n9hMsiminaZN",
+      "image": "https://i.scdn.co/image/ab67616d000048516a4326912dec0528b4a0eb83",
+      "last": "2026-11-28",
+      "ms": 15177513,
+      "name": "Stand By You",
+      "short": 20,
+      "years": {
+        "2025": 63,
+        "2026": 4
       }
     },
     {
@@ -6450,23 +6485,6 @@
     },
     {
       "artists": [
-        "OFFICIAL HIGE DANDISM"
-      ],
-      "count": 66,
-      "first": "2025-02-09",
-      "id": "5D8UugGdM9n9hMsiminaZN",
-      "image": "https://i.scdn.co/image/ab67616d000048516a4326912dec0528b4a0eb83",
-      "last": "2026-03-18",
-      "ms": 15177513,
-      "name": "Stand By You",
-      "short": 20,
-      "years": {
-        "2025": 63,
-        "2026": 3
-      }
-    },
-    {
-      "artists": [
         "Queen"
       ],
       "count": 66,
@@ -6678,24 +6696,6 @@
       "years": {
         "2025": 60,
         "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "Novelbright"
-      ],
-      "count": 65,
-      "first": "2024-10-28",
-      "id": "1VHL1PIkhDwWbFc65xHwOr",
-      "image": "https://i.scdn.co/image/ab67616d000048517b5dacdec4e8cc4ce9b93665",
-      "last": "2026-07-29",
-      "ms": 14208755,
-      "name": "愛とか恋とか",
-      "short": 10,
-      "years": {
-        "2024": 1,
-        "2025": 44,
-        "2026": 20
       }
     },
     {
@@ -8637,6 +8637,24 @@
     },
     {
       "artists": [
+        "Novelbright"
+      ],
+      "count": 55,
+      "first": "2024-10-28",
+      "id": "6sElEqOIGENWjpxGFeo5ct",
+      "image": "https://i.scdn.co/image/ab67616d00004851a15dc066cec020b5da991c34",
+      "last": "2026-11-28",
+      "ms": 15449514,
+      "name": "ツキミソウ",
+      "short": 11,
+      "years": {
+        "2024": 1,
+        "2025": 34,
+        "2026": 20
+      }
+    },
+    {
+      "artists": [
         "Mena Massoud"
       ],
       "count": 54,
@@ -9008,24 +9026,6 @@
       "years": {
         "2025": 29,
         "2026": 24
-      }
-    },
-    {
-      "artists": [
-        "Novelbright"
-      ],
-      "count": 53,
-      "first": "2024-10-28",
-      "id": "6sElEqOIGENWjpxGFeo5ct",
-      "image": "https://i.scdn.co/image/ab67616d00004851a15dc066cec020b5da991c34",
-      "last": "2026-10-21",
-      "ms": 15449514,
-      "name": "ツキミソウ",
-      "short": 11,
-      "years": {
-        "2024": 1,
-        "2025": 34,
-        "2026": 18
       }
     },
     {
@@ -9653,6 +9653,23 @@
     },
     {
       "artists": [
+        "Novelbright"
+      ],
+      "count": 49,
+      "first": "2025-10-07",
+      "id": "4CqQqMqOQKuvAUDyTDRvtv",
+      "image": "https://i.scdn.co/image/ab67616d000048514408da323f86176e8a65f4d8",
+      "last": "2026-11-28",
+      "ms": 12166787,
+      "name": "夢花火",
+      "short": 9,
+      "years": {
+        "2025": 35,
+        "2026": 14
+      }
+    },
+    {
+      "artists": [
         "MISIA"
       ],
       "count": 49,
@@ -9938,23 +9955,6 @@
         "2024": 5,
         "2025": 3,
         "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "Novelbright"
-      ],
-      "count": 48,
-      "first": "2025-10-07",
-      "id": "4CqQqMqOQKuvAUDyTDRvtv",
-      "image": "https://i.scdn.co/image/ab67616d000048514408da323f86176e8a65f4d8",
-      "last": "2026-06-06",
-      "ms": 12166787,
-      "name": "夢花火",
-      "short": 9,
-      "years": {
-        "2025": 35,
-        "2026": 13
       }
     },
     {
@@ -10984,6 +10984,25 @@
     },
     {
       "artists": [
+        "DISH//"
+      ],
+      "count": 44,
+      "first": "2022-06-08",
+      "id": "6sIx7Cn37DGEhjy9hBP8Gx",
+      "image": "https://i.scdn.co/image/ab67616d00004851ece6b6818c2b96a559508acc",
+      "last": "2026-11-28",
+      "ms": 11258259,
+      "name": "猫",
+      "short": 10,
+      "years": {
+        "2022": 1,
+        "2024": 1,
+        "2025": 41,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Benson Boone"
       ],
       "count": 43,
@@ -11253,24 +11272,6 @@
         "2023": 20,
         "2024": 15,
         "2025": 8
-      }
-    },
-    {
-      "artists": [
-        "DISH//"
-      ],
-      "count": 43,
-      "first": "2022-06-08",
-      "id": "6sIx7Cn37DGEhjy9hBP8Gx",
-      "image": "https://i.scdn.co/image/ab67616d00004851ece6b6818c2b96a559508acc",
-      "last": "2025-12-08",
-      "ms": 11258259,
-      "name": "猫",
-      "short": 10,
-      "years": {
-        "2022": 1,
-        "2024": 1,
-        "2025": 41
       }
     },
     {
@@ -14117,6 +14118,24 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 30,
+      "first": "2024-08-17",
+      "id": "2tpWsVSb9UEmDRxAl1zhX1",
+      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
+      "last": "2026-11-28",
+      "ms": 737492,
+      "name": "Counting Stars",
+      "short": 4,
+      "years": {
+        "2024": 1,
+        "2025": 1,
+        "2026": 28
+      }
+    },
+    {
+      "artists": [
         "Maroon 5"
       ],
       "count": 30,
@@ -14265,24 +14284,6 @@
         "2021": 1,
         "2024": 23,
         "2025": 6
-      }
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 29,
-      "first": "2024-08-17",
-      "id": "2tpWsVSb9UEmDRxAl1zhX1",
-      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
-      "last": "2026-11-27",
-      "ms": 737492,
-      "name": "Counting Stars",
-      "short": 4,
-      "years": {
-        "2024": 1,
-        "2025": 1,
-        "2026": 27
       }
     },
     {
@@ -14792,6 +14793,25 @@
     },
     {
       "artists": [
+        "SPITZ"
+      ],
+      "count": 27,
+      "first": "2023-05-22",
+      "id": "6o6XNRr7tosVpTk6Ijuzbf",
+      "image": "https://i.scdn.co/image/ab67616d00004851095b008d7230d557c5ed03a1",
+      "last": "2026-11-28",
+      "ms": 5454825,
+      "name": "魔法のコトバ",
+      "short": 6,
+      "years": {
+        "2023": 11,
+        "2024": 9,
+        "2025": 5,
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "Michael Jackson"
       ],
       "count": 26,
@@ -15078,25 +15098,6 @@
       "short": 19,
       "years": {
         "2026": 26
-      }
-    },
-    {
-      "artists": [
-        "SPITZ"
-      ],
-      "count": 26,
-      "first": "2023-05-22",
-      "id": "6o6XNRr7tosVpTk6Ijuzbf",
-      "image": "https://i.scdn.co/image/ab67616d00004851095b008d7230d557c5ed03a1",
-      "last": "2026-01-02",
-      "ms": 5454825,
-      "name": "魔法のコトバ",
-      "short": 6,
-      "years": {
-        "2023": 11,
-        "2024": 9,
-        "2025": 5,
-        "2026": 1
       }
     },
     {
@@ -16975,6 +16976,43 @@
     },
     {
       "artists": [
+        "Vaundy"
+      ],
+      "count": 20,
+      "first": "2024-04-18",
+      "id": "7dTW21YAJxnAOiUh7Rtu9S",
+      "image": "https://i.scdn.co/image/ab67616d00004851292ec8115884b7533905dd1a",
+      "last": "2026-11-28",
+      "ms": 3946911,
+      "name": "怪獣の花唄",
+      "short": 11,
+      "years": {
+        "2024": 2,
+        "2025": 17,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "SPITZ"
+      ],
+      "count": 20,
+      "first": "2023-05-22",
+      "id": "0zuUOXxNQuyGATqB1N6JdL",
+      "image": "https://i.scdn.co/image/ab67616d0000485143a4feca9399f68cc2ba1200",
+      "last": "2026-11-28",
+      "ms": 4486329,
+      "name": "渚",
+      "short": 7,
+      "years": {
+        "2023": 6,
+        "2024": 4,
+        "2025": 9,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Remioromen"
       ],
       "count": 20,
@@ -17332,6 +17370,25 @@
       ],
       "count": 19,
       "first": "2023-05-22",
+      "id": "29RAzfejW1O69okBQXibca",
+      "image": "https://i.scdn.co/image/ab67616d00004851352479ce21394b87166d748a",
+      "last": "2026-11-28",
+      "ms": 3280046,
+      "name": "優しいあの子",
+      "short": 4,
+      "years": {
+        "2023": 8,
+        "2024": 6,
+        "2025": 4,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "SPITZ"
+      ],
+      "count": 19,
+      "first": "2023-05-22",
       "id": "0C19jby6yMaodx3PGW2tut",
       "image": "https://i.scdn.co/image/ab67616d0000485143a4feca9399f68cc2ba1200",
       "last": "2026-03-20",
@@ -17343,41 +17400,6 @@
         "2024": 6,
         "2025": 4,
         "2026": 3
-      }
-    },
-    {
-      "artists": [
-        "Vaundy"
-      ],
-      "count": 19,
-      "first": "2024-04-18",
-      "id": "7dTW21YAJxnAOiUh7Rtu9S",
-      "image": "https://i.scdn.co/image/ab67616d00004851292ec8115884b7533905dd1a",
-      "last": "2025-11-30",
-      "ms": 3946911,
-      "name": "怪獣の花唄",
-      "short": 11,
-      "years": {
-        "2024": 2,
-        "2025": 17
-      }
-    },
-    {
-      "artists": [
-        "SPITZ"
-      ],
-      "count": 19,
-      "first": "2023-05-22",
-      "id": "0zuUOXxNQuyGATqB1N6JdL",
-      "image": "https://i.scdn.co/image/ab67616d0000485143a4feca9399f68cc2ba1200",
-      "last": "2025-12-07",
-      "ms": 4486329,
-      "name": "渚",
-      "short": 7,
-      "years": {
-        "2023": 6,
-        "2024": 4,
-        "2025": 9
       }
     },
     {
@@ -17798,24 +17820,6 @@
     },
     {
       "artists": [
-        "SPITZ"
-      ],
-      "count": 18,
-      "first": "2023-05-22",
-      "id": "29RAzfejW1O69okBQXibca",
-      "image": "https://i.scdn.co/image/ab67616d00004851352479ce21394b87166d748a",
-      "last": "2025-07-22",
-      "ms": 3280046,
-      "name": "優しいあの子",
-      "short": 4,
-      "years": {
-        "2023": 8,
-        "2024": 6,
-        "2025": 4
-      }
-    },
-    {
-      "artists": [
         "wacci"
       ],
       "count": 18,
@@ -17878,6 +17882,23 @@
       "years": {
         "2025": 17,
         "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "SUDA MASAKI"
+      ],
+      "count": 18,
+      "first": "2025-04-18",
+      "id": "7eqjbcOZTgZbV0lX2ghtfV",
+      "image": "https://i.scdn.co/image/ab67616d00004851be499b0904a892ae4cc92d6c",
+      "last": "2026-11-28",
+      "ms": 4120913,
+      "name": "虹",
+      "short": 5,
+      "years": {
+        "2025": 13,
+        "2026": 5
       }
     },
     {
@@ -18362,6 +18383,23 @@
     },
     {
       "artists": [
+        "FUNKY MONKEY BABYS"
+      ],
+      "count": 17,
+      "first": "2025-08-06",
+      "id": "5Ba7niwvjbRuXThSLgef3U",
+      "image": "https://i.scdn.co/image/ab67616d0000485150f066c221e326edbfb852f0",
+      "last": "2026-11-28",
+      "ms": 4228441,
+      "name": "あとひとつ",
+      "short": 4,
+      "years": {
+        "2025": 14,
+        "2026": 3
+      }
+    },
+    {
+      "artists": [
         "SUDA MASAKI"
       ],
       "count": 17,
@@ -18430,6 +18468,24 @@
     },
     {
       "artists": [
+        "BEGIN"
+      ],
+      "count": 17,
+      "first": "2024-09-07",
+      "id": "41nBBliSNmH1Qv9HSjHF9l",
+      "image": "https://i.scdn.co/image/ab67616d000048516a04f13a53429e1e929948bd",
+      "last": "2026-11-27",
+      "ms": 4840657,
+      "name": "島人ぬ宝",
+      "short": 5,
+      "years": {
+        "2024": 1,
+        "2025": 15,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Fujifabric"
       ],
       "count": 17,
@@ -18443,23 +18499,6 @@
       "years": {
         "2025": 15,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "SUDA MASAKI"
-      ],
-      "count": 17,
-      "first": "2025-04-18",
-      "id": "7eqjbcOZTgZbV0lX2ghtfV",
-      "image": "https://i.scdn.co/image/ab67616d00004851be499b0904a892ae4cc92d6c",
-      "last": "2026-07-29",
-      "ms": 4120913,
-      "name": "虹",
-      "short": 5,
-      "years": {
-        "2025": 13,
-        "2026": 4
       }
     },
     {
@@ -19180,23 +19219,6 @@
     },
     {
       "artists": [
-        "FUNKY MONKEY BABYS"
-      ],
-      "count": 16,
-      "first": "2025-08-06",
-      "id": "5Ba7niwvjbRuXThSLgef3U",
-      "image": "https://i.scdn.co/image/ab67616d0000485150f066c221e326edbfb852f0",
-      "last": "2026-07-29",
-      "ms": 4228441,
-      "name": "あとひとつ",
-      "short": 4,
-      "years": {
-        "2025": 14,
-        "2026": 2
-      }
-    },
-    {
-      "artists": [
         "Aimyon"
       ],
       "count": 16,
@@ -19243,23 +19265,6 @@
       "years": {
         "2023": 2,
         "2025": 14
-      }
-    },
-    {
-      "artists": [
-        "BEGIN"
-      ],
-      "count": 16,
-      "first": "2024-09-07",
-      "id": "41nBBliSNmH1Qv9HSjHF9l",
-      "image": "https://i.scdn.co/image/ab67616d000048516a04f13a53429e1e929948bd",
-      "last": "2025-12-07",
-      "ms": 4840657,
-      "name": "島人ぬ宝",
-      "short": 5,
-      "years": {
-        "2024": 1,
-        "2025": 15
       }
     },
     {
@@ -19747,6 +19752,25 @@
     },
     {
       "artists": [
+        "SPITZ"
+      ],
+      "count": 15,
+      "first": "2023-05-22",
+      "id": "4fStJe5NoiYgkR8WUMtuwS",
+      "image": "https://i.scdn.co/image/ab67616d00004851ecaa139c5cc7c0bf0be30860",
+      "last": "2026-11-28",
+      "ms": 2415752,
+      "name": "猫ちぐら",
+      "short": 1,
+      "years": {
+        "2023": 5,
+        "2024": 4,
+        "2025": 4,
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "John Lennon"
       ],
       "count": 14,
@@ -20136,6 +20160,23 @@
     },
     {
       "artists": [
+        "YUI"
+      ],
+      "count": 14,
+      "first": "2025-08-29",
+      "id": "61GOrlx22o2KLrGhqaC5bY",
+      "image": "https://i.scdn.co/image/ab67616d00004851221ed77da599422ffc55fe3e",
+      "last": "2026-11-28",
+      "ms": 2284623,
+      "name": "SUMMER SONG",
+      "short": 2,
+      "years": {
+        "2025": 10,
+        "2026": 4
+      }
+    },
+    {
+      "artists": [
         "keshi"
       ],
       "count": 14,
@@ -20233,25 +20274,6 @@
       "years": {
         "2022": 4,
         "2023": 10
-      }
-    },
-    {
-      "artists": [
-        "SPITZ"
-      ],
-      "count": 14,
-      "first": "2023-05-22",
-      "id": "4fStJe5NoiYgkR8WUMtuwS",
-      "image": "https://i.scdn.co/image/ab67616d00004851ecaa139c5cc7c0bf0be30860",
-      "last": "2026-03-18",
-      "ms": 2415752,
-      "name": "猫ちぐら",
-      "short": 1,
-      "years": {
-        "2023": 5,
-        "2024": 4,
-        "2025": 4,
-        "2026": 1
       }
     },
     {
@@ -20576,23 +20598,6 @@
       "short": 1,
       "years": {
         "2026": 13
-      }
-    },
-    {
-      "artists": [
-        "YUI"
-      ],
-      "count": 13,
-      "first": "2025-08-29",
-      "id": "61GOrlx22o2KLrGhqaC5bY",
-      "image": "https://i.scdn.co/image/ab67616d00004851221ed77da599422ffc55fe3e",
-      "last": "2026-07-29",
-      "ms": 2284623,
-      "name": "SUMMER SONG",
-      "short": 2,
-      "years": {
-        "2025": 10,
-        "2026": 3
       }
     },
     {
@@ -30672,6 +30677,23 @@
     },
     {
       "artists": [
+        "Takako Matsu"
+      ],
+      "count": 4,
+      "first": "2022-06-08",
+      "id": "5Px6UA0dmCRZeScW9HZ5re",
+      "image": "https://i.scdn.co/image/ab67616d000048515009aaca1de04a81df0af4b3",
+      "last": "2026-11-28",
+      "ms": 438423,
+      "name": "Let It Go - Japanese Version",
+      "short": 1,
+      "years": {
+        "2022": 1,
+        "2026": 3
+      }
+    },
+    {
+      "artists": [
         "Robin Hustin"
       ],
       "count": 4,
@@ -33956,23 +33978,6 @@
     },
     {
       "artists": [
-        "Takako Matsu"
-      ],
-      "count": 3,
-      "first": "2022-06-08",
-      "id": "5Px6UA0dmCRZeScW9HZ5re",
-      "image": "https://i.scdn.co/image/ab67616d000048515009aaca1de04a81df0af4b3",
-      "last": "2026-07-29",
-      "ms": 438423,
-      "name": "Let It Go - Japanese Version",
-      "short": 1,
-      "years": {
-        "2022": 1,
-        "2026": 2
-      }
-    },
-    {
-      "artists": [
         "Dua Lipa"
       ],
       "count": 3,
@@ -37029,6 +37034,21 @@
       "years": {
         "2019": 1,
         "2020": 1
+      }
+    },
+    {
+      "artists": [
+        "平井 大"
+      ],
+      "count": 2,
+      "first": "2026-11-27",
+      "id": "lastfm:beautiful|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "Beautiful",
+      "years": {
+        "2026": 2
       }
     },
     {
@@ -45303,6 +45323,21 @@
     },
     {
       "artists": [
+        "MISIA"
+      ],
+      "count": 2,
+      "first": "2026-11-27",
+      "id": "4LRBXXClbsNmlT99hXeWdi",
+      "image": "https://i.scdn.co/image/ab67616d000048510b4dc373fb0a2caf7bffb901",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "アイノカタチ",
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "back number"
       ],
       "count": 2,
@@ -47768,6 +47803,21 @@
     },
     {
       "artists": [
+        "Will Smith"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:arabiannights2019|willsmith",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "Arabian Nights (2019)",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "BLUE STEEL"
       ],
       "count": 1,
@@ -48319,6 +48369,21 @@
     },
     {
       "artists": [
+        "Hana"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:badgirl|hana",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/11a0b7094ac2372bd4ccf94da90e92e2.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "Bad Girl",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Imagine Dragons"
       ],
       "count": 1,
@@ -48541,21 +48606,6 @@
       "name": "Beautiful",
       "years": {
         "2024": 1
-      }
-    },
-    {
-      "artists": [
-        "平井 大"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "lastfm:beautiful|平井大",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "Beautiful",
-      "years": {
-        "2026": 1
       }
     },
     {
@@ -49312,6 +49362,21 @@
       "name": "Broken Arrows",
       "years": {
         "2023": 1
+      }
+    },
+    {
+      "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:buddy|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1ced59e1b4272b33f8027d8f0de7e4d3.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "Buddy",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -52827,21 +52892,6 @@
     },
     {
       "artists": [
-        "MISIA"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "lastfm:everything|misia",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/79d8df93875561a690ca258ccd515968.jpg",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "Everything",
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "Cascada"
       ],
       "count": 1,
@@ -53696,6 +53746,21 @@
     },
     {
       "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:forthefuture|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9a93003719b682abbd4ef8dae9526215.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "For The Future",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Albert Hammond"
       ],
       "count": 1,
@@ -53954,6 +54019,21 @@
       "name": "Fried Beans",
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "artists": [
+        "山寺宏一"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:friendlikemejapaneseversion|山寺宏一",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "Friend Like Me - Japanese Version",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -60082,8 +60162,8 @@
       ],
       "count": 1,
       "first": "2026-11-27",
-      "id": "3nFxkwyRpr4xYBR9Z0ywjo",
-      "image": "https://i.scdn.co/image/ab67616d00004851e27617e66ce7f788b0be8282",
+      "id": "lastfm:mirrormirror|hiraidai",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "last": "2026-11-27",
       "ms": 0,
       "name": "MIRROR MIRROR",
@@ -61560,6 +61640,21 @@
       "name": "My Way",
       "years": {
         "2021": 1
+      }
+    },
+    {
+      "artists": [
+        "Def Tech"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:myway|deftech",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9b50697b4c37fcfead22e34c11697876.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "My Way",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -64074,21 +64169,6 @@
     },
     {
       "artists": [
-        "HIRAIDAI"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "3gHafa1e1SYNX5GFS7Mlnb",
-      "image": "https://i.scdn.co/image/ab67616d00004851933e7b71adc48fcecd6c252a",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "Promise",
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "ONE OK ROCK"
       ],
       "count": 1,
@@ -64268,6 +64348,21 @@
       "short": 1,
       "years": {
         "2025": 1
+      }
+    },
+    {
+      "artists": [
+        "CORTIS"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:redred|cortis",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3cc6b2deca78facc9adb6ba023ee7543.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "REDRED",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -65061,6 +65156,21 @@
       "name": "S.T.A.Y.",
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "artists": [
+        "加藤ミリヤ"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:sayonaraベイベー|加藤ミリヤ",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cfc420ed9f044fa1a3c23b6e63d8b2af.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "SAYONARAベイベー",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -72955,6 +73065,21 @@
     },
     {
       "artists": [
+        "ダイアモンド☆ユカイ"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:youvegotafriendinmejapaneseversion|ダイアモンドユカイ",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "You've Got a Friend in Me - Japanese Version",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "The Righteous Brothers"
       ],
       "count": 1,
@@ -74509,6 +74634,21 @@
     },
     {
       "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:あなた|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "あなた",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Seiko Matsuda"
       ],
       "count": 1,
@@ -74678,6 +74818,21 @@
     },
     {
       "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:かけがえのないもの|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "かけがえのないもの",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Kenshi Yonezu"
       ],
       "count": 1,
@@ -74720,6 +74875,21 @@
       "short": 1,
       "years": {
         "2025": 1
+      }
+    },
+    {
+      "artists": [
+        "ケツメイシ"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:さくら|ケツメイシ",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/13e73cb1a7b233cdb735a877ea805189.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "さくら",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -75408,21 +75578,6 @@
       "short": 1,
       "years": {
         "2022": 1
-      }
-    },
-    {
-      "artists": [
-        "MISIA"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "lastfm:アイノカタチ|misia",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eca83fd562973ab37eefb092e2e8d39f.jpg",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "アイノカタチ",
-      "years": {
-        "2026": 1
       }
     },
     {
@@ -76126,6 +76281,21 @@
     },
     {
       "artists": [
+        "Da-iCE"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:ノンフィクションズ|daice",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1ad4d6848f08e7447428887123ff0018.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "ノンフィクションズ",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "CHANMINA"
       ],
       "count": 1,
@@ -76341,6 +76511,21 @@
     },
     {
       "artists": [
+        "EXILE ATSUSHI"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:フォトグラフfeat東京スカパラダイスオーケストラホーンセクション|exileatsushi",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "フォトグラフ - feat. 東京スカパラダイスオーケストラ ホーンセクション",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "FRUITS ZIPPER"
       ],
       "count": 1,
@@ -76444,6 +76629,21 @@
       "short": 1,
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "artists": [
+        "SixTONES"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:マイオンリー|sixtones",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7b56eba73fd99c02865c65de3b260904.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "マイオンリー",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -76726,6 +76926,21 @@
     },
     {
       "artists": [
+        "Little Glee Monster"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:世界はあなたに笑いかけている|littlegleemonster",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d5cf3281a4d5d0021835207ad862d29c.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "世界はあなたに笑いかけている",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Yumi Arai"
       ],
       "count": 1,
@@ -76825,6 +77040,21 @@
       "last": "2026-07-29",
       "ms": 0,
       "name": "倍倍FIGHT!",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:僕が君に出来ること|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/276a1dd5bb10c03d7e626bbe8a939a7b.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "僕が君に出来ること",
       "years": {
         "2026": 1
       }
@@ -77395,21 +77625,6 @@
     },
     {
       "artists": [
-        "BEGIN"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "5WgCHXvD4eJbDuIKDLMLFm",
-      "image": "https://i.scdn.co/image/ab67616d000048516f64b1e531f569121c017a20",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "島人ぬ宝",
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "Hibari Misora"
       ],
       "count": 1,
@@ -77610,6 +77825,21 @@
     },
     {
       "artists": [
+        "優里"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:恋人じゃなくなった日|優里",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cc0f682aa9c248c53e6f3ff7ea6424c3.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "恋人じゃなくなった日",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Misato Watanabe"
       ],
       "count": 1,
@@ -77683,6 +77913,21 @@
       "name": "情熱大陸 - Etupirka 〜Best Acoustic〜",
       "years": {
         "2020": 1
+      }
+    },
+    {
+      "artists": [
+        "櫻坂46"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:愛mustbe|櫻坂46",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d01e2ed6c6f5e7f0d844da0b01e865fe.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "愛MUST BE",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -77977,6 +78222,21 @@
     },
     {
       "artists": [
+        "SEKAI NO OWARI"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:最高到達点|sekainoowari",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c211fbdb69e08bba3c0a91a4b6e638e5.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "最高到達点",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Sheena Ringo"
       ],
       "count": 1,
@@ -78004,6 +78264,21 @@
       "name": "東京フラッシュ",
       "years": {
         "2025": 1
+      }
+    },
+    {
+      "artists": [
+        "平井 大"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:栄光の扉|平井大",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "栄光の扉",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -78375,6 +78650,21 @@
     },
     {
       "artists": [
+        "福山雅治"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:甲子園|福山雅治",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dc4d8211e3817585bb72ad8f9967008f.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "甲子園",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
       "count": 1,
@@ -78402,6 +78692,21 @@
       "short": 1,
       "years": {
         "2020": 1
+      }
+    },
+    {
+      "artists": [
+        "猿岩石"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:白い雲のように|猿岩石",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/37c1def887dd49c0e86274ff0f9494af.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "白い雲のように",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -78755,6 +79060,21 @@
       "short": 1,
       "years": {
         "2022": 1
+      }
+    },
+    {
+      "artists": [
+        "櫻坂46"
+      ],
+      "count": 1,
+      "first": "2026-11-28",
+      "id": "lastfm:自称バレエダンサー|櫻坂46",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d01e2ed6c6f5e7f0d844da0b01e865fe.jpg",
+      "last": "2026-11-28",
+      "ms": 0,
+      "name": "自称バレエダンサー",
+      "years": {
+        "2026": 1
       }
     },
     {

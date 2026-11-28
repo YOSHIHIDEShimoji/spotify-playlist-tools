@@ -4,7 +4,7 @@
       "artists": [
         "SPITZ"
       ],
-      "count": 654,
+      "count": 655,
       "name": "美しい鰭",
       "track_id": "3RauRsiIxUOQTS8h9sVWcP"
     },
@@ -20,7 +20,7 @@
       "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
-      "count": 335,
+      "count": 337,
       "name": "Same Blue",
       "track_id": "3tRgmNTaFYgtbt7XCy6Les"
     },
@@ -100,7 +100,7 @@
       "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
-      "count": 173,
+      "count": 174,
       "name": "Laughter",
       "track_id": "75fYFVXHzzwfc5yzFWlIlZ"
     },
@@ -138,19 +138,19 @@
     },
     {
       "artists": [
+        "SPITZ"
+      ],
+      "count": 161,
+      "name": "チェリー",
+      "track_id": "1ihCiJaXRl4f6Sy4LJov5z"
+    },
+    {
+      "artists": [
         "back number"
       ],
       "count": 160,
       "name": "幸せ",
       "track_id": "0z2QJ0vsRV7xT5iIDRhFAT"
-    },
-    {
-      "artists": [
-        "SPITZ"
-      ],
-      "count": 160,
-      "name": "チェリー",
-      "track_id": "1ihCiJaXRl4f6Sy4LJov5z"
     },
     {
       "artists": [
@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-11-27T23:51:10.835143+00:00",
+  "generated_at": "2026-11-28T22:19:17.944957+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,10 +813,10 @@
       5000,
       10000
     ],
-    "total": 66105
+    "total": 66157
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 5,
+  "streak": 6,
   "weekly_top": [
     {
       "artists": [
@@ -904,9 +904,27 @@
         "OneRepublic"
       ],
       "count": 3,
+      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
+      "name": "Counting Stars",
+      "track_id": "2tpWsVSb9UEmDRxAl1zhX1"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 3,
       "image": "https://i.scdn.co/image/ab67616d00004851780c99d2c7307e9525efa03d",
       "name": "Wherever I Go",
       "track_id": "46jLy47W8rkf8rEX04gMKB"
+    },
+    {
+      "artists": [
+        "Novelbright"
+      ],
+      "count": 3,
+      "image": "https://i.scdn.co/image/ab67616d000048517b5dacdec4e8cc4ce9b93665",
+      "name": "愛とか恋とか",
+      "track_id": "1VHL1PIkhDwWbFc65xHwOr"
     },
     {
       "artists": [
@@ -979,15 +997,6 @@
       "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
       "name": "Feel Again - With Heartbeats",
       "track_id": "1nE1VjP943pIuFdNWcLgYM"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
-      "name": "Counting Stars",
-      "track_id": "2tpWsVSb9UEmDRxAl1zhX1"
     },
     {
       "artists": [
@@ -1108,12 +1117,39 @@
     },
     {
       "artists": [
+        "スピッツ"
+      ],
+      "count": 2,
+      "image": "https://i.scdn.co/image/ab67616d000048515992d6d168443e5a1b166b7b",
+      "name": "美しい鰭",
+      "track_id": "3RauRsiIxUOQTS8h9sVWcP"
+    },
+    {
+      "artists": [
         "平井 大"
       ],
       "count": 2,
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "name": "名残花",
       "track_id": "lastfm:名残花|平井大"
+    },
+    {
+      "artists": [
+        "平井 大"
+      ],
+      "count": 2,
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "name": "Beautiful",
+      "track_id": "lastfm:beautiful|平井大"
+    },
+    {
+      "artists": [
+        "スピッツ"
+      ],
+      "count": 2,
+      "image": "https://i.scdn.co/image/ab67616d00004851ca6cb1176913264c1f402f68",
+      "name": "チェリー",
+      "track_id": "1ihCiJaXRl4f6Sy4LJov5z"
     },
     {
       "artists": [
@@ -1132,6 +1168,33 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "name": "It don't matter with Donavon Frankenreiter",
       "track_id": "lastfm:itdontmatterwithdonavonfrankenreiter|hiraidai"
+    },
+    {
+      "artists": [
+        "MISIA"
+      ],
+      "count": 2,
+      "image": "https://i.scdn.co/image/ab67616d000048510b4dc373fb0a2caf7bffb901",
+      "name": "アイノカタチ",
+      "track_id": "4LRBXXClbsNmlT99hXeWdi"
+    },
+    {
+      "artists": [
+        "Official髭男dism"
+      ],
+      "count": 2,
+      "image": "https://i.scdn.co/image/ab67616d000048517fc0a89cd15b03e603fb4016",
+      "name": "Same Blue",
+      "track_id": "3tRgmNTaFYgtbt7XCy6Les"
+    },
+    {
+      "artists": [
+        "Novelbright"
+      ],
+      "count": 2,
+      "image": "https://i.scdn.co/image/ab67616d00004851a15dc066cec020b5da991c34",
+      "name": "ツキミソウ",
+      "track_id": "6sElEqOIGENWjpxGFeo5ct"
     },
     {
       "artists": [
@@ -1204,69 +1267,6 @@
       "image": "https://i.scdn.co/image/ab67616d0000485152b3e59e8b87676f666ddd89",
       "name": "Don't Wanna Know (feat. Kendrick Lamar)",
       "track_id": "2nj8GB0PY5sbHjEXoWH4UR"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485186a8ab515de4b7aef28cd631",
-      "name": "Memories",
-      "track_id": "4cktbXiXOapiLBMprHFErI"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485186a8ab515de4b7aef28cd631",
-      "name": "Beautiful Mistakes (feat. Megan Thee Stallion)",
-      "track_id": "5zFglKYiknIxks8geR8rcL"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "name": "Apologize",
-      "track_id": "1NrJYpdAi7uosDRPmSYrsG"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "name": "All Fall Down",
-      "track_id": "1zjJg21AG4sXU9wzbQnQiQ"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "name": "Prodigal",
-      "track_id": "5rvS6QdcKCXXLGq4YpinQe"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "name": "All We Are",
-      "track_id": "1Jx69b09LKTuBQxkEiFfVX"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "name": "Come Home",
-      "track_id": "0bJfgUyjfPJYqRgUxb12Eh"
     }
   ]
 }
