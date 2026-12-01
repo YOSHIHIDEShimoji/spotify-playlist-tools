@@ -41,7 +41,7 @@
       "month": "2026-10"
     },
     {
-      "count": 1295,
+      "count": 1380,
       "month": "2026-11"
     }
   ],
@@ -51,14 +51,14 @@
     "dow": 6,
     "hour": 17
   },
-  "plays": 14594,
+  "plays": 14679,
   "top_artists": [
     {
       "count": 1755,
       "name": "OneRepublic"
     },
     {
-      "count": 1140,
+      "count": 1222,
       "name": "The Beatles"
     },
     {
@@ -78,7 +78,7 @@
       "name": "ワンリパブリック"
     },
     {
-      "count": 379,
+      "count": 382,
       "name": "ザ・ビートルズ"
     },
     {
@@ -233,19 +233,19 @@
     },
     {
       "artists": [
-        "Maroon 5"
-      ],
-      "count": 58,
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
-    },
-    {
-      "artists": [
         "Kygo"
       ],
       "count": 57,
       "name": "Lose Somebody",
       "track_id": "1sgDyuLooyvEML4oHspNza"
+    },
+    {
+      "artists": [
+        "Maroon 5"
+      ],
+      "count": 57,
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
     },
     {
       "artists": [
