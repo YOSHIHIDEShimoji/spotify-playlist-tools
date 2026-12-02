@@ -43,22 +43,26 @@
     {
       "count": 1380,
       "month": "2026-11"
+    },
+    {
+      "count": 14,
+      "month": "2026-12"
     }
   ],
   "ms": 1987489094,
-  "new_tracks": 1158,
+  "new_tracks": 1159,
   "peak": {
     "dow": 6,
     "hour": 17
   },
-  "plays": 14679,
+  "plays": 14693,
   "top_artists": [
     {
       "count": 1755,
       "name": "OneRepublic"
     },
     {
-      "count": 1222,
+      "count": 1233,
       "name": "The Beatles"
     },
     {
@@ -209,6 +213,14 @@
     },
     {
       "artists": [
+        "YUNGBLUD"
+      ],
+      "count": 59,
+      "name": "Abyss - from Kaiju No. 8",
+      "track_id": "2kLWSmKHhfUBepkIA9oNe5"
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 59,
@@ -222,14 +234,6 @@
       "count": 58,
       "name": "Nobody - from Kaiju No. 8",
       "track_id": "47N81NMkB488fuOwOC3Oip"
-    },
-    {
-      "artists": [
-        "YUNGBLUD"
-      ],
-      "count": 58,
-      "name": "Abyss - from Kaiju No. 8",
-      "track_id": "2kLWSmKHhfUBepkIA9oNe5"
     },
     {
       "artists": [

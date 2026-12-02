@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T06:20:06.123781+00:00",
+  "generated_at": "2026-12-02T13:26:08.084320+00:00",
   "totals": {
     "artists": 1405,
-    "days": 2173,
+    "days": 2175,
     "ms": 12440720283,
-    "plays": 66361,
+    "plays": 66375,
     "since": "2019-09-05",
-    "tracks": 4878
+    "tracks": 4879
   },
   "tracks": [
     {
@@ -188,6 +188,23 @@
     },
     {
       "artists": [
+        "YUNGBLUD"
+      ],
+      "count": 178,
+      "first": "2025-08-22",
+      "id": "2kLWSmKHhfUBepkIA9oNe5",
+      "image": "https://i.scdn.co/image/ab67616d0000485119eb8cff3ed753683309e485",
+      "last": "2026-12-01",
+      "ms": 19676776,
+      "name": "Abyss - from Kaiju No. 8",
+      "short": 13,
+      "years": {
+        "2025": 119,
+        "2026": 59
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 178,
@@ -207,23 +224,6 @@
         "2024": 29,
         "2025": 10,
         "2026": 11
-      }
-    },
-    {
-      "artists": [
-        "YUNGBLUD"
-      ],
-      "count": 177,
-      "first": "2025-08-22",
-      "id": "2kLWSmKHhfUBepkIA9oNe5",
-      "image": "https://i.scdn.co/image/ab67616d0000485119eb8cff3ed753683309e485",
-      "last": "2026-11-29",
-      "ms": 19676776,
-      "name": "Abyss - from Kaiju No. 8",
-      "short": 13,
-      "years": {
-        "2025": 119,
-        "2026": 58
       }
     },
     {
@@ -754,6 +754,29 @@
         "The Beatles"
       ],
       "count": 132,
+      "first": "2019-09-07",
+      "id": "3KfbEIOC7YIv90FIfNSZpo",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 18032190,
+      "name": "In My Life - Remastered 2009",
+      "short": 39,
+      "years": {
+        "2019": 22,
+        "2020": 40,
+        "2021": 21,
+        "2022": 5,
+        "2023": 6,
+        "2024": 18,
+        "2025": 10,
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 132,
       "first": "2019-09-06",
       "id": "4LLBKnNCrSRrSjSTuiwjE9",
       "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
@@ -768,29 +791,6 @@
         "2022": 6,
         "2023": 8,
         "2024": 24,
-        "2025": 10,
-        "2026": 9
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 131,
-      "first": "2019-09-07",
-      "id": "3KfbEIOC7YIv90FIfNSZpo",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 18032190,
-      "name": "In My Life - Remastered 2009",
-      "short": 39,
-      "years": {
-        "2019": 22,
-        "2020": 40,
-        "2021": 21,
-        "2022": 5,
-        "2023": 6,
-        "2024": 18,
         "2025": 10,
         "2026": 9
       }
@@ -2723,6 +2723,52 @@
     },
     {
       "artists": [
+        "The Beatles"
+      ],
+      "count": 92,
+      "first": "2019-09-06",
+      "id": "6tQvjqDIK9GXWIC6mejms8",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 12909965,
+      "name": "Girl - Remastered 2009",
+      "short": 27,
+      "years": {
+        "2019": 9,
+        "2020": 30,
+        "2021": 19,
+        "2022": 5,
+        "2023": 4,
+        "2024": 11,
+        "2025": 5,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 92,
+      "first": "2019-09-07",
+      "id": "5E3BVY66TEDexFutOO5GeS",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 12411897,
+      "name": "I'm Looking Through You - Remastered 2009",
+      "short": 29,
+      "years": {
+        "2019": 4,
+        "2020": 31,
+        "2021": 18,
+        "2022": 4,
+        "2023": 4,
+        "2024": 13,
+        "2025": 7,
+        "2026": 11
+      }
+    },
+    {
+      "artists": [
         "John Williams"
       ],
       "count": 91,
@@ -2741,52 +2787,6 @@
         "2024": 6,
         "2025": 5,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 91,
-      "first": "2019-09-06",
-      "id": "6tQvjqDIK9GXWIC6mejms8",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 12909965,
-      "name": "Girl - Remastered 2009",
-      "short": 27,
-      "years": {
-        "2019": 9,
-        "2020": 30,
-        "2021": 19,
-        "2022": 5,
-        "2023": 4,
-        "2024": 11,
-        "2025": 5,
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 91,
-      "first": "2019-09-07",
-      "id": "5E3BVY66TEDexFutOO5GeS",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 12411897,
-      "name": "I'm Looking Through You - Remastered 2009",
-      "short": 29,
-      "years": {
-        "2019": 4,
-        "2020": 31,
-        "2021": 18,
-        "2022": 4,
-        "2023": 4,
-        "2024": 13,
-        "2025": 7,
-        "2026": 10
       }
     },
     {
@@ -2866,6 +2866,29 @@
         "2024": 39,
         "2025": 14,
         "2026": 24
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 90,
+      "first": "2019-09-26",
+      "id": "5GjPQ0eI7AgmOnADn1EO6Q",
+      "image": "https://i.scdn.co/image/ab67616d0000485128b8b9b46428896e6491e97a",
+      "last": "2026-12-01",
+      "ms": 10548550,
+      "name": "Eleanor Rigby - Remastered 2009",
+      "short": 26,
+      "years": {
+        "2019": 4,
+        "2020": 33,
+        "2021": 22,
+        "2022": 5,
+        "2023": 2,
+        "2024": 9,
+        "2025": 6,
+        "2026": 9
       }
     },
     {
@@ -3009,29 +3032,6 @@
         "The Beatles"
       ],
       "count": 89,
-      "first": "2019-09-26",
-      "id": "5GjPQ0eI7AgmOnADn1EO6Q",
-      "image": "https://i.scdn.co/image/ab67616d0000485128b8b9b46428896e6491e97a",
-      "last": "2026-11-10",
-      "ms": 10548550,
-      "name": "Eleanor Rigby - Remastered 2009",
-      "short": 26,
-      "years": {
-        "2019": 4,
-        "2020": 33,
-        "2021": 22,
-        "2022": 5,
-        "2023": 2,
-        "2024": 9,
-        "2025": 6,
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 89,
       "first": "2019-09-12",
       "id": "01SfTM5nfCou5gQL70r6gs",
       "image": "https://i.scdn.co/image/ab67616d00004851dc30583ba717007b00cceb25",
@@ -3132,6 +3132,29 @@
         "2024": 7,
         "2025": 4,
         "2026": 5
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 88,
+      "first": "2019-09-05",
+      "id": "7C6hdDIz90Uf5YmdZnYbJJ",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 11681622,
+      "name": "If I Needed Someone - Remastered 2009",
+      "short": 16,
+      "years": {
+        "2019": 8,
+        "2020": 23,
+        "2021": 22,
+        "2022": 5,
+        "2023": 3,
+        "2024": 13,
+        "2025": 7,
+        "2026": 7
       }
     },
     {
@@ -3293,29 +3316,6 @@
         "The Beatles"
       ],
       "count": 87,
-      "first": "2019-09-05",
-      "id": "7C6hdDIz90Uf5YmdZnYbJJ",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-10",
-      "ms": 11681622,
-      "name": "If I Needed Someone - Remastered 2009",
-      "short": 16,
-      "years": {
-        "2019": 8,
-        "2020": 23,
-        "2021": 22,
-        "2022": 5,
-        "2023": 3,
-        "2024": 13,
-        "2025": 7,
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 87,
       "first": "2019-09-10",
       "id": "0pNeVovbiZHkulpGeOx1Gj",
       "image": "https://i.scdn.co/image/ab67616d00004851dc30583ba717007b00cceb25",
@@ -3408,6 +3408,29 @@
         "2021": 15,
         "2022": 1,
         "2024": 43
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 86,
+      "first": "2019-09-07",
+      "id": "4gUYV3ktbaOeAK5KrXMWV5",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 11333214,
+      "name": "Run For Your Life - Remastered 2009",
+      "short": 26,
+      "years": {
+        "2019": 5,
+        "2020": 27,
+        "2021": 21,
+        "2022": 5,
+        "2023": 3,
+        "2024": 13,
+        "2025": 5,
+        "2026": 7
       }
     },
     {
@@ -3565,29 +3588,6 @@
         "2023": 3,
         "2024": 6,
         "2025": 4,
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 85,
-      "first": "2019-09-07",
-      "id": "4gUYV3ktbaOeAK5KrXMWV5",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-10",
-      "ms": 11333214,
-      "name": "Run For Your Life - Remastered 2009",
-      "short": 26,
-      "years": {
-        "2019": 5,
-        "2020": 27,
-        "2021": 21,
-        "2022": 5,
-        "2023": 3,
-        "2024": 13,
-        "2025": 5,
         "2026": 6
       }
     },
@@ -3833,6 +3833,29 @@
     },
     {
       "artists": [
+        "The Beatles"
+      ],
+      "count": 83,
+      "first": "2019-09-07",
+      "id": "4GBaPHvAyj4V2jeobD9tsy",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 12471941,
+      "name": "The Word - Remastered 2009",
+      "short": 33,
+      "years": {
+        "2019": 6,
+        "2020": 22,
+        "2021": 18,
+        "2022": 5,
+        "2023": 3,
+        "2024": 14,
+        "2025": 5,
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 83,
@@ -3997,29 +4020,6 @@
       "years": {
         "2025": 26,
         "2026": 56
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 82,
-      "first": "2019-09-07",
-      "id": "4GBaPHvAyj4V2jeobD9tsy",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 12471941,
-      "name": "The Word - Remastered 2009",
-      "short": 33,
-      "years": {
-        "2019": 6,
-        "2020": 22,
-        "2021": 18,
-        "2022": 5,
-        "2023": 3,
-        "2024": 14,
-        "2025": 5,
-        "2026": 9
       }
     },
     {
@@ -4630,6 +4630,29 @@
     },
     {
       "artists": [
+        "The Beatles"
+      ],
+      "count": 77,
+      "first": "2019-09-07",
+      "id": "5By7Pzgl6TMuVJG168VWzS",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 11472254,
+      "name": "Michelle - Remastered 2009",
+      "short": 35,
+      "years": {
+        "2019": 4,
+        "2020": 24,
+        "2021": 14,
+        "2022": 5,
+        "2023": 3,
+        "2024": 13,
+        "2025": 5,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
         "Wings"
       ],
       "count": 77,
@@ -4794,29 +4817,6 @@
         "2024": 5,
         "2025": 3,
         "2026": 1
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 76,
-      "first": "2019-09-07",
-      "id": "5By7Pzgl6TMuVJG168VWzS",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 11472254,
-      "name": "Michelle - Remastered 2009",
-      "short": 35,
-      "years": {
-        "2019": 4,
-        "2020": 24,
-        "2021": 14,
-        "2022": 5,
-        "2023": 3,
-        "2024": 13,
-        "2025": 5,
-        "2026": 8
       }
     },
     {
@@ -6902,6 +6902,29 @@
         "The Beatles"
       ],
       "count": 64,
+      "first": "2019-09-07",
+      "id": "19QXdPRZFHI5kNK3tN8Mh7",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 9598726,
+      "name": "What Goes On - Remastered 2009",
+      "short": 23,
+      "years": {
+        "2019": 2,
+        "2020": 10,
+        "2021": 15,
+        "2022": 5,
+        "2023": 3,
+        "2024": 12,
+        "2025": 7,
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
+        "The Beatles"
+      ],
+      "count": 64,
       "first": "2019-12-16",
       "id": "2rQvZscmpb6a7ejDiKprcL",
       "image": "https://i.scdn.co/image/ab67616d000048518d23bdb7c0a6c420f4ffa644",
@@ -7088,29 +7111,6 @@
       "years": {
         "2025": 41,
         "2026": 22
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 63,
-      "first": "2019-09-07",
-      "id": "19QXdPRZFHI5kNK3tN8Mh7",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 9598726,
-      "name": "What Goes On - Remastered 2009",
-      "short": 23,
-      "years": {
-        "2019": 2,
-        "2020": 10,
-        "2021": 15,
-        "2022": 5,
-        "2023": 3,
-        "2024": 12,
-        "2025": 7,
-        "2026": 9
       }
     },
     {
@@ -9344,6 +9344,26 @@
     },
     {
       "artists": [
+        "The Beatles"
+      ],
+      "count": 51,
+      "first": "2019-09-14",
+      "id": "4BRkPBUxOYffM2QXVlq7aC",
+      "image": "https://i.scdn.co/image/ab67616d0000485128b8b9b46428896e6491e97a",
+      "last": "2026-12-01",
+      "ms": 7166680,
+      "name": "Taxman - Remastered 2009",
+      "short": 20,
+      "years": {
+        "2019": 7,
+        "2020": 22,
+        "2024": 10,
+        "2025": 5,
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "Train"
       ],
       "count": 50,
@@ -9434,26 +9454,6 @@
         "2024": 3,
         "2025": 1,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 50,
-      "first": "2019-09-14",
-      "id": "4BRkPBUxOYffM2QXVlq7aC",
-      "image": "https://i.scdn.co/image/ab67616d0000485128b8b9b46428896e6491e97a",
-      "last": "2026-11-10",
-      "ms": 7166680,
-      "name": "Taxman - Remastered 2009",
-      "short": 20,
-      "years": {
-        "2019": 7,
-        "2020": 22,
-        "2024": 10,
-        "2025": 5,
-        "2026": 6
       }
     },
     {
@@ -11419,6 +11419,26 @@
     },
     {
       "artists": [
+        "The Beatles"
+      ],
+      "count": 42,
+      "first": "2019-09-06",
+      "id": "0CGbof9amBnsNlRhZ8IY2H",
+      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
+      "last": "2026-12-01",
+      "ms": 4856734,
+      "name": "Wait - Remastered 2009",
+      "short": 18,
+      "years": {
+        "2019": 4,
+        "2020": 9,
+        "2024": 13,
+        "2025": 7,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
         "Ikimonogakari"
       ],
       "count": 42,
@@ -11802,26 +11822,6 @@
         "2024": 8,
         "2025": 3,
         "2026": 7
-      }
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 41,
-      "first": "2019-09-06",
-      "id": "0CGbof9amBnsNlRhZ8IY2H",
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "last": "2026-11-30",
-      "ms": 4856734,
-      "name": "Wait - Remastered 2009",
-      "short": 18,
-      "years": {
-        "2019": 4,
-        "2020": 9,
-        "2024": 13,
-        "2025": 7,
-        "2026": 8
       }
     },
     {
@@ -14505,6 +14505,22 @@
     },
     {
       "artists": [
+        "Who-ya Extended"
+      ],
+      "count": 28,
+      "first": "2026-01-08",
+      "id": "4R6yPy83vDEZtwJsBavUfo",
+      "image": "https://i.scdn.co/image/ab67616d00004851113ad52fd0dde0a7a1db81f1",
+      "last": "2026-12-01",
+      "ms": 4220112,
+      "name": "VIVID VICE",
+      "short": 6,
+      "years": {
+        "2026": 28
+      }
+    },
+    {
+      "artists": [
         "Charlie Puth"
       ],
       "count": 28,
@@ -14764,22 +14780,6 @@
         "2024": 6,
         "2025": 6,
         "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "Who-ya Extended"
-      ],
-      "count": 27,
-      "first": "2026-01-08",
-      "id": "4R6yPy83vDEZtwJsBavUfo",
-      "image": "https://i.scdn.co/image/ab67616d00004851113ad52fd0dde0a7a1db81f1",
-      "last": "2026-07-16",
-      "ms": 4220112,
-      "name": "VIVID VICE",
-      "short": 6,
-      "years": {
-        "2026": 27
       }
     },
     {
@@ -50231,6 +50231,21 @@
       "name": "Classic",
       "years": {
         "2020": 1
+      }
+    },
+    {
+      "artists": [
+        "ellis"
+      ],
+      "count": 1,
+      "first": "2026-12-02",
+      "id": "0IeF66D9oZJIUzo1p8tifq",
+      "image": "https://i.scdn.co/image/ab67616d0000485185b4aa0db466f09dc4354ee7",
+      "last": "2026-12-02",
+      "ms": 0,
+      "name": "Clear My Head",
+      "years": {
+        "2026": 1
       }
     },
     {
