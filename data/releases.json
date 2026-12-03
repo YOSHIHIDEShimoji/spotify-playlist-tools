@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-02T13:28:20.335893+00:00",
+  "generated_at": "2026-12-03T17:44:42.334570+00:00",
   "items": [
+    {
+      "album_id": "4v8oczoJdGBzIDv6sJPWKZ",
+      "album_name": "a thousand years (christina's version)",
+      "album_type": "single",
+      "artist": "Christina Perri",
+      "artist_id": "7H55rcKCfwqkyDFH9wpKM6",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048510f3df06cce4ccbe596dcf508",
+      "is_new": true,
+      "release_date": "2026-12-04"
+    },
+    {
+      "album_id": "72HWLg50GDyo1xEBYxYajK",
+      "album_name": "Not Giving Up On Us",
+      "album_type": "single",
+      "artist": "Martin Garrix",
+      "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
+      "is_new": true,
+      "release_date": "2026-12-04"
+    },
+    {
+      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
+      "album_name": "Borrowed",
+      "album_type": "album",
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048511e373d9ceeafd27131dd4ea0",
+      "is_new": true,
+      "release_date": "2026-12-04"
+    },
+    {
+      "album_id": "4f0siNX58YNzkp3AvLF6qu",
+      "album_name": "Jiyara",
+      "album_type": "single",
+      "artist": "Alesso",
+      "artist_id": "4AVFqumd2ogHFlRbKIjp1t",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048516c54146df489030847148113",
+      "is_new": true,
+      "release_date": "2026-12-04"
+    },
+    {
+      "album_id": "2d539z6eylorr2b4OZsk7s",
+      "album_name": "雪より先に",
+      "album_type": "single",
+      "artist": "SG",
+      "artist_id": "216arN9tLMMn2ltwEAxmF5",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048517acfa57dad583720fa963eca",
+      "is_new": true,
+      "release_date": "2026-12-04"
+    },
+    {
+      "album_id": "09yrgJhGBvAVdkblU1GuzJ",
+      "album_name": "SOLITAIRE",
+      "album_type": "single",
+      "artist": "Alan Walker",
+      "artist_id": "7vk5e3vY1uw9plTHJAMwjN",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851713a4e369d53ea45d6604e17",
+      "is_new": true,
+      "release_date": "2026-12-03"
+    },
     {
       "album_id": "0nmtIL4K9ApTkBWafWRgLz",
       "album_name": "Hellbent & Bound - Live from the Bowery Ballroom",
@@ -9,7 +75,7 @@
       "artist_id": "2Zi3RrdQqk63Xj0914STkS",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851c3899152008c09ee8c6378ed",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-02"
     },
     {
@@ -20,28 +86,6 @@
       "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
-      "album_name": "The Devil's Tax Return: Volume 1",
-      "album_type": "single",
-      "artist": "Galantis",
-      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "62YHSvC0sSBC0kWI4LP0go",
-      "album_name": "Dust",
-      "album_type": "single",
-      "artist": "Daniel Levi",
-      "artist_id": "0cA0C4yBNRaN2EZsE2wT3Y",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048512dd19105429b3c0bd392c8b3",
       "is_new": false,
       "release_date": "2026-11-27"
     },
@@ -57,6 +101,28 @@
       "release_date": "2026-11-27"
     },
     {
+      "album_id": "62YHSvC0sSBC0kWI4LP0go",
+      "album_name": "Dust",
+      "album_type": "single",
+      "artist": "Daniel Levi",
+      "artist_id": "0cA0C4yBNRaN2EZsE2wT3Y",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048512dd19105429b3c0bd392c8b3",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
+      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
+      "album_name": "The Devil's Tax Return: Volume 1",
+      "album_type": "single",
+      "artist": "Galantis",
+      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
       "album_id": "3u9tHsZqcbcMtyC6btvsru",
       "album_name": "AIYOU",
       "album_type": "single",
@@ -64,17 +130,6 @@
       "artist_id": "58oPVy7oihAEXE0Ott6JOf",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d0000485133cbfa174144b7e9674bf5d4",
-      "is_new": false,
-      "release_date": "2026-11-25"
-    },
-    {
-      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
-      "album_name": "Honesty",
-      "album_type": "single",
-      "artist": "Beverly",
-      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
       "is_new": false,
       "release_date": "2026-11-25"
     },
@@ -90,59 +145,15 @@
       "release_date": "2026-11-25"
     },
     {
-      "album_id": "17TEBH9jRRcZLdeQWUprHs",
-      "album_name": "MISS ME (Orchestral)",
+      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
+      "album_name": "Honesty",
       "album_type": "single",
-      "artist": "keshi",
-      "artist_id": "3pc0bOVB5whxmD50W79wwO",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851cd6091837f2235d466cc091e",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
       "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "6ooTcopS5BYCcQjakxP3O5",
-      "album_name": "Where's our love",
-      "album_type": "single",
-      "artist": "Macklemore",
-      "artist_id": "3JhNCzhSMTxs9WLGJJxWOY",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485116671006bd65390606286912",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "1h2WJJI1GFrW6pmrYjdVLy",
-      "album_name": "It’s Beginning to Look a Lot Like Christmas",
-      "album_type": "single",
-      "artist": "Jamie Miller",
-      "artist_id": "2LkkwxA19J8C52wPQl5bG6",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485179327e2c1700668ed13c970c",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "31rzlcY3HwoGOXZMMDK98E",
-      "album_name": "Rock Of The Westies (50th Anniversary Edition)",
-      "album_type": "album",
-      "artist": "Elton John",
-      "artist_id": "3PhoLpVuITZKcymswpck5b",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485160d3515763490a99853f7a4f",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "7hAEgpAEje0obsJ8SrJKg2",
-      "album_name": "Daughter from Hell (Deluxe)",
-      "album_type": "album",
-      "artist": "Gracie Abrams",
-      "artist_id": "4tuJ0bMpJh08umKkEXKUI5",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851ba327df7359f933cb8d686e0",
-      "is_new": false,
-      "release_date": "2026-11-20"
+      "release_date": "2026-11-25"
     },
     {
       "album_id": "7A40u0vpClHm8JJE92fvyp",
@@ -152,39 +163,6 @@
       "artist_id": "3CjlHNtplJyTf9npxaPl5w",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048519bfc18e4d1d06e298eb455ee",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "3W4zbFnTRn0dUvkzm8HjLd",
-      "album_name": "Fast Asleep",
-      "album_type": "single",
-      "artist": "GIVĒON",
-      "artist_id": "4fxd5Ee7UefO4CUXgwJ7IP",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048510a837631a077bcaa9640ed63",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "4AwqOYFutqKIlBI1MBz1QL",
-      "album_name": "DON'T SAY SORRY",
-      "album_type": "single",
-      "artist": "Łaszewo",
-      "artist_id": "6jxGLrn1I14RIeRYodOpLN",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851f4b915b4a3fe6033657dee43",
-      "is_new": false,
-      "release_date": "2026-11-20"
-    },
-    {
-      "album_id": "5DievKzmlCMzHlE2mqB68S",
-      "album_name": "A PLACE TO GO",
-      "album_type": "single",
-      "artist": "The Kid LAROI",
-      "artist_id": "2tIP7SsRs7vjIcLrU85W8J",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048519e1dc2b3e524c249d30d904b",
       "is_new": false,
       "release_date": "2026-11-20"
     },
@@ -200,6 +178,28 @@
       "release_date": "2026-11-20"
     },
     {
+      "album_id": "5DievKzmlCMzHlE2mqB68S",
+      "album_name": "A PLACE TO GO",
+      "album_type": "single",
+      "artist": "The Kid LAROI",
+      "artist_id": "2tIP7SsRs7vjIcLrU85W8J",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048519e1dc2b3e524c249d30d904b",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "31rzlcY3HwoGOXZMMDK98E",
+      "album_name": "Rock Of The Westies (50th Anniversary Edition)",
+      "album_type": "album",
+      "artist": "Elton John",
+      "artist_id": "3PhoLpVuITZKcymswpck5b",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485160d3515763490a99853f7a4f",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
       "album_id": "4cNtPGMuwAtNKCN7NT7dMj",
       "album_name": "Sun Showers (From \"The Angry Birds Movie 3”)",
       "album_type": "single",
@@ -207,6 +207,61 @@
       "artist_id": "6UZ0ba50XreR4TM8u322gs",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851008762b741229e4a1ab24c4b",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "17TEBH9jRRcZLdeQWUprHs",
+      "album_name": "MISS ME (Orchestral)",
+      "album_type": "single",
+      "artist": "keshi",
+      "artist_id": "3pc0bOVB5whxmD50W79wwO",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851cd6091837f2235d466cc091e",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "4AwqOYFutqKIlBI1MBz1QL",
+      "album_name": "DON'T SAY SORRY",
+      "album_type": "single",
+      "artist": "Łaszewo",
+      "artist_id": "6jxGLrn1I14RIeRYodOpLN",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851f4b915b4a3fe6033657dee43",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "6ooTcopS5BYCcQjakxP3O5",
+      "album_name": "Where's our love",
+      "album_type": "single",
+      "artist": "Macklemore",
+      "artist_id": "3JhNCzhSMTxs9WLGJJxWOY",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485116671006bd65390606286912",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "7hAEgpAEje0obsJ8SrJKg2",
+      "album_name": "Daughter from Hell (Deluxe)",
+      "album_type": "album",
+      "artist": "Gracie Abrams",
+      "artist_id": "4tuJ0bMpJh08umKkEXKUI5",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851ba327df7359f933cb8d686e0",
+      "is_new": false,
+      "release_date": "2026-11-20"
+    },
+    {
+      "album_id": "1h2WJJI1GFrW6pmrYjdVLy",
+      "album_name": "It’s Beginning to Look a Lot Like Christmas",
+      "album_type": "single",
+      "artist": "Jamie Miller",
+      "artist_id": "2LkkwxA19J8C52wPQl5bG6",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485179327e2c1700668ed13c970c",
       "is_new": false,
       "release_date": "2026-11-20"
     },
@@ -222,59 +277,15 @@
       "release_date": "2026-11-20"
     },
     {
-      "album_id": "3nLDUGzq99Lm0gRtDjUxSX",
-      "album_name": "Vaiana 2: Ein Babysitter für Simea",
-      "album_type": "album",
-      "artist": "Disney",
-      "artist_id": "3xvaSlT4xsyk6lY1ESOspO",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851affd68d04fa6ce7cb019c114",
-      "is_new": false,
-      "release_date": "2026-11-19"
-    },
-    {
-      "album_id": "7o1zyOQAQwAcseaLOHRpHe",
-      "album_name": "Go Easy (from GTAVI: The Album)",
+      "album_id": "3W4zbFnTRn0dUvkzm8HjLd",
+      "album_name": "Fast Asleep",
       "album_type": "single",
-      "artist": "Dua Lipa",
-      "artist_id": "6M2wZ9GZgrQXHCFfjv46we",
+      "artist": "GIVĒON",
+      "artist_id": "4fxd5Ee7UefO4CUXgwJ7IP",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c8b29eb380509bdaee35e15c",
+      "image": "https://i.scdn.co/image/ab67616d000048510a837631a077bcaa9640ed63",
       "is_new": false,
-      "release_date": "2026-11-19"
-    },
-    {
-      "album_id": "6NL0OEV68wSPHAxQiGsuO5",
-      "album_name": "Fast Emotion (from GTAVI: The Album)",
-      "album_type": "single",
-      "artist": "Zara Larsson",
-      "artist_id": "1Xylc3o4UrD53lo9CvFvVg",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851a1d5da1a7d1eaac4535ab969",
-      "is_new": false,
-      "release_date": "2026-11-19"
-    },
-    {
-      "album_id": "6hkaerWZMubBWwyTDJP8J3",
-      "album_name": "Bigger (from GTAVI: The Album)",
-      "album_type": "single",
-      "artist": "Burna Boy",
-      "artist_id": "3wcj11K77LjEY1PkEazffa",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048512f3cf972223d5fd0f60a4a53",
-      "is_new": false,
-      "release_date": "2026-11-19"
-    },
-    {
-      "album_id": "5moBYmChzPrvaS0C0TuQop",
-      "album_name": "Just A Woman",
-      "album_type": "single",
-      "artist": "Lainey Wilson",
-      "artist_id": "6tPHARSq45lQ8BSALCfkFC",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851259a4a6e2dbd0c35acd827f9",
-      "is_new": false,
-      "release_date": "2026-11-18"
+      "release_date": "2026-11-20"
     }
   ]
 }
