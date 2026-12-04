@@ -330,6 +330,14 @@
     },
     {
       "artists": [
+        "Stephen Sanchez"
+      ],
+      "count": 127,
+      "name": "Until I Found You (with Em Beihold) - Em Beihold Version",
+      "track_id": "1Y3LN4zO1Edc2EluIoSPJN"
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 126,
@@ -343,14 +351,6 @@
       "count": 126,
       "name": "What You're Doing - Remastered 2009",
       "track_id": "6C6y4OWK1Ki3FVF1TIonxW"
-    },
-    {
-      "artists": [
-        "Stephen Sanchez"
-      ],
-      "count": 126,
-      "name": "Until I Found You (with Em Beihold) - Em Beihold Version",
-      "track_id": "1Y3LN4zO1Edc2EluIoSPJN"
     },
     {
       "artists": [
@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-03T17:41:28.357996+00:00",
+  "generated_at": "2026-12-04T22:55:41.498746+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,11 +813,20 @@
       5000,
       10000
     ],
-    "total": 66425
+    "total": 66483
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 11,
+  "streak": 12,
   "weekly_top": [
+    {
+      "artists": [
+        "マルーン５"
+      ],
+      "count": 3,
+      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+    },
     {
       "artists": [
         "The Beatles"
@@ -826,6 +835,14 @@
       "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
       "name": "Think for Yourself - Remastered 2009",
       "track_id": "64bKVrkaXQAKx04dLHqCNz"
+    },
+    {
+      "artists": [
+        "Matt Hansen"
+      ],
+      "count": 3,
+      "name": "lifejacket",
+      "track_id": "6Tsi8WlS6AI4tLRV2ei4LV"
     },
     {
       "artists": [
@@ -844,15 +861,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851780d065ddd0444fc736b4f16",
       "name": "Maps",
       "track_id": "4BTsEp2tjLdQZcLiI2OT4E"
-    },
-    {
-      "artists": [
-        "マルーン５"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
     },
     {
       "artists": [
@@ -948,8 +956,25 @@
         "OneRepublic"
       ],
       "count": 2,
+      "name": "Someday",
+      "track_id": "6aDsgHPZsMztSbZernzlF8"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
       "name": "Marchin On - 2026 Remastered",
       "track_id": "4zlKxtOh6Ejd4PJa9145dX"
+    },
+    {
+      "artists": [
+        "OneRepublic",
+        "Seeb"
+      ],
+      "count": 2,
+      "name": "Rich Love (with Seeb)",
+      "track_id": "7dOeiXeTSfA1ixaYmQcWu7"
     },
     {
       "artists": [
@@ -1238,33 +1263,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
       "name": "I'm Happy Just To Dance With You - Remastered 2009",
       "track_id": "0gd50I2gKioJ59C827EdAY"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "And I Love Her - Remastered 2009",
-      "track_id": "65vdMBskhx3akkG9vQlSH1"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "Tell Me Why - Remastered 2009",
-      "track_id": "0Wzp5pWPoX0YoBg002HXL9"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "Can't Buy Me Love - Remastered 2009",
-      "track_id": "3SdingSsFcZDZAyvcJbgAw"
     }
   ]
 }

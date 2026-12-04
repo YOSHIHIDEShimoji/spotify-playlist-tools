@@ -45,20 +45,20 @@
       "month": "2026-11"
     },
     {
-      "count": 64,
+      "count": 122,
       "month": "2026-12"
     }
   ],
   "ms": 1987489094,
-  "new_tracks": 1161,
+  "new_tracks": 1160,
   "peak": {
     "dow": 6,
     "hour": 17
   },
-  "plays": 14743,
+  "plays": 14801,
   "top_artists": [
     {
-      "count": 1783,
+      "count": 1792,
       "name": "OneRepublic"
     },
     {
@@ -66,15 +66,15 @@
       "name": "The Beatles"
     },
     {
-      "count": 779,
+      "count": 781,
       "name": "Charlie Puth"
     },
     {
-      "count": 503,
+      "count": 505,
       "name": "Taylor Swift"
     },
     {
-      "count": 415,
+      "count": 416,
       "name": "Henry Moodie"
     },
     {
@@ -86,15 +86,15 @@
       "name": "ザ・ビートルズ"
     },
     {
-      "count": 362,
+      "count": 365,
       "name": "Justin Bieber"
     },
     {
-      "count": 354,
+      "count": 356,
       "name": "Maroon 5"
     },
     {
-      "count": 300,
+      "count": 304,
       "name": "Ed Sheeran"
     },
     {
@@ -106,11 +106,11 @@
       "name": "Novelbright"
     },
     {
-      "count": 244,
+      "count": 245,
       "name": "Train"
     },
     {
-      "count": 182,
+      "count": 184,
       "name": "Shawn Mendes"
     },
     {
@@ -134,8 +134,8 @@
       "name": "back number"
     },
     {
-      "count": 131,
-      "name": "One Direction"
+      "count": 133,
+      "name": "LANY"
     }
   ],
   "top_tracks": [
@@ -183,17 +183,17 @@
       "artists": [
         "OneRepublic"
       ],
-      "count": 67,
-      "name": "Apologize",
-      "track_id": "1NrJYpdAi7uosDRPmSYrsG"
+      "count": 68,
+      "name": "Someday",
+      "track_id": "6aDsgHPZsMztSbZernzlF8"
     },
     {
       "artists": [
         "OneRepublic"
       ],
       "count": 67,
-      "name": "Someday",
-      "track_id": "6aDsgHPZsMztSbZernzlF8"
+      "name": "Apologize",
+      "track_id": "1NrJYpdAi7uosDRPmSYrsG"
     },
     {
       "artists": [
@@ -237,6 +237,14 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 59,
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+    },
+    {
+      "artists": [
         "Kygo"
       ],
       "count": 58,
@@ -245,17 +253,9 @@
     },
     {
       "artists": [
-        "Maroon 5"
-      ],
-      "count": 58,
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
-    },
-    {
-      "artists": [
         "OneRepublic"
       ],
-      "count": 57,
+      "count": 58,
       "name": "Rich Love (with Seeb)",
       "track_id": "7dOeiXeTSfA1ixaYmQcWu7"
     },
