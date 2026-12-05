@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:58:44.459042+00:00",
+  "generated_at": "2026-12-05T22:36:14.741357+00:00",
   "items": [
     {
       "album_id": "4f0siNX58YNzkp3AvLF6qu",
@@ -13,13 +13,13 @@
       "release_date": "2026-12-04"
     },
     {
-      "album_id": "2d539z6eylorr2b4OZsk7s",
-      "album_name": "雪より先に",
-      "album_type": "single",
-      "artist": "SG",
-      "artist_id": "216arN9tLMMn2ltwEAxmF5",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048517acfa57dad583720fa963eca",
+      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
+      "album_name": "Borrowed",
+      "album_type": "album",
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048511e373d9ceeafd27131dd4ea0",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -35,6 +35,17 @@
       "release_date": "2026-12-04"
     },
     {
+      "album_id": "2d539z6eylorr2b4OZsk7s",
+      "album_name": "雪より先に",
+      "album_type": "single",
+      "artist": "SG",
+      "artist_id": "216arN9tLMMn2ltwEAxmF5",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048517acfa57dad583720fa963eca",
+      "is_new": false,
+      "release_date": "2026-12-04"
+    },
+    {
       "album_id": "4v8oczoJdGBzIDv6sJPWKZ",
       "album_name": "a thousand years (christina's version)",
       "album_type": "single",
@@ -46,15 +57,15 @@
       "release_date": "2026-12-04"
     },
     {
-      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
-      "album_name": "Borrowed",
-      "album_type": "album",
-      "artist": "The Goo Goo Dolls",
-      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "album_id": "6YnpmV2GlpzQFRqNrdfbXj",
+      "album_name": "MSG (feat. SZA)",
+      "album_type": "single",
+      "artist": "Don Toliver",
+      "artist_id": "4Gso3d4CscCijv0lmajZWs",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048511e373d9ceeafd27131dd4ea0",
-      "is_new": false,
-      "release_date": "2026-12-04"
+      "image": "https://i.scdn.co/image/ab67616d000048510c823a63b889d9068a43db76",
+      "is_new": true,
+      "release_date": "2026-12-03"
     },
     {
       "album_id": "09yrgJhGBvAVdkblU1GuzJ",
@@ -79,6 +90,17 @@
       "release_date": "2026-12-02"
     },
     {
+      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
+      "album_name": "The Devil's Tax Return: Volume 1",
+      "album_type": "single",
+      "artist": "Galantis",
+      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
       "album_id": "2MQosps6BzdIMtzICSlA2K",
       "album_name": "Company (Extended Mix)",
       "album_type": "single",
@@ -86,17 +108,6 @@
       "artist_id": "6MDME20pz9RveH9rEXvrOM",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048513c0c80278b8b4c4f7ed02c2a",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "62YHSvC0sSBC0kWI4LP0go",
-      "album_name": "Dust",
-      "album_type": "single",
-      "artist": "Daniel Levi",
-      "artist_id": "0cA0C4yBNRaN2EZsE2wT3Y",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048512dd19105429b3c0bd392c8b3",
       "is_new": false,
       "release_date": "2026-11-27"
     },
@@ -112,26 +123,15 @@
       "release_date": "2026-11-27"
     },
     {
-      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
-      "album_name": "The Devil's Tax Return: Volume 1",
+      "album_id": "62YHSvC0sSBC0kWI4LP0go",
+      "album_name": "Dust",
       "album_type": "single",
-      "artist": "Galantis",
-      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
+      "artist": "Daniel Levi",
+      "artist_id": "0cA0C4yBNRaN2EZsE2wT3Y",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
+      "image": "https://i.scdn.co/image/ab67616d000048512dd19105429b3c0bd392c8b3",
       "is_new": false,
       "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
-      "album_name": "Honesty",
-      "album_type": "single",
-      "artist": "Beverly",
-      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
-      "is_new": false,
-      "release_date": "2026-11-25"
     },
     {
       "album_id": "3u9tHsZqcbcMtyC6btvsru",
@@ -141,6 +141,17 @@
       "artist_id": "58oPVy7oihAEXE0Ott6JOf",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d0000485133cbfa174144b7e9674bf5d4",
+      "is_new": false,
+      "release_date": "2026-11-25"
+    },
+    {
+      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
+      "album_name": "Honesty",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
       "is_new": false,
       "release_date": "2026-11-25"
     },

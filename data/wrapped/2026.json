@@ -45,7 +45,7 @@
       "month": "2026-11"
     },
     {
-      "count": 122,
+      "count": 126,
       "month": "2026-12"
     }
   ],
@@ -55,7 +55,7 @@
     "dow": 6,
     "hour": 17
   },
-  "plays": 14801,
+  "plays": 14805,
   "top_artists": [
     {
       "count": 1792,
@@ -70,7 +70,7 @@
       "name": "Charlie Puth"
     },
     {
-      "count": 505,
+      "count": 506,
       "name": "Taylor Swift"
     },
     {
@@ -90,7 +90,7 @@
       "name": "Justin Bieber"
     },
     {
-      "count": 356,
+      "count": 357,
       "name": "Maroon 5"
     },
     {
@@ -110,7 +110,7 @@
       "name": "Train"
     },
     {
-      "count": 184,
+      "count": 185,
       "name": "Shawn Mendes"
     },
     {
@@ -229,19 +229,19 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 60,
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 59,
       "name": "Nobody - from Kaiju No. 8",
       "track_id": "47N81NMkB488fuOwOC3Oip"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 59,
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
     },
     {
       "artists": [

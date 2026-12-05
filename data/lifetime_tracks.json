@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T22:56:40.210180+00:00",
+  "generated_at": "2026-12-05T22:34:09.438119+00:00",
   "totals": {
     "artists": 1415,
-    "days": 2177,
+    "days": 2178,
     "ms": 12440720283,
-    "plays": 66483,
+    "plays": 66487,
     "since": "2019-09-05",
     "tracks": 4880
   },
@@ -3029,6 +3029,24 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 90,
+      "first": "2020-05-19",
+      "id": "6eV7eK07znOHcKz3bzEmpS",
+      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
+      "last": "2026-12-05",
+      "ms": 13338655,
+      "name": "Sugar",
+      "short": 11,
+      "years": {
+        "2020": 1,
+        "2025": 29,
+        "2026": 60
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 89,
@@ -3091,24 +3109,6 @@
         "2024": 10,
         "2025": 19,
         "2026": 30
-      }
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 89,
-      "first": "2020-05-19",
-      "id": "6eV7eK07znOHcKz3bzEmpS",
-      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
-      "last": "2026-12-04",
-      "ms": 13338655,
-      "name": "Sugar",
-      "short": 11,
-      "years": {
-        "2020": 1,
-        "2025": 29,
-        "2026": 59
       }
     },
     {
@@ -21189,6 +21189,21 @@
     },
     {
       "artists": [
+        "Taylor Swift"
+      ],
+      "count": 12,
+      "first": "2026-06-06",
+      "id": "5uPaqMMt59KGrdKIitDRqa",
+      "image": "https://i.scdn.co/image/ab67616d00004851a35a1d4983e2b4fd0094f910",
+      "last": "2026-12-05",
+      "ms": 760494,
+      "name": "I Knew It, I Knew You",
+      "years": {
+        "2026": 12
+      }
+    },
+    {
+      "artists": [
         "Maroon 5"
       ],
       "count": 12,
@@ -21201,6 +21216,23 @@
       "short": 1,
       "years": {
         "2026": 12
+      }
+    },
+    {
+      "artists": [
+        "Shawn Mendes"
+      ],
+      "count": 12,
+      "first": "2025-12-25",
+      "id": "0AS63m1wHv9n4VVRizK6Hc",
+      "image": "https://i.scdn.co/image/ab67616d00004851ea3ef7697cfd5705b8f47521",
+      "last": "2026-12-05",
+      "ms": 1229975,
+      "name": "Mercy",
+      "short": 1,
+      "years": {
+        "2025": 1,
+        "2026": 11
       }
     },
     {
@@ -21817,21 +21849,6 @@
     },
     {
       "artists": [
-        "Taylor Swift"
-      ],
-      "count": 11,
-      "first": "2026-06-06",
-      "id": "5uPaqMMt59KGrdKIitDRqa",
-      "image": "https://i.scdn.co/image/ab67616d00004851a35a1d4983e2b4fd0094f910",
-      "last": "2026-11-02",
-      "ms": 760494,
-      "name": "I Knew It, I Knew You",
-      "years": {
-        "2026": 11
-      }
-    },
-    {
-      "artists": [
         "Avril Lavigne"
       ],
       "count": 11,
@@ -21857,23 +21874,6 @@
       "last": "2026-11-29",
       "ms": 955348,
       "name": "Intentions (feat. Quavo)",
-      "short": 1,
-      "years": {
-        "2025": 1,
-        "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "Shawn Mendes"
-      ],
-      "count": 11,
-      "first": "2025-12-25",
-      "id": "0AS63m1wHv9n4VVRizK6Hc",
-      "image": "https://i.scdn.co/image/ab67616d00004851ea3ef7697cfd5705b8f47521",
-      "last": "2026-10-23",
-      "ms": 1229975,
-      "name": "Mercy",
       "short": 1,
       "years": {
         "2025": 1,
@@ -27488,6 +27488,22 @@
     },
     {
       "artists": [
+        "コールドプレイ"
+      ],
+      "count": 6,
+      "first": "2026-08-15",
+      "id": "7wBrglFVTNCcW6IhdgBkm1",
+      "image": "https://i.scdn.co/image/ab67616d000048512e62096e4daf8cd0d29fda48",
+      "last": "2026-12-05",
+      "ms": 0,
+      "name": "Paradise",
+      "short": 1,
+      "years": {
+        "2026": 6
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 6,
@@ -29130,22 +29146,6 @@
       "short": 1,
       "years": {
         "2020": 5
-      }
-    },
-    {
-      "artists": [
-        "コールドプレイ"
-      ],
-      "count": 5,
-      "first": "2026-08-15",
-      "id": "7wBrglFVTNCcW6IhdgBkm1",
-      "image": "https://i.scdn.co/image/ab67616d000048512e62096e4daf8cd0d29fda48",
-      "last": "2026-10-29",
-      "ms": 0,
-      "name": "Paradise",
-      "short": 1,
-      "years": {
-        "2026": 5
       }
     },
     {
