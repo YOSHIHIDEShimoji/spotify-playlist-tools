@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:36:14.741357+00:00",
+  "generated_at": "2026-12-06T22:36:03.142521+00:00",
   "items": [
     {
       "album_id": "4f0siNX58YNzkp3AvLF6qu",
@@ -20,17 +20,6 @@
       "artist_id": "2sil8z5kiy4r76CRTXxBCA",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048511e373d9ceeafd27131dd4ea0",
-      "is_new": false,
-      "release_date": "2026-12-04"
-    },
-    {
-      "album_id": "72HWLg50GDyo1xEBYxYajK",
-      "album_name": "Not Giving Up On Us",
-      "album_type": "single",
-      "artist": "Martin Garrix",
-      "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -57,6 +46,17 @@
       "release_date": "2026-12-04"
     },
     {
+      "album_id": "72HWLg50GDyo1xEBYxYajK",
+      "album_name": "Not Giving Up On Us",
+      "album_type": "single",
+      "artist": "Martin Garrix",
+      "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
+      "is_new": false,
+      "release_date": "2026-12-04"
+    },
+    {
       "album_id": "6YnpmV2GlpzQFRqNrdfbXj",
       "album_name": "MSG (feat. SZA)",
       "album_type": "single",
@@ -64,7 +64,7 @@
       "artist_id": "4Gso3d4CscCijv0lmajZWs",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048510c823a63b889d9068a43db76",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-03"
     },
     {
@@ -90,17 +90,6 @@
       "release_date": "2026-12-02"
     },
     {
-      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
-      "album_name": "The Devil's Tax Return: Volume 1",
-      "album_type": "single",
-      "artist": "Galantis",
-      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
       "album_id": "2MQosps6BzdIMtzICSlA2K",
       "album_name": "Company (Extended Mix)",
       "album_type": "single",
@@ -112,13 +101,13 @@
       "release_date": "2026-11-27"
     },
     {
-      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
-      "album_name": "Lemonade",
+      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
+      "album_name": "The Devil's Tax Return: Volume 1",
       "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "artist": "Galantis",
+      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
+      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
       "is_new": false,
       "release_date": "2026-11-27"
     },
@@ -134,6 +123,17 @@
       "release_date": "2026-11-27"
     },
     {
+      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
+      "album_name": "Lemonade",
+      "album_type": "single",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
       "album_id": "3u9tHsZqcbcMtyC6btvsru",
       "album_name": "AIYOU",
       "album_type": "single",
@@ -145,17 +145,6 @@
       "release_date": "2026-11-25"
     },
     {
-      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
-      "album_name": "Honesty",
-      "album_type": "single",
-      "artist": "Beverly",
-      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
-      "is_new": false,
-      "release_date": "2026-11-25"
-    },
-    {
       "album_id": "6NWKcj82F5EDqqxNh4J68Z",
       "album_name": "kettle",
       "album_type": "album",
@@ -163,6 +152,17 @@
       "artist_id": "5kjGRHClVacSyllOUqU1S0",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d00004851c4d9f5dfb8abb7c506dfa44f",
+      "is_new": false,
+      "release_date": "2026-11-25"
+    },
+    {
+      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
+      "album_name": "Honesty",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
       "is_new": false,
       "release_date": "2026-11-25"
     }

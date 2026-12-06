@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:34:09.555294+00:00",
+  "generated_at": "2026-12-06T22:33:55.009335+00:00",
   "min_plays": 50,
   "quiet_days": 365,
   "tracks": [
@@ -229,6 +229,24 @@
       "years": {
         "2020": 71,
         "2024": 1
+      }
+    },
+    {
+      "artists": [
+        "Lilas Ikuta"
+      ],
+      "count": 69,
+      "first": "2022-05-04",
+      "id": "6EuubEs5qOmJdpNhkU47OZ",
+      "image": "https://i.scdn.co/image/ab67616d00004851bad1903025f118cb2d6b6335",
+      "last": "2025-12-06",
+      "ms": 14262012,
+      "name": "スパークル",
+      "short": 19,
+      "years": {
+        "2022": 1,
+        "2024": 59,
+        "2025": 9
       }
     },
     {
@@ -538,22 +556,6 @@
         "2022": 1,
         "2023": 5,
         "2024": 1
-      }
-    },
-    {
-      "artists": [
-        "Wings"
-      ],
-      "count": 57,
-      "first": "2020-03-27",
-      "id": "4bIqFVvHQQLwqKoRxJpjaC",
-      "image": "https://i.scdn.co/image/ab67616d00004851352160df896c2dc43afff98c",
-      "last": "2020-08-22",
-      "ms": 10413655,
-      "name": "Venus And Mars / Rock Show - Remastered 2016",
-      "short": 15,
-      "years": {
-        "2020": 57
       }
     }
   ]

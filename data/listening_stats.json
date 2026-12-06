@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-05T22:33:10.445089+00:00",
+  "generated_at": "2026-12-06T22:32:57.027148+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,456 +813,52 @@
       5000,
       10000
     ],
-    "total": 66487
+    "total": 66517
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 13,
+  "streak": 15,
   "weekly_top": [
     {
       "artists": [
-        "マルーン５"
+        "Justin Bieber",
+        "BloodPop®"
       ],
-      "count": 4,
-      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+      "count": 1,
+      "name": "Friends (with BloodPop®)",
+      "track_id": "7iNIg7XDEaYECfWD5dJ9Va"
     },
     {
       "artists": [
-        "The Beatles"
+        "Ed Sheeran"
       ],
-      "count": 3,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "Think for Yourself - Remastered 2009",
-      "track_id": "64bKVrkaXQAKx04dLHqCNz"
+      "count": 1,
+      "name": "Shape of You",
+      "track_id": "7qiZfU4dY1lWllzX7mPBI3"
     },
     {
       "artists": [
         "Matt Hansen"
       ],
-      "count": 3,
-      "name": "lifejacket",
-      "track_id": "6Tsi8WlS6AI4tLRV2ei4LV"
+      "count": 1,
+      "name": "strangers again",
+      "track_id": "38MltIuVQE5LeWoSCV7Wxz"
     },
     {
       "artists": [
-        "マルーン５"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851780d065ddd0444fc736b4f16",
-      "name": "Animals",
-      "track_id": "6R68hi6blw52Kg73DzICnM"
-    },
-    {
-      "artists": [
-        "マルーン５"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851780d065ddd0444fc736b4f16",
-      "name": "Maps",
-      "track_id": "4BTsEp2tjLdQZcLiI2OT4E"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "You Won't See Me - Remastered 2009",
-      "track_id": "4LLBKnNCrSRrSjSTuiwjE9"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "Nowhere Man - Remastered 2009",
-      "track_id": "5SUlhldQJtOhUr2GzH5RI7"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "The Word - Remastered 2009",
-      "track_id": "4GBaPHvAyj4V2jeobD9tsy"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "Michelle - Remastered 2009",
-      "track_id": "5By7Pzgl6TMuVJG168VWzS"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "What Goes On - Remastered 2009",
-      "track_id": "19QXdPRZFHI5kNK3tN8Mh7"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "Girl - Remastered 2009",
-      "track_id": "6tQvjqDIK9GXWIC6mejms8"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "I'm Looking Through You - Remastered 2009",
-      "track_id": "5E3BVY66TEDexFutOO5GeS"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "In My Life - Remastered 2009",
-      "track_id": "3KfbEIOC7YIv90FIfNSZpo"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 2,
-      "image": "https://i.scdn.co/image/ab67616d00004851ed801e58a9ababdea6ac7ce4",
-      "name": "Wait - Remastered 2009",
-      "track_id": "0CGbof9amBnsNlRhZ8IY2H"
-    },
-    {
-      "artists": [
-        "YUNGBLUD"
-      ],
-      "count": 2,
-      "name": "Abyss - from Kaiju No. 8",
-      "track_id": "2kLWSmKHhfUBepkIA9oNe5"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 2,
-      "name": "Someday",
-      "track_id": "6aDsgHPZsMztSbZernzlF8"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 2,
-      "name": "Marchin On - 2026 Remastered",
-      "track_id": "4zlKxtOh6Ejd4PJa9145dX"
-    },
-    {
-      "artists": [
-        "OneRepublic",
-        "Seeb"
-      ],
-      "count": 2,
-      "name": "Rich Love (with Seeb)",
-      "track_id": "7dOeiXeTSfA1ixaYmQcWu7"
-    },
-    {
-      "artists": [
-        "The Beatles"
+        "Shawn Mendes"
       ],
       "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "I Saw Her Standing There - Remastered 2009",
-      "track_id": "3KiexfmhxHvG5IgAElmTkd"
+      "name": "Fallin' All In You",
+      "track_id": "5EYBryPOgIEPB7r5QIy6eG"
     },
     {
       "artists": [
-        "The Beatles"
+        "Post Malone",
+        "Swae Lee"
       ],
       "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Misery - Remastered 2009",
-      "track_id": "40qXGg5nRbcWzcFb26KWkQ"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Anna (Go To Him) - Remastered 2009",
-      "track_id": "2baEFuU0gQon0hgVRioI1o"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Chains - Remastered 2009",
-      "track_id": "3JQWLa88R35d971o5bIImd"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Boys - Remastered 2009",
-      "track_id": "7JxGM1R32ZqfwZou3VtnTg"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Ask Me Why - Remastered 2009",
-      "track_id": "7529Z6b1rlGZFFPWjHPeV5"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Please Please Me - Remastered 2009",
-      "track_id": "6EHuOufBeL6vk3TvVJB5qo"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Love Me Do - Remastered 2009",
-      "track_id": "3VbGCXWRiouAq8VyMYN2MI"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "P.S. I Love You - Remastered 2009",
-      "track_id": "7Msq9qojB7yORuJvz49iUy"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Baby It's You - Remastered 2009",
-      "track_id": "2VmB1rF9FtfKUmFHDVnq8Q"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Do You Want To Know A Secret - Remastered 2009",
-      "track_id": "7Aobt67JnaF7qN8jCCKvHq"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "A Taste Of Honey - Remastered 2009",
-      "track_id": "7fh53ta3vAOGJMQ4i5tCHe"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "There's A Place - Remastered 2009",
-      "track_id": "4dessGxnKXmTbHPhVgqODq"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-      "name": "Twist And Shout - Remastered 2009",
-      "track_id": "5ZBeML7Lf3FMEVviTyvi8l"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "It Won't Be Long - Remastered 2009",
-      "track_id": "4ekUX4pWizXXksJe0JfS9U"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "All I've Got To Do - Remastered 2009",
-      "track_id": "5tztLBvTlNC15Np2tnQ5Ll"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "All My Loving - Remastered 2009",
-      "track_id": "4joiWvli4qJVEW6qZV2i2J"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Don't Bother Me - Remastered 2009",
-      "track_id": "7y1hMqXNa0dKQLZH7CKbUG"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Little Child - Remastered 2009",
-      "track_id": "0KogQrSowDnZoU8GSpaxkj"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Till There Was You - Remastered 2009",
-      "track_id": "0ESIjVxnDnCDaTPo6sStHm"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Please Mister Postman - Remastered 2009",
-      "track_id": "6wfK1R6FoLpmUA9lk5ll4T"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Roll Over Beethoven - Remastered 2009",
-      "track_id": "3idqWaBn3mRdsIodCU6uBi"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Hold Me Tight - Remastered 2009",
-      "track_id": "2RvKsA6Ho7VbJkVFiD4UQF"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "You Really Got A Hold On Me - Remastered 2009",
-      "track_id": "7rgUYidQh5tH0YlXCoKaYJ"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "I Wanna Be Your Man - Remastered 2009",
-      "track_id": "0sIZcoe69iSym9AecvZ7CT"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Devil In Her Heart - Remastered 2009",
-      "track_id": "5maTh4fY9SlgR3FhRkf040"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Not A Second Time - Remastered 2009",
-      "track_id": "5vl0sRtrQM1BTSAxQZFqEN"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-      "name": "Money (That's What I Want) - Remastered 2009",
-      "track_id": "3zw4FTrVNfy2teEkV9FOvh"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "A Hard Day's Night - Remastered 2009",
-      "track_id": "5J2CHimS7dWYMImCHkEFaJ"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "I Should Have Known Better - Remastered 2009",
-      "track_id": "3pU1CUgPiFfxPCpscwIwQR"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "If I Fell - Remastered 2009",
-      "track_id": "1hgvykolO4kBIEozATmpyj"
-    },
-    {
-      "artists": [
-        "The Beatles"
-      ],
-      "count": 1,
-      "image": "https://i.scdn.co/image/ab67616d00004851e230f303815e82a86713eedd",
-      "name": "I'm Happy Just To Dance With You - Remastered 2009",
-      "track_id": "0gd50I2gKioJ59C827EdAY"
+      "name": "Sunflower - Spider-Man: Into the Spider-Verse",
+      "track_id": "0RiRZpuVRbi7oqRdSMwhQY"
     }
   ]
 }
