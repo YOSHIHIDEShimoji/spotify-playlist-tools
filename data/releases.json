@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-06T22:36:03.142521+00:00",
+  "generated_at": "2026-12-08T04:47:52.313762+00:00",
   "items": [
+    {
+      "album_id": "4RYDOhsMiso6M0MVjEeSGf",
+      "album_name": "Pieces",
+      "album_type": "single",
+      "artist": "Keith Cash",
+      "artist_id": "0xFu4Q3oIS4rMAnpwcahA2",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048513f8332d71f7be6b5bdd39787",
+      "is_new": true,
+      "release_date": "2026-12-05"
+    },
     {
       "album_id": "4f0siNX58YNzkp3AvLF6qu",
       "album_name": "Jiyara",
@@ -9,17 +20,6 @@
       "artist_id": "4AVFqumd2ogHFlRbKIjp1t",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851d5f67b7891254415507a5576",
-      "is_new": false,
-      "release_date": "2026-12-04"
-    },
-    {
-      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
-      "album_name": "Borrowed",
-      "album_type": "album",
-      "artist": "The Goo Goo Dolls",
-      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048511e373d9ceeafd27131dd4ea0",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -57,15 +57,15 @@
       "release_date": "2026-12-04"
     },
     {
-      "album_id": "6YnpmV2GlpzQFRqNrdfbXj",
-      "album_name": "MSG (feat. SZA)",
-      "album_type": "single",
-      "artist": "Don Toliver",
-      "artist_id": "4Gso3d4CscCijv0lmajZWs",
+      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
+      "album_name": "Borrowed",
+      "album_type": "album",
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048510c823a63b889d9068a43db76",
+      "image": "https://i.scdn.co/image/ab67616d000048511c5e7e470ea2cc16703e1cf2",
       "is_new": false,
-      "release_date": "2026-12-03"
+      "release_date": "2026-12-04"
     },
     {
       "album_id": "09yrgJhGBvAVdkblU1GuzJ",
@@ -79,6 +79,17 @@
       "release_date": "2026-12-03"
     },
     {
+      "album_id": "6YnpmV2GlpzQFRqNrdfbXj",
+      "album_name": "MSG (feat. SZA)",
+      "album_type": "single",
+      "artist": "Don Toliver",
+      "artist_id": "4Gso3d4CscCijv0lmajZWs",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048510c823a63b889d9068a43db76",
+      "is_new": false,
+      "release_date": "2026-12-03"
+    },
+    {
       "album_id": "0nmtIL4K9ApTkBWafWRgLz",
       "album_name": "Hellbent & Bound - Live from the Bowery Ballroom",
       "album_type": "single",
@@ -88,6 +99,17 @@
       "image": "https://i.scdn.co/image/ab67616d00004851c3899152008c09ee8c6378ed",
       "is_new": false,
       "release_date": "2026-12-02"
+    },
+    {
+      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
+      "album_name": "Lemonade",
+      "album_type": "single",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
+      "is_new": false,
+      "release_date": "2026-11-27"
     },
     {
       "album_id": "2MQosps6BzdIMtzICSlA2K",
@@ -119,17 +141,6 @@
       "artist_id": "0cA0C4yBNRaN2EZsE2wT3Y",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048512dd19105429b3c0bd392c8b3",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
-      "album_name": "Lemonade",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
       "is_new": false,
       "release_date": "2026-11-27"
     },
