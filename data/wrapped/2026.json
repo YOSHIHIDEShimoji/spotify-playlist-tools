@@ -45,7 +45,7 @@
       "month": "2026-11"
     },
     {
-      "count": 158,
+      "count": 180,
       "month": "2026-12"
     }
   ],
@@ -55,7 +55,7 @@
     "dow": 6,
     "hour": 17
   },
-  "plays": 14837,
+  "plays": 14859,
   "top_artists": [
     {
       "count": 1804,
@@ -90,7 +90,7 @@
       "name": "Justin Bieber"
     },
     {
-      "count": 359,
+      "count": 364,
       "name": "Maroon 5"
     },
     {
@@ -213,6 +213,14 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 61,
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+    },
+    {
+      "artists": [
         "YUNGBLUD"
       ],
       "count": 60,
@@ -226,14 +234,6 @@
       "count": 60,
       "name": "Beautiful Colors - from Kaiju No. 8",
       "track_id": "0baR1QmlC8CruupaxA1IYA"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 60,
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
     },
     {
       "artists": [

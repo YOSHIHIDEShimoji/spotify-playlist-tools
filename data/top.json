@@ -457,7 +457,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-08T04:46:29.989125+00:00",
+  "generated_at": "2026-12-09T01:33:18.776483+00:00",
   "tracks": {
     "long_term": [
       {
@@ -808,20 +808,20 @@
       },
       {
         "artists": [
-          "OneRepublic"
-        ],
-        "id": "5aIZ2jtxZ4o4GHQXTybkIa",
-        "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
-        "name": "Something I Need",
-        "rank": 9
-      },
-      {
-        "artists": [
           "Maroon 5"
         ],
         "id": "2bL2gyO6kBdLkNSkxXNh6x",
         "image": "https://i.scdn.co/image/ab67616d00004851442b53773d50e1b5369bb16c",
         "name": "Animals",
+        "rank": 9
+      },
+      {
+        "artists": [
+          "OneRepublic"
+        ],
+        "id": "5aIZ2jtxZ4o4GHQXTybkIa",
+        "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
+        "name": "Something I Need",
         "rank": 10
       },
       {
@@ -853,12 +853,21 @@
       },
       {
         "artists": [
+          "Maroon 5"
+        ],
+        "id": "4gbVRS8gloEluzf0GzDOFc",
+        "image": "https://i.scdn.co/image/ab67616d00004851442b53773d50e1b5369bb16c",
+        "name": "Maps",
+        "rank": 14
+      },
+      {
+        "artists": [
           "OneRepublic"
         ],
         "id": "5MvWvLJXqaOc5XOpMbAPkQ",
         "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
         "name": "Wherever I Go",
-        "rank": 14
+        "rank": 15
       },
       {
         "artists": [
@@ -867,7 +876,7 @@
         "id": "4KPuYiTDV0eRL9NvDxMcLT",
         "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
         "name": "All The Right Moves - 2026 Remastered",
-        "rank": 15
+        "rank": 16
       },
       {
         "artists": [
@@ -876,7 +885,7 @@
         "id": "4zlKxtOh6Ejd4PJa9145dX",
         "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
         "name": "Marchin On - 2026 Remastered",
-        "rank": 16
+        "rank": 17
       },
       {
         "artists": [
@@ -885,7 +894,7 @@
         "id": "0qdpBSgdFsOPGv9QLxEjdu",
         "image": "https://i.scdn.co/image/ab67616d000048516ccd70de60c0a5de9fd8f86d",
         "name": "Good Life - from One Night In Malibu",
-        "rank": 17
+        "rank": 18
       },
       {
         "artists": [
@@ -894,7 +903,7 @@
         "id": "4FDDExmv76Da7aaFqxbxVp",
         "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
         "name": "Sink Or Swim",
-        "rank": 18
+        "rank": 19
       },
       {
         "artists": [
@@ -904,7 +913,7 @@
         "id": "7dOeiXeTSfA1ixaYmQcWu7",
         "image": "https://i.scdn.co/image/ab67616d000048514f5e1977bd05425f3ea1a2bf",
         "name": "Rich Love (with Seeb)",
-        "rank": 19
+        "rank": 20
       },
       {
         "artists": [
@@ -913,15 +922,6 @@
         "id": "7hlALtYjHMwIjv9rCSEXgT",
         "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
         "name": "Let's Hurt Tonight",
-        "rank": 20
-      },
-      {
-        "artists": [
-          "Maroon 5"
-        ],
-        "id": "4gbVRS8gloEluzf0GzDOFc",
-        "image": "https://i.scdn.co/image/ab67616d00004851442b53773d50e1b5369bb16c",
-        "name": "Maps",
         "rank": 21
       },
       {
@@ -1110,13 +1110,23 @@
       },
       {
         "artists": [
+          "Maroon 5",
+          "Cardi B"
+        ],
+        "id": "7fa9MBXhVfQ8P8Df9OEbD8",
+        "image": "https://i.scdn.co/image/ab67616d00004851deae7d931928fc1543e70203",
+        "name": "Girls Like You (feat. Cardi B) - Cardi B Version",
+        "rank": 12
+      },
+      {
+        "artists": [
           "OneRepublic",
           "Seeb"
         ],
         "id": "7dOeiXeTSfA1ixaYmQcWu7",
         "image": "https://i.scdn.co/image/ab67616d000048514f5e1977bd05425f3ea1a2bf",
         "name": "Rich Love (with Seeb)",
-        "rank": 12
+        "rank": 13
       },
       {
         "artists": [
@@ -1126,7 +1136,7 @@
         "id": "7ywfu5Bo7wKZW2WMwLpSOg",
         "image": "https://i.scdn.co/image/ab67616d000048516718021b938b9cb9b279aa33",
         "name": "LOST IN PARADISE",
-        "rank": 13
+        "rank": 14
       },
       {
         "artists": [
@@ -1135,7 +1145,7 @@
         "id": "1h04XMpzGzmAudoI6VHBgA",
         "image": "https://i.scdn.co/image/ab67616d00004851692d9189b2bd75525893f0c1",
         "name": "Penny Lane - Remastered 2009",
-        "rank": 14
+        "rank": 15
       },
       {
         "artists": [
@@ -1144,7 +1154,7 @@
         "id": "3VbGCXWRiouAq8VyMYN2MI",
         "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
         "name": "Love Me Do - Remastered 2009",
-        "rank": 15
+        "rank": 16
       },
       {
         "artists": [
@@ -1153,7 +1163,7 @@
         "id": "68BTFws92cRztMS1oQ7Ewj",
         "image": "https://i.scdn.co/image/ab67616d00004851692d9189b2bd75525893f0c1",
         "name": "All You Need Is Love - Remastered 2009",
-        "rank": 16
+        "rank": 17
       },
       {
         "artists": [
@@ -1162,7 +1172,7 @@
         "id": "0IeF66D9oZJIUzo1p8tifq",
         "image": "https://i.scdn.co/image/ab67616d0000485185b4aa0db466f09dc4354ee7",
         "name": "Clear My Head",
-        "rank": 17
+        "rank": 18
       },
       {
         "artists": [
@@ -1171,16 +1181,6 @@
         "id": "0qHMhBZqYb99yhX9BHcIkV",
         "image": "https://i.scdn.co/image/ab67616d00004851692d9189b2bd75525893f0c1",
         "name": "Magical Mystery Tour - Remastered 2009",
-        "rank": 18
-      },
-      {
-        "artists": [
-          "Maroon 5",
-          "Cardi B"
-        ],
-        "id": "7fa9MBXhVfQ8P8Df9OEbD8",
-        "image": "https://i.scdn.co/image/ab67616d00004851deae7d931928fc1543e70203",
-        "name": "Girls Like You (feat. Cardi B) - Cardi B Version",
         "rank": 19
       },
       {

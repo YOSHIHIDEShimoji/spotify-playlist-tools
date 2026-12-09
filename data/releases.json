@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-08T04:47:52.313762+00:00",
+  "generated_at": "2026-12-09T01:34:28.737102+00:00",
   "items": [
+    {
+      "album_id": "7nvQ5EkdU4OvsJuTjrfGM1",
+      "album_name": "September",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048511f7a426bf3b8e4ce6468ee9a",
+      "is_new": true,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "29cEVwq8cIr5cgWiikxWFL",
+      "album_name": "時が止まった日",
+      "album_type": "single",
+      "artist": "SEKAI NO OWARI",
+      "artist_id": "7HwzlRPa9Ad0I8rK0FPzzK",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048514bb4c5b55301e11c95737fe1",
+      "is_new": true,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "2T5NVuADz9G0CTD2KsyKYw",
+      "album_name": "君が笑うまで",
+      "album_type": "single",
+      "artist": "SUDA MASAKI",
+      "artist_id": "6n4SsAp5VjvIBg3s9QCcPX",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851820269f5bc08ff128de7fd68",
+      "is_new": true,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "6DivFyh2s6EftZQrZ7pTfF",
+      "album_name": "BONUS TRACKs beyond ～歓送の歌",
+      "album_type": "album",
+      "artist": "Yasushi Nakanishi",
+      "artist_id": "6LPAJqKRO7d6cJ9GcqdfCh",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048510e5dff34b2f4596f72a7bfba",
+      "is_new": true,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "2qVfX9gdp1zahsxQZiNBiD",
+      "album_name": "Richest (Acoustic)",
+      "album_type": "single",
+      "artist": "Muni Long",
+      "artist_id": "7tjVFCxJdwT4NdrTmjyjQ6",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851728396b7d4bf3ef9bca2d7ab",
+      "is_new": true,
+      "release_date": "2026-12-09"
+    },
     {
       "album_id": "4RYDOhsMiso6M0MVjEeSGf",
       "album_name": "Pieces",
@@ -9,17 +64,17 @@
       "artist_id": "0xFu4Q3oIS4rMAnpwcahA2",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048513f8332d71f7be6b5bdd39787",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-05"
     },
     {
-      "album_id": "4f0siNX58YNzkp3AvLF6qu",
-      "album_name": "Jiyara",
+      "album_id": "72HWLg50GDyo1xEBYxYajK",
+      "album_name": "Not Giving Up On Us",
       "album_type": "single",
-      "artist": "Alesso",
-      "artist_id": "4AVFqumd2ogHFlRbKIjp1t",
+      "artist": "Martin Garrix",
+      "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851d5f67b7891254415507a5576",
+      "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -46,13 +101,13 @@
       "release_date": "2026-12-04"
     },
     {
-      "album_id": "72HWLg50GDyo1xEBYxYajK",
-      "album_name": "Not Giving Up On Us",
+      "album_id": "4f0siNX58YNzkp3AvLF6qu",
+      "album_name": "Jiyara",
       "album_type": "single",
-      "artist": "Martin Garrix",
-      "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
+      "artist": "Alesso",
+      "artist_id": "4AVFqumd2ogHFlRbKIjp1t",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
+      "image": "https://i.scdn.co/image/ab67616d00004851d5f67b7891254415507a5576",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -101,17 +156,6 @@
       "release_date": "2026-12-02"
     },
     {
-      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
-      "album_name": "Lemonade",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
       "album_id": "2MQosps6BzdIMtzICSlA2K",
       "album_name": "Company (Extended Mix)",
       "album_type": "single",
@@ -119,17 +163,6 @@
       "artist_id": "6MDME20pz9RveH9rEXvrOM",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048513c0c80278b8b4c4f7ed02c2a",
-      "is_new": false,
-      "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
-      "album_name": "The Devil's Tax Return: Volume 1",
-      "album_type": "single",
-      "artist": "Galantis",
-      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
       "is_new": false,
       "release_date": "2026-11-27"
     },
@@ -145,13 +178,35 @@
       "release_date": "2026-11-27"
     },
     {
-      "album_id": "3u9tHsZqcbcMtyC6btvsru",
-      "album_name": "AIYOU",
+      "album_id": "3pvRxLHKdKSn6PQGtnGSct",
+      "album_name": "Lemonade",
       "album_type": "single",
-      "artist": "Eve",
-      "artist_id": "58oPVy7oihAEXE0Ott6JOf",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851f64cd1755cc90b337c3a5073",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
+      "album_id": "6tIb2oFOQS6uimJAfx1n9m",
+      "album_name": "The Devil's Tax Return: Volume 1",
+      "album_type": "single",
+      "artist": "Galantis",
+      "artist_id": "4sTQVOfp9vEMCemLw50sbu",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
+      "is_new": false,
+      "release_date": "2026-11-27"
+    },
+    {
+      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
+      "album_name": "Honesty",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
       "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485133cbfa174144b7e9674bf5d4",
+      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
       "is_new": false,
       "release_date": "2026-11-25"
     },
@@ -167,13 +222,13 @@
       "release_date": "2026-11-25"
     },
     {
-      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
-      "album_name": "Honesty",
+      "album_id": "3u9tHsZqcbcMtyC6btvsru",
+      "album_name": "AIYOU",
       "album_type": "single",
-      "artist": "Beverly",
-      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "artist": "Eve",
+      "artist_id": "58oPVy7oihAEXE0Ott6JOf",
       "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
+      "image": "https://i.scdn.co/image/ab67616d0000485133cbfa174144b7e9674bf5d4",
       "is_new": false,
       "release_date": "2026-11-25"
     }
