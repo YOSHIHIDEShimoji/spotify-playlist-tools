@@ -45,20 +45,20 @@
       "month": "2026-11"
     },
     {
-      "count": 180,
+      "count": 198,
       "month": "2026-12"
     }
   ],
   "ms": 1987489094,
-  "new_tracks": 1161,
+  "new_tracks": 1162,
   "peak": {
     "dow": 6,
     "hour": 17
   },
-  "plays": 14859,
+  "plays": 14877,
   "top_artists": [
     {
-      "count": 1804,
+      "count": 1810,
       "name": "OneRepublic"
     },
     {
@@ -94,7 +94,7 @@
       "name": "Maroon 5"
     },
     {
-      "count": 305,
+      "count": 306,
       "name": "Ed Sheeran"
     },
     {
@@ -106,7 +106,7 @@
       "name": "Novelbright"
     },
     {
-      "count": 245,
+      "count": 246,
       "name": "Train"
     },
     {
@@ -114,7 +114,7 @@
       "name": "Shawn Mendes"
     },
     {
-      "count": 179,
+      "count": 180,
       "name": "Bruno Mars"
     },
     {
@@ -126,7 +126,7 @@
       "name": "King Gnu"
     },
     {
-      "count": 145,
+      "count": 146,
       "name": "Kygo"
     },
     {
@@ -134,8 +134,8 @@
       "name": "back number"
     },
     {
-      "count": 133,
-      "name": "LANY"
+      "count": 134,
+      "name": "One Direction"
     }
   ],
   "top_tracks": [
@@ -237,6 +237,14 @@
     },
     {
       "artists": [
+        "Kygo"
+      ],
+      "count": 59,
+      "name": "Lose Somebody",
+      "track_id": "1sgDyuLooyvEML4oHspNza"
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 59,
@@ -250,14 +258,6 @@
       "count": 59,
       "name": "Rich Love (with Seeb)",
       "track_id": "7dOeiXeTSfA1ixaYmQcWu7"
-    },
-    {
-      "artists": [
-        "Kygo"
-      ],
-      "count": 58,
-      "name": "Lose Somebody",
-      "track_id": "1sgDyuLooyvEML4oHspNza"
     },
     {
       "artists": [

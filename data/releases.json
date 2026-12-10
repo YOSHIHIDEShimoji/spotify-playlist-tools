@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:34:28.737102+00:00",
+  "generated_at": "2026-12-10T06:04:08.964749+00:00",
   "items": [
     {
       "album_id": "7nvQ5EkdU4OvsJuTjrfGM1",
@@ -9,29 +9,7 @@
       "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d000048511f7a426bf3b8e4ce6468ee9a",
-      "is_new": true,
-      "release_date": "2026-12-09"
-    },
-    {
-      "album_id": "29cEVwq8cIr5cgWiikxWFL",
-      "album_name": "時が止まった日",
-      "album_type": "single",
-      "artist": "SEKAI NO OWARI",
-      "artist_id": "7HwzlRPa9Ad0I8rK0FPzzK",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048514bb4c5b55301e11c95737fe1",
-      "is_new": true,
-      "release_date": "2026-12-09"
-    },
-    {
-      "album_id": "2T5NVuADz9G0CTD2KsyKYw",
-      "album_name": "君が笑うまで",
-      "album_type": "single",
-      "artist": "SUDA MASAKI",
-      "artist_id": "6n4SsAp5VjvIBg3s9QCcPX",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851820269f5bc08ff128de7fd68",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-09"
     },
     {
@@ -42,7 +20,18 @@
       "artist_id": "6LPAJqKRO7d6cJ9GcqdfCh",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d000048510e5dff34b2f4596f72a7bfba",
-      "is_new": true,
+      "is_new": false,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "2T5NVuADz9G0CTD2KsyKYw",
+      "album_name": "君が笑うまで",
+      "album_type": "single",
+      "artist": "SUDA MASAKI",
+      "artist_id": "6n4SsAp5VjvIBg3s9QCcPX",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851820269f5bc08ff128de7fd68",
+      "is_new": false,
       "release_date": "2026-12-09"
     },
     {
@@ -53,7 +42,18 @@
       "artist_id": "7tjVFCxJdwT4NdrTmjyjQ6",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851728396b7d4bf3ef9bca2d7ab",
-      "is_new": true,
+      "is_new": false,
+      "release_date": "2026-12-09"
+    },
+    {
+      "album_id": "29cEVwq8cIr5cgWiikxWFL",
+      "album_name": "時が止まった日",
+      "album_type": "single",
+      "artist": "SEKAI NO OWARI",
+      "artist_id": "7HwzlRPa9Ad0I8rK0FPzzK",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048514bb4c5b55301e11c95737fe1",
+      "is_new": false,
       "release_date": "2026-12-09"
     },
     {
@@ -68,6 +68,17 @@
       "release_date": "2026-12-05"
     },
     {
+      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
+      "album_name": "Borrowed",
+      "album_type": "album",
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048511c5e7e470ea2cc16703e1cf2",
+      "is_new": false,
+      "release_date": "2026-12-04"
+    },
+    {
       "album_id": "72HWLg50GDyo1xEBYxYajK",
       "album_name": "Not Giving Up On Us",
       "album_type": "single",
@@ -75,17 +86,6 @@
       "artist_id": "60d24wfXkVzDSfLS6hyCjZ",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048515a2521c1ea2e6f27690b6ee1",
-      "is_new": false,
-      "release_date": "2026-12-04"
-    },
-    {
-      "album_id": "2d539z6eylorr2b4OZsk7s",
-      "album_name": "雪より先に",
-      "album_type": "single",
-      "artist": "SG",
-      "artist_id": "216arN9tLMMn2ltwEAxmF5",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048517acfa57dad583720fa963eca",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -112,13 +112,13 @@
       "release_date": "2026-12-04"
     },
     {
-      "album_id": "2KJIF2dSR2WmoNRQfkjLJI",
-      "album_name": "Borrowed",
-      "album_type": "album",
-      "artist": "The Goo Goo Dolls",
-      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048511c5e7e470ea2cc16703e1cf2",
+      "album_id": "2d539z6eylorr2b4OZsk7s",
+      "album_name": "雪より先に",
+      "album_type": "single",
+      "artist": "SG",
+      "artist_id": "216arN9tLMMn2ltwEAxmF5",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d000048517acfa57dad583720fa963eca",
       "is_new": false,
       "release_date": "2026-12-04"
     },
@@ -198,39 +198,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851e7816b40f7679c19b2602c2a",
       "is_new": false,
       "release_date": "2026-11-27"
-    },
-    {
-      "album_id": "0ZQk4MWPeiROv3AipQEXdK",
-      "album_name": "Honesty",
-      "album_type": "single",
-      "artist": "Beverly",
-      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485171f749d01a27b8ee849ab621",
-      "is_new": false,
-      "release_date": "2026-11-25"
-    },
-    {
-      "album_id": "6NWKcj82F5EDqqxNh4J68Z",
-      "album_name": "kettle",
-      "album_type": "album",
-      "artist": "SPITZ",
-      "artist_id": "5kjGRHClVacSyllOUqU1S0",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851c4d9f5dfb8abb7c506dfa44f",
-      "is_new": false,
-      "release_date": "2026-11-25"
-    },
-    {
-      "album_id": "3u9tHsZqcbcMtyC6btvsru",
-      "album_name": "AIYOU",
-      "album_type": "single",
-      "artist": "Eve",
-      "artist_id": "58oPVy7oihAEXE0Ott6JOf",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d0000485133cbfa174144b7e9674bf5d4",
-      "is_new": false,
-      "release_date": "2026-11-25"
     }
   ]
 }
