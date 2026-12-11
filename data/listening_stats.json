@@ -28,7 +28,7 @@
       "artists": [
         "Naomi Scott"
       ],
-      "count": 275,
+      "count": 276,
       "name": "Speechless (Full)",
       "track_id": "0XPsOSYzDJZJArevQNm2AR"
     },
@@ -434,6 +434,14 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 121,
+      "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
+      "track_id": "1WutVejYvP7220sofj3xId"
+    },
+    {
+      "artists": [
         "SPITZ"
       ],
       "count": 121,
@@ -447,14 +455,6 @@
       "count": 120,
       "name": "黄色",
       "track_id": "1MwOfRqCALxvx9keUhGCdV"
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 120,
-      "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
-      "track_id": "1WutVejYvP7220sofj3xId"
     },
     {
       "artists": [
@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-10T06:01:06.879573+00:00",
+  "generated_at": "2026-12-11T07:53:00.717343+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,7 +813,7 @@
       5000,
       10000
     ],
-    "total": 66559
+    "total": 66581
   },
   "since": "2019-09-05T13:21:59Z",
   "streak": 18,
@@ -1178,6 +1178,54 @@
       "count": 1,
       "name": "Lose Somebody",
       "track_id": "1sgDyuLooyvEML4oHspNza"
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 1,
+      "name": "エンディング",
+      "track_id": "3ouqjpjnDx317thF338oG4"
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 1,
+      "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
+      "track_id": "1WutVejYvP7220sofj3xId"
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 1,
+      "name": "わたがし",
+      "track_id": "37rQZTnbIE9JRJYzX2wCiw"
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 1,
+      "name": "大不正解",
+      "track_id": "25uNN8plmZmN5wBd4F7vEw"
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 1,
+      "name": "ハッピーエンド",
+      "track_id": "0ssEfLe9aqPhMmLXKqBw6J"
+    },
+    {
+      "artists": [
+        "kariyushi58"
+      ],
+      "count": 1,
+      "name": "アンマー",
+      "track_id": "0ShOMmXTJmLMDAN3G40Vqu"
     }
   ]
 }
