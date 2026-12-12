@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T07:53:49.039053+00:00",
+  "generated_at": "2026-12-12T07:58:31.143003+00:00",
   "totals": {
     "artists": 1420,
-    "days": 2183,
+    "days": 2184,
     "ms": 12440720283,
-    "plays": 66581,
+    "plays": 66583,
     "since": "2019-09-05",
-    "tracks": 4883
+    "tracks": 4884
   },
   "tracks": [
     {
@@ -19926,6 +19926,21 @@
     },
     {
       "artists": [
+        "Justin Bieber"
+      ],
+      "count": 14,
+      "first": "2026-05-09",
+      "id": "3UGIZ8qcrMTwzLbx6Kttqt",
+      "image": "https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e",
+      "last": "2026-12-12",
+      "ms": 856665,
+      "name": "Boyfriend",
+      "years": {
+        "2026": 14
+      }
+    },
+    {
+      "artists": [
         "Maroon 5"
       ],
       "count": 14,
@@ -20440,21 +20455,6 @@
         "2023": 2,
         "2025": 1,
         "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "Justin Bieber"
-      ],
-      "count": 13,
-      "first": "2026-05-09",
-      "id": "3UGIZ8qcrMTwzLbx6Kttqt",
-      "image": "https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e",
-      "last": "2026-11-29",
-      "ms": 856665,
-      "name": "Boyfriend",
-      "years": {
-        "2026": 13
       }
     },
     {
@@ -65294,6 +65294,21 @@
       "name": "SOULSOUP",
       "years": {
         "2023": 1
+      }
+    },
+    {
+      "artists": [
+        "Lil Nas X"
+      ],
+      "count": 1,
+      "first": "2026-12-12",
+      "id": "38T0tPVZHcPZyhtOcCP7pF",
+      "image": "https://i.scdn.co/image/ab67616d0000485104cd9a1664fb4539a55643fe",
+      "last": "2026-12-12",
+      "ms": 0,
+      "name": "STAR WALKIN' (League of Legends Worlds Anthem)",
+      "years": {
+        "2026": 1
       }
     },
     {
