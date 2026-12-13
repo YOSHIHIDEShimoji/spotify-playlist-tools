@@ -45,7 +45,7 @@
       "month": "2026-11"
     },
     {
-      "count": 222,
+      "count": 240,
       "month": "2026-12"
     }
   ],
@@ -55,7 +55,7 @@
     "dow": 6,
     "hour": 17
   },
-  "plays": 14901,
+  "plays": 14919,
   "top_artists": [
     {
       "count": 1811,
@@ -66,11 +66,11 @@
       "name": "The Beatles"
     },
     {
-      "count": 781,
+      "count": 785,
       "name": "Charlie Puth"
     },
     {
-      "count": 506,
+      "count": 507,
       "name": "Taylor Swift"
     },
     {
@@ -90,7 +90,7 @@
       "name": "Justin Bieber"
     },
     {
-      "count": 365,
+      "count": 366,
       "name": "Maroon 5"
     },
     {
@@ -114,7 +114,7 @@
       "name": "Shawn Mendes"
     },
     {
-      "count": 180,
+      "count": 181,
       "name": "Bruno Mars"
     },
     {
@@ -205,19 +205,19 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 62,
+      "name": "Sugar",
+      "track_id": "6eV7eK07znOHcKz3bzEmpS"
+    },
+    {
+      "artists": [
         "HUNTR/X"
       ],
       "count": 61,
       "name": "Golden",
       "track_id": "1CPZ5BxNNd0n0nF4Orb9JS"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 61,
-      "name": "Sugar",
-      "track_id": "6eV7eK07znOHcKz3bzEmpS"
     },
     {
       "artists": [
