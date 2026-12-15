@@ -306,13 +306,13 @@
     ],
     "short_term": [
       {
-        "id": "3WrFJ7ztbogyGnTHbHJFl2",
-        "name": "The Beatles",
+        "id": "5Pwc4xIPtQLFEnJriah9YJ",
+        "name": "OneRepublic",
         "rank": 1
       },
       {
-        "id": "5Pwc4xIPtQLFEnJriah9YJ",
-        "name": "OneRepublic",
+        "id": "3WrFJ7ztbogyGnTHbHJFl2",
+        "name": "The Beatles",
         "rank": 2
       },
       {
@@ -321,28 +321,28 @@
         "rank": 3
       },
       {
-        "id": "7hr9W3IjXcm3UlLY7guLk5",
-        "name": "Henry Moodie",
+        "id": "1uNFoZAHBGtllmzznpCI3s",
+        "name": "Justin Bieber",
         "rank": 4
       },
       {
-        "id": "1uNFoZAHBGtllmzznpCI3s",
-        "name": "Justin Bieber",
+        "id": "7hr9W3IjXcm3UlLY7guLk5",
+        "name": "Henry Moodie",
         "rank": 5
-      },
-      {
-        "id": "5Vo1hnCRmCM6M4thZCInCj",
-        "name": "OFFICIAL HIGE DANDISM",
-        "rank": 6
       },
       {
         "id": "6rs1KAoQnFalSqSU4LTh8g",
         "name": "back number",
-        "rank": 7
+        "rank": 6
       },
       {
         "id": "49tQo2QULno7gxHutgccqF",
         "name": "LANY",
+        "rank": 7
+      },
+      {
+        "id": "5Vo1hnCRmCM6M4thZCInCj",
+        "name": "OFFICIAL HIGE DANDISM",
         "rank": 8
       },
       {
@@ -356,8 +356,8 @@
         "rank": 10
       },
       {
-        "id": "6eUKZXaKkcviH0Ku9w2n3V",
-        "name": "Ed Sheeran",
+        "id": "4gzpq5DPGxSnKTe4SA8HAU",
+        "name": "Coldplay",
         "rank": 11
       },
       {
@@ -366,13 +366,13 @@
         "rank": 12
       },
       {
-        "id": "7n2wHs1TKAczGzO7Dd2rGr",
-        "name": "Shawn Mendes",
+        "id": "6eUKZXaKkcviH0Ku9w2n3V",
+        "name": "Ed Sheeran",
         "rank": 13
       },
       {
-        "id": "06HL4z0CvFAxyc27GXpf02",
-        "name": "Taylor Swift",
+        "id": "7n2wHs1TKAczGzO7Dd2rGr",
+        "name": "Shawn Mendes",
         "rank": 14
       },
       {
@@ -381,18 +381,18 @@
         "rank": 15
       },
       {
-        "id": "23fqKkggKUBHNkbKtXEls4",
-        "name": "Kygo",
+        "id": "5kjGRHClVacSyllOUqU1S0",
+        "name": "SPITZ",
         "rank": 16
       },
       {
-        "id": "5kjGRHClVacSyllOUqU1S0",
-        "name": "SPITZ",
+        "id": "6jJ0s89eD6GaHleKKya26X",
+        "name": "Katy Perry",
         "rank": 17
       },
       {
-        "id": "4gzpq5DPGxSnKTe4SA8HAU",
-        "name": "Coldplay",
+        "id": "06HL4z0CvFAxyc27GXpf02",
+        "name": "Taylor Swift",
         "rank": 18
       },
       {
@@ -426,18 +426,18 @@
         "rank": 24
       },
       {
-        "id": "4AK6F7OLvEQ5QYCBNiQWHq",
-        "name": "One Direction",
+        "id": "23fqKkggKUBHNkbKtXEls4",
+        "name": "Kygo",
         "rank": 25
+      },
+      {
+        "id": "5ZsFI1h6hIdQRw2ti0hz81",
+        "name": "ZAYN",
+        "rank": 26
       },
       {
         "id": "64KEffDW9EtZ1y2vBYgq8T",
         "name": "Marshmello",
-        "rank": 26
-      },
-      {
-        "id": "6jJ0s89eD6GaHleKKya26X",
-        "name": "Katy Perry",
         "rank": 27
       },
       {
@@ -457,7 +457,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-14T06:01:45.916876+00:00",
+  "generated_at": "2026-12-15T12:21:55.294776+00:00",
   "tracks": {
     "long_term": [
       {
@@ -935,12 +935,21 @@
       },
       {
         "artists": [
+          "Henry Moodie"
+        ],
+        "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
+        "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
+        "name": "drunk text",
+        "rank": 23
+      },
+      {
+        "artists": [
           "Novelbright"
         ],
         "id": "2jS3Oo8GqrhrBDAeU1stum",
         "image": "https://i.scdn.co/image/ab67616d0000485181c4e874cf884152aded3783",
         "name": "アイビー",
-        "rank": 23
+        "rank": 24
       },
       {
         "artists": [
@@ -949,7 +958,7 @@
         "id": "2LsFnG9KYkWSk8dVopmHw2",
         "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
         "name": "RUNAWAY",
-        "rank": 24
+        "rank": 25
       },
       {
         "artists": [
@@ -958,7 +967,7 @@
         "id": "6aDsgHPZsMztSbZernzlF8",
         "image": "https://i.scdn.co/image/ab67616d000048512e2889865b7b05955c1d3bcf",
         "name": "Someday",
-        "rank": 25
+        "rank": 26
       },
       {
         "artists": [
@@ -967,7 +976,7 @@
         "id": "2kLWSmKHhfUBepkIA9oNe5",
         "image": "https://i.scdn.co/image/ab67616d0000485119eb8cff3ed753683309e485",
         "name": "Abyss - from Kaiju No. 8",
-        "rank": 26
+        "rank": 27
       },
       {
         "artists": [
@@ -976,7 +985,7 @@
         "id": "17Vqwvat9EmRmfDvmYqoi0",
         "image": "https://i.scdn.co/image/ab67616d000048511d582a27bf16b563991487cd",
         "name": "Give Me Something (for Arknights Endfield)",
-        "rank": 27
+        "rank": 28
       },
       {
         "artists": [
@@ -985,7 +994,7 @@
         "id": "3FK9wVJHNdJhqVPbIcoZsn",
         "image": "https://i.scdn.co/image/ab67616d00004851ee6a59212d632b1c2945e0c0",
         "name": "Need Your Love",
-        "rank": 28
+        "rank": 29
       },
       {
         "artists": [
@@ -995,15 +1004,6 @@
         "id": "7pYfyrMNPn3wtoCyqcTVoI",
         "image": "https://i.scdn.co/image/ab67616d000048519585ff55fff75c5c07a619cb",
         "name": "Moves Like Jagger - Studio Recording From \"The Voice\" Performance",
-        "rank": 29
-      },
-      {
-        "artists": [
-          "Henry Moodie"
-        ],
-        "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
-        "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
-        "name": "drunk text",
         "rank": 30
       }
     ],
@@ -1084,30 +1084,12 @@
       },
       {
         "artists": [
-          "OneRepublic"
-        ],
-        "id": "5MvWvLJXqaOc5XOpMbAPkQ",
-        "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
-        "name": "Wherever I Go",
-        "rank": 9
-      },
-      {
-        "artists": [
           "Mao"
         ],
         "id": "6FEABJMKAHeFuz3OrKw5ix",
         "image": "https://i.scdn.co/image/ab67616d0000485175aaf44757bb574e4c094817",
         "name": "夢をかなえてドラえもん",
-        "rank": 10
-      },
-      {
-        "artists": [
-          "OneRepublic"
-        ],
-        "id": "6eZEuLvZDa5cQy8bX22oZT",
-        "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
-        "name": "Hurt",
-        "rank": 11
+        "rank": 9
       },
       {
         "artists": [
@@ -1116,7 +1098,7 @@
         "id": "1NNAI51EuoRWw1ydX1zV7S",
         "image": "https://i.scdn.co/image/ab67616d00004851fc8633e22a7dba6aab817bff",
         "name": "Daylight",
-        "rank": 12
+        "rank": 10
       },
       {
         "artists": [
@@ -1126,16 +1108,7 @@
         "id": "7fa9MBXhVfQ8P8Df9OEbD8",
         "image": "https://i.scdn.co/image/ab67616d00004851deae7d931928fc1543e70203",
         "name": "Girls Like You (feat. Cardi B) - Cardi B Version",
-        "rank": 13
-      },
-      {
-        "artists": [
-          "OneRepublic"
-        ],
-        "id": "4zlKxtOh6Ejd4PJa9145dX",
-        "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
-        "name": "Marchin On - 2026 Remastered",
-        "rank": 14
+        "rank": 11
       },
       {
         "artists": [
@@ -1145,7 +1118,7 @@
         "id": "7dOeiXeTSfA1ixaYmQcWu7",
         "image": "https://i.scdn.co/image/ab67616d000048514f5e1977bd05425f3ea1a2bf",
         "name": "Rich Love (with Seeb)",
-        "rank": 15
+        "rank": 12
       },
       {
         "artists": [
@@ -1155,25 +1128,25 @@
         "id": "7ywfu5Bo7wKZW2WMwLpSOg",
         "image": "https://i.scdn.co/image/ab67616d000048516718021b938b9cb9b279aa33",
         "name": "LOST IN PARADISE",
-        "rank": 16
+        "rank": 13
       },
       {
         "artists": [
-          "The Beatles"
+          "OneRepublic"
         ],
-        "id": "3VbGCXWRiouAq8VyMYN2MI",
-        "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-        "name": "Love Me Do - Remastered 2009",
-        "rank": 17
+        "id": "6eZEuLvZDa5cQy8bX22oZT",
+        "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
+        "name": "Hurt",
+        "rank": 14
       },
       {
         "artists": [
-          "ellis"
+          "OneRepublic"
         ],
-        "id": "0IeF66D9oZJIUzo1p8tifq",
-        "image": "https://i.scdn.co/image/ab67616d0000485185b4aa0db466f09dc4354ee7",
-        "name": "Clear My Head",
-        "rank": 18
+        "id": "4zlKxtOh6Ejd4PJa9145dX",
+        "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
+        "name": "Marchin On - 2026 Remastered",
+        "rank": 15
       },
       {
         "artists": [
@@ -1182,7 +1155,7 @@
         "id": "2tpWsVSb9UEmDRxAl1zhX1",
         "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
         "name": "Counting Stars",
-        "rank": 19
+        "rank": 16
       },
       {
         "artists": [
@@ -1191,7 +1164,7 @@
         "id": "1nE1VjP943pIuFdNWcLgYM",
         "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
         "name": "Feel Again - With Heartbeats",
-        "rank": 20
+        "rank": 17
       },
       {
         "artists": [
@@ -1200,7 +1173,7 @@
         "id": "2kLWSmKHhfUBepkIA9oNe5",
         "image": "https://i.scdn.co/image/ab67616d0000485119eb8cff3ed753683309e485",
         "name": "Abyss - from Kaiju No. 8",
-        "rank": 21
+        "rank": 18
       },
       {
         "artists": [
@@ -1209,16 +1182,16 @@
         "id": "4fYte8ZvTK14NEhAOZocBi",
         "image": "https://i.scdn.co/image/ab67616d00004851fedd3df3fa6f52c42fbb9e08",
         "name": "I Ain't Worried",
-        "rank": 22
+        "rank": 19
       },
       {
         "artists": [
-          "Katy Perry"
+          "OneRepublic"
         ],
-        "id": "4r6eNCsrZnQWJzzvFh4nlg",
-        "image": "https://i.scdn.co/image/ab67616d00004851d20c38f295039520d688a888",
-        "name": "Firework",
-        "rank": 23
+        "id": "5MvWvLJXqaOc5XOpMbAPkQ",
+        "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
+        "name": "Wherever I Go",
+        "rank": 20
       },
       {
         "artists": [
@@ -1227,16 +1200,7 @@
         "id": "6zKrj4SomgfbvsfuTAuElE",
         "image": "https://i.scdn.co/image/ab67616d00004851c8ef608c30067dd8d3a80f56",
         "name": "Want to Want Me",
-        "rank": 24
-      },
-      {
-        "artists": [
-          "The Beatles"
-        ],
-        "id": "0iwo02NoGqyooxs81iEkz3",
-        "image": "https://i.scdn.co/image/ab67616d000048516e3d3c964df32136fb1cd594",
-        "name": "The Ballad Of John And Yoko - Remastered 2009",
-        "rank": 25
+        "rank": 21
       },
       {
         "artists": [
@@ -1245,34 +1209,25 @@
         "id": "1VHL1PIkhDwWbFc65xHwOr",
         "image": "https://i.scdn.co/image/ab67616d000048517b5dacdec4e8cc4ce9b93665",
         "name": "愛とか恋とか",
-        "rank": 26
+        "rank": 22
       },
       {
         "artists": [
-          "OneRepublic"
+          "Henry Moodie"
         ],
-        "id": "2ndG3pjTjbUWaJxFo9dWi8",
-        "image": "https://i.scdn.co/image/ab67616d000048519590d8a74a43f820bd11a638",
-        "name": "Invincible - from Kaiju No. 8",
-        "rank": 27
+        "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
+        "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
+        "name": "drunk text",
+        "rank": 23
       },
       {
         "artists": [
           "The Beatles"
         ],
-        "id": "3m7V717IKZqZLW5qUIOxdD",
-        "image": "https://i.scdn.co/image/ab67616d000048516e3d3c964df32136fb1cd594",
-        "name": "Hey Jude - Remastered 2009",
-        "rank": 28
-      },
-      {
-        "artists": [
-          "One Direction"
-        ],
-        "id": "4cluDES4hQEUhmXj6TXkSo",
-        "image": "https://i.scdn.co/image/ab67616d000048514a5584795dc73860653a9a3e",
-        "name": "What Makes You Beautiful",
-        "rank": 29
+        "id": "3VbGCXWRiouAq8VyMYN2MI",
+        "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
+        "name": "Love Me Do - Remastered 2009",
+        "rank": 24
       },
       {
         "artists": [
@@ -1281,6 +1236,51 @@
         "id": "4ekUX4pWizXXksJe0JfS9U",
         "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
         "name": "It Won't Be Long - Remastered 2009",
+        "rank": 25
+      },
+      {
+        "artists": [
+          "Bruno Mars"
+        ],
+        "id": "4i4BVY2JiH4mDSLIBdNGKD",
+        "image": "https://i.scdn.co/image/ab67616d000048513eb8dc748f7efb1470f74395",
+        "name": "On My Soul",
+        "rank": 26
+      },
+      {
+        "artists": [
+          "Katy Perry"
+        ],
+        "id": "4r6eNCsrZnQWJzzvFh4nlg",
+        "image": "https://i.scdn.co/image/ab67616d00004851d20c38f295039520d688a888",
+        "name": "Firework",
+        "rank": 27
+      },
+      {
+        "artists": [
+          "OneRepublic"
+        ],
+        "id": "5cVsKS86lK5VVKvdvgEZ1X",
+        "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
+        "name": "Heaven",
+        "rank": 28
+      },
+      {
+        "artists": [
+          "Shawn Mendes"
+        ],
+        "id": "6E0U3OTvJwFvc8rmTqZiBK",
+        "image": "https://i.scdn.co/image/ab67616d000048515f981eee6ccc05d8eb1f1c4d",
+        "name": "Show You",
+        "rank": 29
+      },
+      {
+        "artists": [
+          "OneRepublic"
+        ],
+        "id": "7BJmqCLX37kEjiPhIYEpgh",
+        "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
+        "name": "Future Looks Good",
         "rank": 30
       }
     ]
