@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T07:35:39.511135+00:00",
+  "generated_at": "2026-12-16T22:51:27.716625+00:00",
   "totals": {
     "artists": 1423,
     "days": 2187,
     "ms": 12440720283,
-    "plays": 66658,
+    "plays": 66661,
     "since": "2019-09-05",
     "tracks": 4885
   },
@@ -14266,6 +14266,22 @@
     },
     {
       "artists": [
+        "Henry Moodie"
+      ],
+      "count": 30,
+      "first": "2026-07-11",
+      "id": "48FfsXjz8rd8CLhnIwWQNw",
+      "image": "https://i.scdn.co/image/ab67616d00004851742e1cbfe1c662efa9783a59",
+      "last": "2026-12-16",
+      "ms": 1337950,
+      "name": "MISS U",
+      "short": 1,
+      "years": {
+        "2026": 30
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 30,
@@ -14501,22 +14517,6 @@
         "2024": 10,
         "2025": 6,
         "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "Henry Moodie"
-      ],
-      "count": 28,
-      "first": "2026-07-11",
-      "id": "48FfsXjz8rd8CLhnIwWQNw",
-      "image": "https://i.scdn.co/image/ab67616d00004851742e1cbfe1c662efa9783a59",
-      "last": "2026-12-06",
-      "ms": 1337950,
-      "name": "MISS U",
-      "short": 1,
-      "years": {
-        "2026": 28
       }
     },
     {
@@ -26631,6 +26631,21 @@
     },
     {
       "artists": [
+        "Bon Jovi"
+      ],
+      "count": 7,
+      "first": "2026-05-28",
+      "id": "6tVwi09OwB7zVYV0NUajeP",
+      "image": "https://i.scdn.co/image/ab67616d00004851fd165ff58dd045a9e75c0623",
+      "last": "2026-12-16",
+      "ms": 730479,
+      "name": "We Weren't Born To Follow",
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "Imagine Dragons"
       ],
       "count": 7,
@@ -27943,21 +27958,6 @@
       "last": "2026-10-25",
       "ms": 240160,
       "name": "We Remain - From “The Hunger Games: Catching Fire” Soundtrack",
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "Bon Jovi"
-      ],
-      "count": 6,
-      "first": "2026-05-28",
-      "id": "6tVwi09OwB7zVYV0NUajeP",
-      "image": "https://i.scdn.co/image/ab67616d00004851fd165ff58dd045a9e75c0623",
-      "last": "2026-11-29",
-      "ms": 730479,
-      "name": "We Weren't Born To Follow",
       "years": {
         "2026": 6
       }

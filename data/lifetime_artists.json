@@ -297,6 +297,19 @@
       }
     },
     {
+      "count": 432,
+      "first": "2026-03-31",
+      "id": "7hr9W3IjXcm3UlLY7guLk5",
+      "image": "https://i.scdn.co/image/ab67616100005174eb112262ba2e60bf90053a02",
+      "last": "2026-12-16",
+      "ms": 19430514,
+      "name": "Henry Moodie",
+      "tracks": 30,
+      "years": {
+        "2026": 432
+      }
+    },
+    {
       "count": 430,
       "first": "2021-07-21",
       "id": "6eUKZXaKkcviH0Ku9w2n3V",
@@ -312,19 +325,6 @@
         "2024": 8,
         "2025": 66,
         "2026": 310
-      }
-    },
-    {
-      "count": 430,
-      "first": "2026-03-31",
-      "id": "7hr9W3IjXcm3UlLY7guLk5",
-      "image": "https://i.scdn.co/image/ab67616100005174eb112262ba2e60bf90053a02",
-      "last": "2026-12-15",
-      "ms": 19430514,
-      "name": "Henry Moodie",
-      "tracks": 30,
-      "years": {
-        "2026": 430
       }
     },
     {
@@ -2532,11 +2532,11 @@
       }
     },
     {
-      "count": 60,
+      "count": 61,
       "first": "2021-08-06",
       "id": "58lV9VcRSjABbAbfWS6skp",
       "image": "https://i.scdn.co/image/ab6761610000517452aade0d2ea19706074da4b9",
-      "last": "2026-12-10",
+      "last": "2026-12-16",
       "ms": 11926401,
       "name": "Bon Jovi",
       "tracks": 25,
@@ -2544,7 +2544,7 @@
         "2021": 2,
         "2023": 3,
         "2025": 2,
-        "2026": 53
+        "2026": 54
       }
     },
     {
@@ -19306,5 +19306,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-16T07:35:39.498588+00:00"
+  "generated_at": "2026-12-16T22:51:27.697271+00:00"
 }
