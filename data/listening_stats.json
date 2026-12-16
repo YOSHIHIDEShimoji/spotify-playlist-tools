@@ -562,6 +562,14 @@
     },
     {
       "artists": [
+        "The Weeknd"
+      ],
+      "count": 113,
+      "name": "Save Your Tears",
+      "track_id": "5QO79kh1waicV47BqGRL3g"
+    },
+    {
+      "artists": [
         "Mao"
       ],
       "count": 113,
@@ -575,14 +583,6 @@
       "count": 112,
       "name": "Here Comes The Sun - Remastered 2009",
       "track_id": "6dGnYIeXmHdcikdzNNDMm2"
-    },
-    {
-      "artists": [
-        "The Weeknd"
-      ],
-      "count": 112,
-      "name": "Save Your Tears",
-      "track_id": "5QO79kh1waicV47BqGRL3g"
     },
     {
       "artists": [
@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-15T12:20:10.351501+00:00",
+  "generated_at": "2026-12-16T07:34:50.740804+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,10 +813,10 @@
       5000,
       10000
     ],
-    "total": 66650
+    "total": 66658
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 2,
+  "streak": 3,
   "weekly_top": [
     {
       "artists": [
@@ -844,12 +844,28 @@
     },
     {
       "artists": [
+        "Justin Bieber"
+      ],
+      "count": 2,
+      "name": "GO BABY",
+      "track_id": "01p5urrGw5fuFCcfT7PBgc"
+    },
+    {
+      "artists": [
         "David Guetta",
         "Ryan Tedder"
       ],
       "count": 2,
       "name": "S.T.O.P",
       "track_id": "37TgrDSXlOQI1mAqASPI7F"
+    },
+    {
+      "artists": [
+        "LANY"
+      ],
+      "count": 2,
+      "name": "Alonica",
+      "track_id": "25wNGoRO6hViX3AIPPFjpo"
     },
     {
       "artists": [
@@ -1080,14 +1096,6 @@
     },
     {
       "artists": [
-        "Justin Bieber"
-      ],
-      "count": 1,
-      "name": "GO BABY",
-      "track_id": "01p5urrGw5fuFCcfT7PBgc"
-    },
-    {
-      "artists": [
         "fun."
       ],
       "count": 1,
@@ -1174,6 +1182,46 @@
       "count": 1,
       "name": "Be Kind",
       "track_id": "37wMw58jtlDmjKQ20bhsVf"
+    },
+    {
+      "artists": [
+        "Fall Out Boy"
+      ],
+      "count": 1,
+      "name": "The Phoenix",
+      "track_id": "7Cis8B5HNb2m975ncjrqXD"
+    },
+    {
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "count": 1,
+      "name": "Walking The Wire",
+      "track_id": "1y3bE5i57eUm3hfLAc7h08"
+    },
+    {
+      "artists": [
+        "Miley Cyrus"
+      ],
+      "count": 1,
+      "name": "Angels Like You",
+      "track_id": "1daDRI9ahBonbWD8YcxOIB"
+    },
+    {
+      "artists": [
+        "The Weeknd"
+      ],
+      "count": 1,
+      "name": "Save Your Tears",
+      "track_id": "5QO79kh1waicV47BqGRL3g"
+    },
+    {
+      "artists": [
+        "Carly Rae Jepsen"
+      ],
+      "count": 1,
+      "name": "I Really Like You",
+      "track_id": "2BaXRCVgn621xHOGoFSuW5"
     }
   ]
 }

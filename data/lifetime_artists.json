@@ -328,11 +328,11 @@
       }
     },
     {
-      "count": 406,
+      "count": 407,
       "first": "2021-03-14",
       "id": "1uNFoZAHBGtllmzznpCI3s",
       "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "ms": 58614017,
       "name": "Justin Bieber",
       "tracks": 51,
@@ -340,7 +340,7 @@
         "2021": 12,
         "2023": 5,
         "2025": 19,
-        "2026": 370
+        "2026": 371
       }
     },
     {
@@ -488,16 +488,16 @@
       }
     },
     {
-      "count": 301,
+      "count": 303,
       "first": "2026-06-14",
       "id": "49tQo2QULno7gxHutgccqF",
       "image": "https://i.scdn.co/image/ab676161000051748218332656745840f9ed0a50",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "ms": 27469299,
       "name": "LANY",
       "tracks": 40,
       "years": {
-        "2026": 301
+        "2026": 303
       }
     },
     {
@@ -620,11 +620,11 @@
       }
     },
     {
-      "count": 249,
+      "count": 250,
       "first": "2021-03-06",
       "id": "1Xyo4u8uXC1ZmMpatF05PJ",
       "image": "https://i.scdn.co/image/ab67616100005174c1719ac9e6a75c1c25835018",
-      "last": "2026-12-12",
+      "last": "2026-12-16",
       "ms": 48369716,
       "name": "The Weeknd",
       "tracks": 23,
@@ -634,7 +634,7 @@
         "2023": 14,
         "2024": 19,
         "2025": 50,
-        "2026": 61
+        "2026": 62
       }
     },
     {
@@ -888,11 +888,11 @@
       }
     },
     {
-      "count": 177,
+      "count": 178,
       "first": "2020-12-07",
       "id": "6sFIWsNpZYqfjUpaCgueju",
       "image": "https://i.scdn.co/image/ab6761610000517455e3a8d4fe7f0053fffca258",
-      "last": "2026-12-14",
+      "last": "2026-12-16",
       "ms": 32427727,
       "name": "Carly Rae Jepsen",
       "tracks": 4,
@@ -903,7 +903,7 @@
         "2023": 12,
         "2024": 10,
         "2025": 30,
-        "2026": 33
+        "2026": 34
       }
     },
     {
@@ -1014,17 +1014,17 @@
       }
     },
     {
-      "count": 153,
+      "count": 154,
       "first": "2025-02-23",
       "id": "4UXqAaa6dQYAk18Lv7PEgX",
       "image": "https://i.scdn.co/image/ab67616100005174362011ebe6064c38e97e9aac",
-      "last": "2026-12-14",
+      "last": "2026-12-16",
       "ms": 30400737,
       "name": "Fall Out Boy",
       "tracks": 7,
       "years": {
         "2025": 91,
-        "2026": 62
+        "2026": 63
       }
     },
     {
@@ -1187,11 +1187,11 @@
       }
     },
     {
-      "count": 130,
+      "count": 131,
       "first": "2021-03-14",
       "id": "53XhwfbYqKCa1cC15pYq2q",
       "image": "https://i.scdn.co/image/ab67616100005174ab47d8dae2b24f5afe7f9d38",
-      "last": "2026-12-14",
+      "last": "2026-12-16",
       "ms": 23711550,
       "name": "Imagine Dragons",
       "tracks": 13,
@@ -1201,7 +1201,7 @@
         "2023": 3,
         "2024": 4,
         "2025": 52,
-        "2026": 62
+        "2026": 63
       }
     },
     {
@@ -6493,6 +6493,20 @@
     },
     {
       "count": 6,
+      "first": "2023-03-19",
+      "id": "5YGY8feqx7naU7z4HrwZM6",
+      "image": "https://i.scdn.co/image/ab67616100005174b14a2f1cede69cef4fb03b60",
+      "last": "2026-12-16",
+      "ms": 597654,
+      "name": "Miley Cyrus",
+      "tracks": 2,
+      "years": {
+        "2023": 2,
+        "2026": 4
+      }
+    },
+    {
+      "count": 6,
       "first": "2026-05-13",
       "id": "2DYDFBqoaBP2i9XrTGpOgF",
       "image": "https://i.scdn.co/image/ab67616100005174b6b8aff1c533e9873b17e312",
@@ -6924,20 +6938,6 @@
       "tracks": 1,
       "years": {
         "2026": 5
-      }
-    },
-    {
-      "count": 5,
-      "first": "2023-03-19",
-      "id": "5YGY8feqx7naU7z4HrwZM6",
-      "image": "https://i.scdn.co/image/ab67616100005174b14a2f1cede69cef4fb03b60",
-      "last": "2026-11-29",
-      "ms": 597654,
-      "name": "Miley Cyrus",
-      "tracks": 2,
-      "years": {
-        "2023": 2,
-        "2026": 3
       }
     },
     {
@@ -19306,5 +19306,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-15T12:21:04.962819+00:00"
+  "generated_at": "2026-12-16T07:35:39.498588+00:00"
 }
