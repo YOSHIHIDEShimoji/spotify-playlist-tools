@@ -184,18 +184,18 @@
         "rank": 6
       },
       {
+        "id": "6VuMaDnrHyPL1p4EHjYLi7",
+        "name": "Charlie Puth",
+        "rank": 7
+      },
+      {
         "id": "06HL4z0CvFAxyc27GXpf02",
         "name": "Taylor Swift",
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "6eUKZXaKkcviH0Ku9w2n3V",
         "name": "Ed Sheeran",
-        "rank": 8
-      },
-      {
-        "id": "6VuMaDnrHyPL1p4EHjYLi7",
-        "name": "Charlie Puth",
         "rank": 9
       },
       {
@@ -311,13 +311,13 @@
         "rank": 1
       },
       {
-        "id": "3WrFJ7ztbogyGnTHbHJFl2",
-        "name": "The Beatles",
+        "id": "04gDigrS5kc9YWfZHwBETP",
+        "name": "Maroon 5",
         "rank": 2
       },
       {
-        "id": "04gDigrS5kc9YWfZHwBETP",
-        "name": "Maroon 5",
+        "id": "3WrFJ7ztbogyGnTHbHJFl2",
+        "name": "The Beatles",
         "rank": 3
       },
       {
@@ -396,18 +396,18 @@
         "rank": 18
       },
       {
+        "id": "3FUY2gzHeIiaesXtOAdB7A",
+        "name": "Train",
+        "rank": 19
+      },
+      {
         "id": "7k73EtZwoPs516ZxE72KsO",
         "name": "ONE OK ROCK",
-        "rank": 19
+        "rank": 20
       },
       {
         "id": "0du5cEVh5yTK9QJze8zA0C",
         "name": "Bruno Mars",
-        "rank": 20
-      },
-      {
-        "id": "3FUY2gzHeIiaesXtOAdB7A",
-        "name": "Train",
         "rank": 21
       },
       {
@@ -431,33 +431,33 @@
         "rank": 25
       },
       {
+        "id": "2DaxqgrOhkeH0fpeiQq2f4",
+        "name": "Oasis",
+        "rank": 26
+      },
+      {
         "id": "53XhwfbYqKCa1cC15pYq2q",
         "name": "Imagine Dragons",
-        "rank": 26
+        "rank": 27
       },
       {
         "id": "5ZsFI1h6hIdQRw2ti0hz81",
         "name": "ZAYN",
-        "rank": 27
+        "rank": 28
       },
       {
         "id": "7KSbqXHO0xzNQhzaIWILIo",
         "name": "音田 雅則",
-        "rank": 28
+        "rank": 29
       },
       {
         "id": "1McMsnEElThX1knmY4oliG",
         "name": "Olivia Rodrigo",
-        "rank": 29
-      },
-      {
-        "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-        "name": "The Weeknd",
         "rank": 30
       }
     ]
   },
-  "generated_at": "2026-12-17T20:13:29.362699+00:00",
+  "generated_at": "2026-12-18T20:16:48.567335+00:00",
   "tracks": {
     "long_term": [
       {
@@ -1028,21 +1028,21 @@
       },
       {
         "artists": [
+          "Maroon 5"
+        ],
+        "id": "4gbVRS8gloEluzf0GzDOFc",
+        "image": "https://i.scdn.co/image/ab67616d00004851442b53773d50e1b5369bb16c",
+        "name": "Maps",
+        "rank": 3
+      },
+      {
+        "artists": [
           "Clean Bandit",
           "Jess Glynne"
         ],
         "id": "61dCUoMCg28qEBzrW6htYM",
         "image": "https://i.scdn.co/image/ab67616d000048515ef315d54fd701725176292e",
         "name": "Rather Be (feat. Jess Glynne)",
-        "rank": 3
-      },
-      {
-        "artists": [
-          "Maroon 5"
-        ],
-        "id": "4gbVRS8gloEluzf0GzDOFc",
-        "image": "https://i.scdn.co/image/ab67616d00004851442b53773d50e1b5369bb16c",
-        "name": "Maps",
         "rank": 4
       },
       {
@@ -1066,30 +1066,12 @@
       },
       {
         "artists": [
-          "Katy Perry"
-        ],
-        "id": "2009X8GyWTqyxIdzAEYW6N",
-        "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
-        "name": "The One That Got Away",
-        "rank": 7
-      },
-      {
-        "artists": [
-          "Mao"
-        ],
-        "id": "6FEABJMKAHeFuz3OrKw5ix",
-        "image": "https://i.scdn.co/image/ab67616d0000485175aaf44757bb574e4c094817",
-        "name": "夢をかなえてドラえもん",
-        "rank": 8
-      },
-      {
-        "artists": [
           "Maroon 5"
         ],
         "id": "1NNAI51EuoRWw1ydX1zV7S",
         "image": "https://i.scdn.co/image/ab67616d00004851fc8633e22a7dba6aab817bff",
         "name": "Daylight",
-        "rank": 9
+        "rank": 7
       },
       {
         "artists": [
@@ -1099,7 +1081,7 @@
         "id": "7fa9MBXhVfQ8P8Df9OEbD8",
         "image": "https://i.scdn.co/image/ab67616d00004851deae7d931928fc1543e70203",
         "name": "Girls Like You (feat. Cardi B) - Cardi B Version",
-        "rank": 10
+        "rank": 8
       },
       {
         "artists": [
@@ -1109,7 +1091,7 @@
         "id": "7dOeiXeTSfA1ixaYmQcWu7",
         "image": "https://i.scdn.co/image/ab67616d000048514f5e1977bd05425f3ea1a2bf",
         "name": "Rich Love (with Seeb)",
-        "rank": 11
+        "rank": 9
       },
       {
         "artists": [
@@ -1118,25 +1100,7 @@
         "id": "6eZEuLvZDa5cQy8bX22oZT",
         "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
         "name": "Hurt",
-        "rank": 12
-      },
-      {
-        "artists": [
-          "Eve"
-        ],
-        "id": "6y4GYuZszeXNOXuBFsJlos",
-        "image": "https://i.scdn.co/image/ab67616d000048514b54d2a72484832db80a0fe9",
-        "name": "Kaikai Kitan",
-        "rank": 13
-      },
-      {
-        "artists": [
-          "OneRepublic"
-        ],
-        "id": "4zlKxtOh6Ejd4PJa9145dX",
-        "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
-        "name": "Marchin On - 2026 Remastered",
-        "rank": 14
+        "rank": 10
       },
       {
         "artists": [
@@ -1145,7 +1109,7 @@
         "id": "2tpWsVSb9UEmDRxAl1zhX1",
         "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
         "name": "Counting Stars",
-        "rank": 15
+        "rank": 11
       },
       {
         "artists": [
@@ -1154,7 +1118,7 @@
         "id": "1nE1VjP943pIuFdNWcLgYM",
         "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
         "name": "Feel Again - With Heartbeats",
-        "rank": 16
+        "rank": 12
       },
       {
         "artists": [
@@ -1163,7 +1127,7 @@
         "id": "2kLWSmKHhfUBepkIA9oNe5",
         "image": "https://i.scdn.co/image/ab67616d0000485119eb8cff3ed753683309e485",
         "name": "Abyss - from Kaiju No. 8",
-        "rank": 17
+        "rank": 13
       },
       {
         "artists": [
@@ -1172,7 +1136,7 @@
         "id": "4fYte8ZvTK14NEhAOZocBi",
         "image": "https://i.scdn.co/image/ab67616d00004851fedd3df3fa6f52c42fbb9e08",
         "name": "I Ain't Worried",
-        "rank": 18
+        "rank": 14
       },
       {
         "artists": [
@@ -1181,7 +1145,7 @@
         "id": "5MvWvLJXqaOc5XOpMbAPkQ",
         "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
         "name": "Wherever I Go",
-        "rank": 19
+        "rank": 15
       },
       {
         "artists": [
@@ -1190,7 +1154,7 @@
         "id": "6zKrj4SomgfbvsfuTAuElE",
         "image": "https://i.scdn.co/image/ab67616d00004851c8ef608c30067dd8d3a80f56",
         "name": "Want to Want Me",
-        "rank": 20
+        "rank": 16
       },
       {
         "artists": [
@@ -1200,7 +1164,7 @@
         "id": "12KUFSHFgT0XCoiSlvdQi4",
         "image": "https://i.scdn.co/image/ab67616d00004851deec12a28d1e336c5052e9aa",
         "name": "Break Free",
-        "rank": 21
+        "rank": 17
       },
       {
         "artists": [
@@ -1209,7 +1173,16 @@
         "id": "1VHL1PIkhDwWbFc65xHwOr",
         "image": "https://i.scdn.co/image/ab67616d000048517b5dacdec4e8cc4ce9b93665",
         "name": "愛とか恋とか",
-        "rank": 22
+        "rank": 18
+      },
+      {
+        "artists": [
+          "Katy Perry"
+        ],
+        "id": "2009X8GyWTqyxIdzAEYW6N",
+        "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
+        "name": "The One That Got Away",
+        "rank": 19
       },
       {
         "artists": [
@@ -1218,25 +1191,7 @@
         "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
         "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
         "name": "drunk text",
-        "rank": 23
-      },
-      {
-        "artists": [
-          "The Beatles"
-        ],
-        "id": "3VbGCXWRiouAq8VyMYN2MI",
-        "image": "https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df",
-        "name": "Love Me Do - Remastered 2009",
-        "rank": 24
-      },
-      {
-        "artists": [
-          "The Beatles"
-        ],
-        "id": "4ekUX4pWizXXksJe0JfS9U",
-        "image": "https://i.scdn.co/image/ab67616d00004851608a63ad5b18e99da94a3f73",
-        "name": "It Won't Be Long - Remastered 2009",
-        "rank": 25
+        "rank": 20
       },
       {
         "artists": [
@@ -1245,16 +1200,7 @@
         "id": "4i4BVY2JiH4mDSLIBdNGKD",
         "image": "https://i.scdn.co/image/ab67616d000048513eb8dc748f7efb1470f74395",
         "name": "On My Soul",
-        "rank": 26
-      },
-      {
-        "artists": [
-          "Katy Perry"
-        ],
-        "id": "4r6eNCsrZnQWJzzvFh4nlg",
-        "image": "https://i.scdn.co/image/ab67616d00004851d20c38f295039520d688a888",
-        "name": "Firework",
-        "rank": 27
+        "rank": 21
       },
       {
         "artists": [
@@ -1263,7 +1209,7 @@
         "id": "5cVsKS86lK5VVKvdvgEZ1X",
         "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
         "name": "Heaven",
-        "rank": 28
+        "rank": 22
       },
       {
         "artists": [
@@ -1272,7 +1218,16 @@
         "id": "6E0U3OTvJwFvc8rmTqZiBK",
         "image": "https://i.scdn.co/image/ab67616d000048515f981eee6ccc05d8eb1f1c4d",
         "name": "Show You",
-        "rank": 29
+        "rank": 23
+      },
+      {
+        "artists": [
+          "Mao"
+        ],
+        "id": "6FEABJMKAHeFuz3OrKw5ix",
+        "image": "https://i.scdn.co/image/ab67616d0000485175aaf44757bb574e4c094817",
+        "name": "夢をかなえてドラえもん",
+        "rank": 24
       },
       {
         "artists": [
@@ -1281,6 +1236,51 @@
         "id": "7gp38dAP15qj9gKVhK1DEn",
         "image": "https://i.scdn.co/image/ab67616d00004851eda6aa1f189c24679b46c4aa",
         "name": "The Less I Know",
+        "rank": 25
+      },
+      {
+        "artists": [
+          "Maroon 5"
+        ],
+        "id": "0ehxWIhybOYQ3acRhmcNVF",
+        "image": "https://i.scdn.co/image/ab67616d00004851fc8633e22a7dba6aab817bff",
+        "name": "Beautiful Goodbye",
+        "rank": 26
+      },
+      {
+        "artists": [
+          "SPITZ"
+        ],
+        "id": "1H3qOzheTPhE7aVvJOWfvA",
+        "image": "https://i.scdn.co/image/ab67616d00004851622ca4b0159cc73e9c7c1c57",
+        "name": "美しい鰭",
+        "rank": 27
+      },
+      {
+        "artists": [
+          "MISIA"
+        ],
+        "id": "7jIo9b8gWhjTurZ8IAGPVz",
+        "image": "https://i.scdn.co/image/ab67616d00004851013e7bda94f9b24669eb1a12",
+        "name": "アイノカタチ (So Special Ver.)",
+        "rank": 28
+      },
+      {
+        "artists": [
+          "GReeeeN"
+        ],
+        "id": "7ztdl6cnbJgHRdMkKldkts",
+        "image": "https://i.scdn.co/image/ab67616d0000485157fc2bbd3061376a6058fc74",
+        "name": "キセキ",
+        "rank": 29
+      },
+      {
+        "artists": [
+          "OneRepublic"
+        ],
+        "id": "4zlKxtOh6Ejd4PJa9145dX",
+        "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
+        "name": "Marchin On - 2026 Remastered",
         "rank": 30
       }
     ]

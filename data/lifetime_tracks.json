@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T20:12:32.854300+00:00",
+  "generated_at": "2026-12-18T20:15:56.411668+00:00",
   "totals": {
     "artists": 1423,
-    "days": 2187,
+    "days": 2188,
     "ms": 12440720283,
-    "plays": 66662,
+    "plays": 66669,
     "since": "2019-09-05",
     "tracks": 4885
   },
@@ -8860,6 +8860,23 @@
     },
     {
       "artists": [
+        "The Chainsmokers"
+      ],
+      "count": 54,
+      "first": "2025-02-23",
+      "id": "6RUKPb4LETWmmr3iAEQktW",
+      "image": "https://i.scdn.co/image/ab67616d000048510c13d3d5a503c84fcc60ae94",
+      "last": "2026-12-18",
+      "ms": 12024918,
+      "name": "Something Just Like This",
+      "short": 8,
+      "years": {
+        "2025": 29,
+        "2026": 25
+      }
+    },
+    {
+      "artists": [
         "Fleetwood Mac"
       ],
       "count": 54,
@@ -9047,23 +9064,6 @@
         "2024": 3,
         "2025": 3,
         "2026": 4
-      }
-    },
-    {
-      "artists": [
-        "The Chainsmokers"
-      ],
-      "count": 53,
-      "first": "2025-02-23",
-      "id": "6RUKPb4LETWmmr3iAEQktW",
-      "image": "https://i.scdn.co/image/ab67616d000048510c13d3d5a503c84fcc60ae94",
-      "last": "2026-10-16",
-      "ms": 12024918,
-      "name": "Something Just Like This",
-      "short": 8,
-      "years": {
-        "2025": 29,
-        "2026": 24
       }
     },
     {
@@ -9402,6 +9402,23 @@
       ],
       "count": 50,
       "first": "2025-12-20",
+      "id": "5TTyyKNJZHONhjtAiXL1nG",
+      "image": "https://i.scdn.co/image/ab67616d0000485146ae8e6671d0e96b240e5381",
+      "last": "2026-12-18",
+      "ms": 7503419,
+      "name": "Hero",
+      "short": 1,
+      "years": {
+        "2025": 4,
+        "2026": 46
+      }
+    },
+    {
+      "artists": [
+        "Charlie Puth"
+      ],
+      "count": 50,
+      "first": "2025-12-20",
       "id": "5MwIGPDKeDb7SpblcaQP6O",
       "image": "https://i.scdn.co/image/ab67616d0000485115145482a542a9adb282250b",
       "last": "2026-12-03",
@@ -9604,23 +9621,6 @@
       "years": {
         "2020": 48,
         "2022": 1
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 49,
-      "first": "2025-12-20",
-      "id": "5TTyyKNJZHONhjtAiXL1nG",
-      "image": "https://i.scdn.co/image/ab67616d0000485146ae8e6671d0e96b240e5381",
-      "last": "2026-12-16",
-      "ms": 7503419,
-      "name": "Hero",
-      "short": 1,
-      "years": {
-        "2025": 4,
-        "2026": 45
       }
     },
     {
@@ -18818,6 +18818,22 @@
     },
     {
       "artists": [
+        "Justin Bieber"
+      ],
+      "count": 16,
+      "first": "2025-08-06",
+      "id": "01p5urrGw5fuFCcfT7PBgc",
+      "image": "https://i.scdn.co/image/ab67616d00004851d65c4773bc5061fd27facc5b",
+      "last": "2026-12-18",
+      "ms": 2037730,
+      "name": "GO BABY",
+      "years": {
+        "2025": 1,
+        "2026": 15
+      }
+    },
+    {
+      "artists": [
         "涼宮ハルヒ (CV.平野 綾)"
       ],
       "count": 16,
@@ -19484,22 +19500,6 @@
         "2022": 2,
         "2025": 4,
         "2026": 9
-      }
-    },
-    {
-      "artists": [
-        "Justin Bieber"
-      ],
-      "count": 15,
-      "first": "2025-08-06",
-      "id": "01p5urrGw5fuFCcfT7PBgc",
-      "image": "https://i.scdn.co/image/ab67616d00004851d65c4773bc5061fd27facc5b",
-      "last": "2026-12-16",
-      "ms": 2037730,
-      "name": "GO BABY",
-      "years": {
-        "2025": 1,
-        "2026": 14
       }
     },
     {
@@ -21974,6 +21974,22 @@
     },
     {
       "artists": [
+        "Train"
+      ],
+      "count": 11,
+      "first": "2026-06-08",
+      "id": "2sG9IlDZg2F6QL5GMHY9ik",
+      "image": "https://i.scdn.co/image/ab67616d000048516ff8bc258e3ebc835ffe14ca",
+      "last": "2026-12-18",
+      "ms": 1233795,
+      "name": "Parachute",
+      "short": 1,
+      "years": {
+        "2026": 11
+      }
+    },
+    {
+      "artists": [
         "Sabrina Carpenter"
       ],
       "count": 11,
@@ -23034,22 +23050,6 @@
       "short": 8,
       "years": {
         "2020": 10
-      }
-    },
-    {
-      "artists": [
-        "Train"
-      ],
-      "count": 10,
-      "first": "2026-06-08",
-      "id": "2sG9IlDZg2F6QL5GMHY9ik",
-      "image": "https://i.scdn.co/image/ab67616d000048516ff8bc258e3ebc835ffe14ca",
-      "last": "2026-12-10",
-      "ms": 1233795,
-      "name": "Parachute",
-      "short": 1,
-      "years": {
-        "2026": 10
       }
     },
     {
@@ -24412,6 +24412,21 @@
     },
     {
       "artists": [
+        "Train"
+      ],
+      "count": 8,
+      "first": "2026-06-09",
+      "id": "5U7MuMIZc8SttxACWi85Xv",
+      "image": "https://i.scdn.co/image/ab67616d000048514d15ce704a8d334145e4994a",
+      "last": "2026-12-18",
+      "ms": 160810,
+      "name": "Cadillac, Cadillac",
+      "years": {
+        "2026": 8
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 8,
@@ -25708,21 +25723,6 @@
         "2020": 4,
         "2021": 2,
         "2022": 1
-      }
-    },
-    {
-      "artists": [
-        "Train"
-      ],
-      "count": 7,
-      "first": "2026-06-09",
-      "id": "5U7MuMIZc8SttxACWi85Xv",
-      "image": "https://i.scdn.co/image/ab67616d000048514d15ce704a8d334145e4994a",
-      "last": "2026-10-24",
-      "ms": 160810,
-      "name": "Cadillac, Cadillac",
-      "years": {
-        "2026": 7
       }
     },
     {
@@ -27312,6 +27312,21 @@
     },
     {
       "artists": [
+        "LANY"
+      ],
+      "count": 6,
+      "first": "2026-06-18",
+      "id": "7ArrTJ1LwcGAlEO65LUQ7i",
+      "image": "https://i.scdn.co/image/ab67616d00004851c4dae9528b2a8408f463eb17",
+      "last": "2026-12-18",
+      "ms": 402396,
+      "name": "I Don't Wanna Love You Anymore",
+      "years": {
+        "2026": 6
+      }
+    },
+    {
+      "artists": [
         "Bruno Mars"
       ],
       "count": 6,
@@ -27992,6 +28007,22 @@
       "years": {
         "2019": 2,
         "2020": 4
+      }
+    },
+    {
+      "artists": [
+        "オアシス"
+      ],
+      "count": 6,
+      "first": "2026-08-06",
+      "id": "0EjH2xRuoT9oz5QGenFxT1",
+      "image": "https://i.scdn.co/image/ab67616d000048516f253c0104f24caed5e3e42e",
+      "last": "2026-12-18",
+      "ms": 0,
+      "name": "Wonderwall - Remastered",
+      "short": 1,
+      "years": {
+        "2026": 6
       }
     },
     {
@@ -28907,21 +28938,6 @@
     },
     {
       "artists": [
-        "LANY"
-      ],
-      "count": 5,
-      "first": "2026-06-18",
-      "id": "7ArrTJ1LwcGAlEO65LUQ7i",
-      "image": "https://i.scdn.co/image/ab67616d00004851c4dae9528b2a8408f463eb17",
-      "last": "2026-11-26",
-      "ms": 402396,
-      "name": "I Don't Wanna Love You Anymore",
-      "years": {
-        "2026": 5
-      }
-    },
-    {
-      "artists": [
         "Shawn Mendes"
       ],
       "count": 5,
@@ -29656,22 +29672,6 @@
       "last": "2026-12-04",
       "ms": 0,
       "name": "Without You With Me",
-      "years": {
-        "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "オアシス"
-      ],
-      "count": 5,
-      "first": "2026-08-06",
-      "id": "0EjH2xRuoT9oz5QGenFxT1",
-      "image": "https://i.scdn.co/image/ab67616d000048516f253c0104f24caed5e3e42e",
-      "last": "2026-09-03",
-      "ms": 0,
-      "name": "Wonderwall - Remastered",
-      "short": 1,
       "years": {
         "2026": 5
       }
