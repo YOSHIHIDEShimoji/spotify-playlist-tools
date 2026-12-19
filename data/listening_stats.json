@@ -258,6 +258,14 @@
     },
     {
       "artists": [
+        "Keane"
+      ],
+      "count": 141,
+      "name": "Somewhere Only We Know",
+      "track_id": "1SKPmfSYaPsETbRHaiA18G"
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 140,
@@ -271,14 +279,6 @@
       "count": 140,
       "name": "Dusk Till Dawn (feat. Sia) - Radio Edit",
       "track_id": "1j4kHkkpqZRBwE0A4CN4Yv"
-    },
-    {
-      "artists": [
-        "Keane"
-      ],
-      "count": 140,
-      "name": "Somewhere Only We Know",
-      "track_id": "1SKPmfSYaPsETbRHaiA18G"
     },
     {
       "artists": [
@@ -532,7 +532,7 @@
       "artists": [
         "a-ha"
       ],
-      "count": 114,
+      "count": 115,
       "name": "Take on Me",
       "track_id": "2WfaOiMkCvy7F5fcp2zZ8L"
     },
@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-18T20:15:01.191443+00:00",
+  "generated_at": "2026-12-19T19:27:00.267041+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,10 +813,10 @@
       5000,
       10000
     ],
-    "total": 66669
+    "total": 66687
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 1,
+  "streak": 2,
   "weekly_top": [
     {
       "artists": [
@@ -869,6 +869,14 @@
     },
     {
       "artists": [
+        "Miley Cyrus"
+      ],
+      "count": 2,
+      "name": "Angels Like You",
+      "track_id": "1daDRI9ahBonbWD8YcxOIB"
+    },
+    {
+      "artists": [
         "Henry Moodie"
       ],
       "count": 2,
@@ -882,6 +890,22 @@
       "count": 2,
       "name": "Hero",
       "track_id": "5TTyyKNJZHONhjtAiXL1nG"
+    },
+    {
+      "artists": [
+        "John Newman"
+      ],
+      "count": 2,
+      "name": "Love Me Again",
+      "track_id": "5TbzAWWc5eJaANpA9kfGCd"
+    },
+    {
+      "artists": [
+        "Dua Lipa"
+      ],
+      "count": 2,
+      "name": "Don't Start Now",
+      "track_id": "6WrI0LAC5M1Rw2MnX2ZvEg"
     },
     {
       "artists": [
@@ -1198,30 +1222,6 @@
       "count": 1,
       "name": "Be Kind",
       "track_id": "37wMw58jtlDmjKQ20bhsVf"
-    },
-    {
-      "artists": [
-        "Fall Out Boy"
-      ],
-      "count": 1,
-      "name": "The Phoenix",
-      "track_id": "7Cis8B5HNb2m975ncjrqXD"
-    },
-    {
-      "artists": [
-        "Imagine Dragons"
-      ],
-      "count": 1,
-      "name": "Walking The Wire",
-      "track_id": "1y3bE5i57eUm3hfLAc7h08"
-    },
-    {
-      "artists": [
-        "Miley Cyrus"
-      ],
-      "count": 1,
-      "name": "Angels Like You",
-      "track_id": "1daDRI9ahBonbWD8YcxOIB"
     }
   ]
 }
