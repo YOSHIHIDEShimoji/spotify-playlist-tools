@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T22:48:56.803991+00:00",
+  "generated_at": "2026-12-22T21:12:26.649076+00:00",
   "totals": {
-    "artists": 1429,
-    "days": 2191,
+    "artists": 1430,
+    "days": 2192,
     "ms": 12440720283,
-    "plays": 66803,
+    "plays": 66809,
     "since": "2019-09-05",
     "tracks": 4893
   },
@@ -2586,6 +2586,24 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 94,
+      "first": "2020-05-19",
+      "id": "6eV7eK07znOHcKz3bzEmpS",
+      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
+      "last": "2026-12-22",
+      "ms": 13338655,
+      "name": "Sugar",
+      "short": 11,
+      "years": {
+        "2020": 1,
+        "2025": 29,
+        "2026": 64
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 93,
@@ -2674,24 +2692,6 @@
         "2024": 23,
         "2025": 9,
         "2026": 11
-      }
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 93,
-      "first": "2020-05-19",
-      "id": "6eV7eK07znOHcKz3bzEmpS",
-      "image": "https://i.scdn.co/image/ab67616d0000485173d5224bd020b0550d793401",
-      "last": "2026-12-14",
-      "ms": 13338655,
-      "name": "Sugar",
-      "short": 11,
-      "years": {
-        "2020": 1,
-        "2025": 29,
-        "2026": 63
       }
     },
     {
@@ -6721,6 +6721,23 @@
     },
     {
       "artists": [
+        "Jason Derulo"
+      ],
+      "count": 65,
+      "first": "2025-02-24",
+      "id": "6zKrj4SomgfbvsfuTAuElE",
+      "image": "https://i.scdn.co/image/ab67616d00004851c8ef608c30067dd8d3a80f56",
+      "last": "2026-12-22",
+      "ms": 10769516,
+      "name": "Want to Want Me",
+      "short": 4,
+      "years": {
+        "2025": 41,
+        "2026": 24
+      }
+    },
+    {
+      "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
       "count": 65,
@@ -6929,23 +6946,6 @@
         "2024": 18,
         "2025": 33,
         "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "Jason Derulo"
-      ],
-      "count": 64,
-      "first": "2025-02-24",
-      "id": "6zKrj4SomgfbvsfuTAuElE",
-      "image": "https://i.scdn.co/image/ab67616d00004851c8ef608c30067dd8d3a80f56",
-      "last": "2026-12-20",
-      "ms": 10769516,
-      "name": "Want to Want Me",
-      "short": 4,
-      "years": {
-        "2025": 41,
-        "2026": 23
       }
     },
     {
@@ -11747,6 +11747,23 @@
     },
     {
       "artists": [
+        "Clean Bandit"
+      ],
+      "count": 41,
+      "first": "2024-06-04",
+      "id": "61dCUoMCg28qEBzrW6htYM",
+      "image": "https://i.scdn.co/image/ab67616d000048515ef315d54fd701725176292e",
+      "last": "2026-12-22",
+      "ms": 455666,
+      "name": "Rather Be (feat. Jess Glynne)",
+      "short": 2,
+      "years": {
+        "2024": 1,
+        "2026": 40
+      }
+    },
+    {
+      "artists": [
         "Electro-Light"
       ],
       "count": 41,
@@ -12076,23 +12093,6 @@
         "2022": 1,
         "2023": 4,
         "2024": 1
-      }
-    },
-    {
-      "artists": [
-        "Clean Bandit"
-      ],
-      "count": 40,
-      "first": "2024-06-04",
-      "id": "61dCUoMCg28qEBzrW6htYM",
-      "image": "https://i.scdn.co/image/ab67616d000048515ef315d54fd701725176292e",
-      "last": "2026-11-25",
-      "ms": 455666,
-      "name": "Rather Be (feat. Jess Glynne)",
-      "short": 2,
-      "years": {
-        "2024": 1,
-        "2026": 39
       }
     },
     {
@@ -13116,6 +13116,21 @@
     },
     {
       "artists": [
+        "Katy Perry"
+      ],
+      "count": 36,
+      "first": "2026-05-06",
+      "id": "2009X8GyWTqyxIdzAEYW6N",
+      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
+      "last": "2026-12-22",
+      "ms": 909332,
+      "name": "The One That Got Away",
+      "years": {
+        "2026": 36
+      }
+    },
+    {
+      "artists": [
         "Michael Jackson"
       ],
       "count": 35,
@@ -13277,21 +13292,6 @@
         "2024": 3,
         "2025": 2,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "Katy Perry"
-      ],
-      "count": 35,
-      "first": "2026-05-06",
-      "id": "2009X8GyWTqyxIdzAEYW6N",
-      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
-      "last": "2026-12-20",
-      "ms": 909332,
-      "name": "The One That Got Away",
-      "years": {
-        "2026": 35
       }
     },
     {
@@ -15399,6 +15399,22 @@
     },
     {
       "artists": [
+        "Phillip Phillips"
+      ],
+      "count": 24,
+      "first": "2026-04-09",
+      "id": "56sxN1yKg1dgOZXBcAHkJG",
+      "image": "https://i.scdn.co/image/ab67616d000048515c75f5e02580f4c0c3e80e8e",
+      "last": "2026-12-22",
+      "ms": 1695916,
+      "name": "Gone, Gone, Gone",
+      "short": 1,
+      "years": {
+        "2026": 24
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 24,
@@ -15708,22 +15724,6 @@
         "2024": 10,
         "2025": 3,
         "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "Phillip Phillips"
-      ],
-      "count": 23,
-      "first": "2026-04-09",
-      "id": "56sxN1yKg1dgOZXBcAHkJG",
-      "image": "https://i.scdn.co/image/ab67616d000048515c75f5e02580f4c0c3e80e8e",
-      "last": "2026-11-21",
-      "ms": 1695916,
-      "name": "Gone, Gone, Gone",
-      "short": 1,
-      "years": {
-        "2026": 23
       }
     },
     {
@@ -18230,6 +18230,22 @@
     },
     {
       "artists": [
+        "Katy Perry"
+      ],
+      "count": 17,
+      "first": "2025-08-19",
+      "id": "3lXbHd0EoryoQh3vpevNEP",
+      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
+      "last": "2026-12-22",
+      "ms": 221198,
+      "name": "Firework",
+      "years": {
+        "2025": 1,
+        "2026": 16
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 17,
@@ -18846,22 +18862,6 @@
       "short": 6,
       "years": {
         "2020": 16
-      }
-    },
-    {
-      "artists": [
-        "Katy Perry"
-      ],
-      "count": 16,
-      "first": "2025-08-19",
-      "id": "3lXbHd0EoryoQh3vpevNEP",
-      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
-      "last": "2026-11-21",
-      "ms": 221198,
-      "name": "Firework",
-      "years": {
-        "2025": 1,
-        "2026": 15
       }
     },
     {
