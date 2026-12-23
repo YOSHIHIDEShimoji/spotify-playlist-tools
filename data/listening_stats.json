@@ -801,7 +801,7 @@
       "track_id": "0OVtnS3l4vThGxkdqCxN6K"
     }
   ],
-  "generated_at": "2026-12-22T21:11:24.671613+00:00",
+  "generated_at": "2026-12-23T20:59:25.838506+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,11 +813,43 @@
       5000,
       10000
     ],
-    "total": 66809
+    "total": 66873
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 5,
+  "streak": 6,
   "weekly_top": [
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 4,
+      "name": "Burning Bridges",
+      "track_id": "3FQrnheOyqkoJPVgS7ZjoH"
+    },
+    {
+      "artists": [
+        "Maroon 5"
+      ],
+      "count": 3,
+      "name": "Won't Go Home Without You",
+      "track_id": "6WEBwvsmpaoGxka0tSh5a7"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "name": "Kids",
+      "track_id": "5mQNY6pTeSDl2doFB7uLbE"
+    },
+    {
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "count": 2,
+      "name": "Demons",
+      "track_id": "5qaEfEh1AtSdrdrByCP7qR"
+    },
     {
       "artists": [
         "OneRepublic"
@@ -833,14 +865,6 @@
       "count": 1,
       "name": "Counting Stars",
       "track_id": "6sy3LkhNFjJWlaeSMNwQ62"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "name": "Kids",
-      "track_id": "5mQNY6pTeSDl2doFB7uLbE"
     },
     {
       "artists": [
@@ -865,14 +889,6 @@
       "count": 1,
       "name": "Camera",
       "track_id": "6vqyk3mbDBv3npTpctYoka"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "name": "Burning Bridges",
-      "track_id": "3FQrnheOyqkoJPVgS7ZjoH"
     },
     {
       "artists": [
@@ -1215,22 +1231,6 @@
       "count": 1,
       "name": "cardigan",
       "track_id": "4R2kfaDFhslZEMJqAFNpdd"
-    },
-    {
-      "artists": [
-        "Coldplay"
-      ],
-      "count": 1,
-      "name": "Orphans",
-      "track_id": "4cUpJkAYVyJ6OR6f7dYTzb"
-    },
-    {
-      "artists": [
-        "Ed Sheeran"
-      ],
-      "count": 1,
-      "name": "The Vow",
-      "track_id": "6ehJSlppdOEGiY0B5mMv5m"
     }
   ]
 }

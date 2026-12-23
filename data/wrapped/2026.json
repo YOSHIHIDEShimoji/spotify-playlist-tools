@@ -45,7 +45,7 @@
       "month": "2026-11"
     },
     {
-      "count": 448,
+      "count": 512,
       "month": "2026-12"
     }
   ],
@@ -55,10 +55,10 @@
     "dow": 6,
     "hour": 17
   },
-  "plays": 15127,
+  "plays": 15191,
   "top_artists": [
     {
-      "count": 1877,
+      "count": 1890,
       "name": "OneRepublic"
     },
     {
@@ -66,7 +66,7 @@
       "name": "The Beatles"
     },
     {
-      "count": 797,
+      "count": 799,
       "name": "Charlie Puth"
     },
     {
@@ -74,7 +74,7 @@
       "name": "Taylor Swift"
     },
     {
-      "count": 434,
+      "count": 435,
       "name": "Henry Moodie"
     },
     {
@@ -86,15 +86,15 @@
       "name": "ザ・ビートルズ"
     },
     {
-      "count": 374,
+      "count": 378,
       "name": "Justin Bieber"
     },
     {
-      "count": 370,
+      "count": 374,
       "name": "Maroon 5"
     },
     {
-      "count": 316,
+      "count": 318,
       "name": "Ed Sheeran"
     },
     {
@@ -106,15 +106,15 @@
       "name": "Novelbright"
     },
     {
-      "count": 251,
+      "count": 254,
       "name": "Train"
     },
     {
-      "count": 191,
+      "count": 193,
       "name": "Shawn Mendes"
     },
     {
-      "count": 185,
+      "count": 187,
       "name": "Bruno Mars"
     },
     {
@@ -126,11 +126,11 @@
       "name": "King Gnu"
     },
     {
-      "count": 148,
+      "count": 151,
       "name": "Kygo"
     },
     {
-      "count": 146,
+      "count": 149,
       "name": "LANY"
     },
     {
@@ -175,7 +175,7 @@
       "artists": [
         "OneRepublic"
       ],
-      "count": 74,
+      "count": 75,
       "name": "Kids",
       "track_id": "5mQNY6pTeSDl2doFB7uLbE"
     },
@@ -229,19 +229,19 @@
     },
     {
       "artists": [
+        "Kygo"
+      ],
+      "count": 60,
+      "name": "Lose Somebody",
+      "track_id": "1sgDyuLooyvEML4oHspNza"
+    },
+    {
+      "artists": [
         "YUNGBLUD"
       ],
       "count": 60,
       "name": "Abyss - from Kaiju No. 8",
       "track_id": "2kLWSmKHhfUBepkIA9oNe5"
-    },
-    {
-      "artists": [
-        "Kygo"
-      ],
-      "count": 59,
-      "name": "Lose Somebody",
-      "track_id": "1sgDyuLooyvEML4oHspNza"
     },
     {
       "artists": [
