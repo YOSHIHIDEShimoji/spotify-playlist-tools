@@ -16,14 +16,14 @@
       "name": "LANY"
     },
     {
-      "count": 33,
-      "id": "6rs1KAoQnFalSqSU4LTh8g",
-      "name": "back number"
+      "count": 34,
+      "id": "6VuMaDnrHyPL1p4EHjYLi7",
+      "name": "Charlie Puth"
     },
     {
       "count": 33,
-      "id": "6VuMaDnrHyPL1p4EHjYLi7",
-      "name": "Charlie Puth"
+      "id": "6rs1KAoQnFalSqSU4LTh8g",
+      "name": "back number"
     },
     {
       "count": 31,
@@ -97,6 +97,11 @@
     },
     {
       "count": 8,
+      "id": "5WUlDfRSoLAfcVSX1WnrxN",
+      "name": "Sia"
+    },
+    {
+      "count": 8,
       "id": "4AK6F7OLvEQ5QYCBNiQWHq",
       "name": "One Direction"
     },
@@ -109,11 +114,6 @@
       "count": 7,
       "id": "74KM79TiuVKeVCqs8QtB0B",
       "name": "Sabrina Carpenter"
-    },
-    {
-      "count": 7,
-      "id": "5WUlDfRSoLAfcVSX1WnrxN",
-      "name": "Sia"
     },
     {
       "count": 7,
@@ -173,11 +173,11 @@
       "decade": 2000
     },
     {
-      "count": 382,
+      "count": 383,
       "decade": 2010
     },
     {
-      "count": 351,
+      "count": 352,
       "decade": 2020
     }
   ],
@@ -215,7 +215,7 @@
           "name": "Paul McCartney"
         },
         {
-          "count": 33,
+          "count": 34,
           "id": "6VuMaDnrHyPL1p4EHjYLi7",
           "name": "Charlie Puth"
         },
@@ -306,6 +306,11 @@
         },
         {
           "count": 8,
+          "id": "5WUlDfRSoLAfcVSX1WnrxN",
+          "name": "Sia"
+        },
+        {
+          "count": 8,
           "id": "4AK6F7OLvEQ5QYCBNiQWHq",
           "name": "One Direction"
         },
@@ -323,11 +328,6 @@
           "count": 7,
           "id": "74KM79TiuVKeVCqs8QtB0B",
           "name": "Sabrina Carpenter"
-        },
-        {
-          "count": 7,
-          "id": "5WUlDfRSoLAfcVSX1WnrxN",
-          "name": "Sia"
         },
         {
           "count": 7,
@@ -357,15 +357,15 @@
           "decade": 2000
         },
         {
-          "count": 391,
+          "count": 392,
           "decade": 2010
         },
         {
-          "count": 363,
+          "count": 364,
           "decade": 2020
         }
       ],
-      "total": 1198
+      "total": 1200
     },
     "by": {
       "1NMKQVChOdoOy1o6bLw564": {
@@ -567,7 +567,7 @@
             "name": "LANY"
           },
           {
-            "count": 33,
+            "count": 34,
             "id": "6VuMaDnrHyPL1p4EHjYLi7",
             "name": "Charlie Puth"
           },
@@ -623,6 +623,11 @@
           },
           {
             "count": 8,
+            "id": "5WUlDfRSoLAfcVSX1WnrxN",
+            "name": "Sia"
+          },
+          {
+            "count": 8,
             "id": "4AK6F7OLvEQ5QYCBNiQWHq",
             "name": "One Direction"
           },
@@ -630,11 +635,6 @@
             "count": 7,
             "id": "74KM79TiuVKeVCqs8QtB0B",
             "name": "Sabrina Carpenter"
-          },
-          {
-            "count": 7,
-            "id": "5WUlDfRSoLAfcVSX1WnrxN",
-            "name": "Sia"
           },
           {
             "count": 7,
@@ -724,15 +724,15 @@
             "decade": 2000
           },
           {
-            "count": 297,
+            "count": 298,
             "decade": 2010
           },
           {
-            "count": 265,
+            "count": 266,
             "decade": 2020
           }
         ],
-        "total": 631
+        "total": 633
       },
       "6sqoiZw75RIvnUFC058VJv": {
         "artists_top": [
@@ -870,6 +870,6 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T20:59:37.428525+00:00",
-  "total": 840
+  "generated_at": "2026-12-24T20:58:12.776996+00:00",
+  "total": 842
 }
