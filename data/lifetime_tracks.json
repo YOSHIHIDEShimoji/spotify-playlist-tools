@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T20:59:00.705216+00:00",
+  "generated_at": "2026-12-25T21:01:49.678772+00:00",
   "totals": {
-    "artists": 1441,
+    "artists": 1450,
     "days": 2195,
     "ms": 12440720283,
-    "plays": 66944,
+    "plays": 67021,
     "since": "2019-09-05",
-    "tracks": 4898
+    "tracks": 4912
   },
   "tracks": [
     {
@@ -87,11 +87,11 @@
       "artists": [
         "back number"
       ],
-      "count": 212,
+      "count": 213,
       "first": "2022-07-04",
       "id": "7f9DsQEsIoeTwKxV6shsom",
       "image": "https://i.scdn.co/image/ab67616d0000485103808f76fad28ce8523f5ac6",
-      "last": "2026-11-27",
+      "last": "2026-12-25",
       "ms": 52837326,
       "name": "恋",
       "short": 47,
@@ -100,7 +100,7 @@
         "2023": 96,
         "2024": 40,
         "2025": 16,
-        "2026": 9
+        "2026": 10
       }
     },
     {
@@ -130,11 +130,11 @@
       "artists": [
         "back number"
       ],
-      "count": 190,
+      "count": 192,
       "first": "2022-07-10",
       "id": "02OYGL6lXPVvoJDiv6tfH1",
       "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-11-29",
+      "last": "2026-12-25",
       "ms": 62249143,
       "name": "クリスマスソング",
       "short": 39,
@@ -143,7 +143,7 @@
         "2023": 81,
         "2024": 35,
         "2025": 14,
-        "2026": 8
+        "2026": 10
       }
     },
     {
@@ -311,11 +311,11 @@
       "artists": [
         "back number"
       ],
-      "count": 162,
+      "count": 163,
       "first": "2022-07-05",
       "id": "0sQsDJj9BnBsWH9fnJ2PDW",
       "image": "https://i.scdn.co/image/ab67616d000048519d3c8816baaf67e2974490c5",
-      "last": "2026-11-27",
+      "last": "2026-12-25",
       "ms": 42601842,
       "name": "ヒロイン",
       "short": 36,
@@ -324,7 +324,7 @@
         "2023": 65,
         "2024": 31,
         "2025": 10,
-        "2026": 8
+        "2026": 9
       }
     },
     {
@@ -372,11 +372,11 @@
       "artists": [
         "back number"
       ],
-      "count": 160,
+      "count": 161,
       "first": "2022-07-08",
       "id": "0z2QJ0vsRV7xT5iIDRhFAT",
       "image": "https://i.scdn.co/image/ab67616d00004851b25066b6e7051edb7d67d157",
-      "last": "2026-11-27",
+      "last": "2026-12-25",
       "ms": 61335006,
       "name": "幸せ",
       "short": 34,
@@ -385,7 +385,7 @@
         "2023": 65,
         "2024": 31,
         "2025": 13,
-        "2026": 8
+        "2026": 9
       }
     },
     {
@@ -579,6 +579,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 144,
+      "first": "2022-07-10",
+      "id": "2iH7om9rE3QRWOXpuGEgic",
+      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
+      "last": "2026-12-25",
+      "ms": 41469918,
+      "name": "高嶺の花子さん",
+      "short": 33,
+      "years": {
+        "2022": 36,
+        "2023": 57,
+        "2024": 32,
+        "2025": 11,
+        "2026": 8
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 143,
@@ -598,26 +618,6 @@
         "2024": 29,
         "2025": 9,
         "2026": 9
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 143,
-      "first": "2022-07-10",
-      "id": "2iH7om9rE3QRWOXpuGEgic",
-      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-11-27",
-      "ms": 41469918,
-      "name": "高嶺の花子さん",
-      "short": 33,
-      "years": {
-        "2022": 36,
-        "2023": 57,
-        "2024": 32,
-        "2025": 11,
-        "2026": 7
       }
     },
     {
@@ -994,6 +994,28 @@
     },
     {
       "artists": [
+        "Wham!"
+      ],
+      "count": 123,
+      "first": "2020-10-23",
+      "id": "2FRnf9qhLbvw8fu4IBXx78",
+      "image": "https://i.scdn.co/image/ab67616d00004851f2d2adaa21ad616df6241e7d",
+      "last": "2026-12-25",
+      "ms": 29723405,
+      "name": "Last Christmas",
+      "short": 43,
+      "years": {
+        "2020": 33,
+        "2021": 23,
+        "2022": 13,
+        "2023": 10,
+        "2024": 7,
+        "2025": 24,
+        "2026": 13
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 123,
@@ -1063,6 +1085,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 122,
+      "first": "2022-08-11",
+      "id": "1WutVejYvP7220sofj3xId",
+      "image": "https://i.scdn.co/image/ab67616d0000485159a14a1d53eb5610f84c8382",
+      "last": "2026-12-25",
+      "ms": 32677473,
+      "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
+      "short": 12,
+      "years": {
+        "2022": 20,
+        "2023": 47,
+        "2024": 33,
+        "2025": 13,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
         "髙見 優/長岡 成貢"
       ],
       "count": 122,
@@ -1122,28 +1164,6 @@
     },
     {
       "artists": [
-        "Wham!"
-      ],
-      "count": 121,
-      "first": "2020-10-23",
-      "id": "2FRnf9qhLbvw8fu4IBXx78",
-      "image": "https://i.scdn.co/image/ab67616d00004851f2d2adaa21ad616df6241e7d",
-      "last": "2026-04-27",
-      "ms": 29723405,
-      "name": "Last Christmas",
-      "short": 43,
-      "years": {
-        "2020": 33,
-        "2021": 23,
-        "2022": 13,
-        "2023": 10,
-        "2024": 7,
-        "2025": 24,
-        "2026": 11
-      }
-    },
-    {
-      "artists": [
         "SPITZ"
       ],
       "count": 121,
@@ -1166,30 +1186,10 @@
         "back number"
       ],
       "count": 121,
-      "first": "2022-08-11",
-      "id": "1WutVejYvP7220sofj3xId",
-      "image": "https://i.scdn.co/image/ab67616d0000485159a14a1d53eb5610f84c8382",
-      "last": "2026-12-10",
-      "ms": 32677473,
-      "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
-      "short": 12,
-      "years": {
-        "2022": 20,
-        "2023": 47,
-        "2024": 33,
-        "2025": 13,
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 120,
       "first": "2022-07-10",
       "id": "1MwOfRqCALxvx9keUhGCdV",
       "image": "https://i.scdn.co/image/ab67616d00004851186bf3344a822b597d13de65",
-      "last": "2026-10-17",
+      "last": "2026-12-25",
       "ms": 33684025,
       "name": "黄色",
       "short": 25,
@@ -1198,7 +1198,7 @@
         "2023": 45,
         "2024": 27,
         "2025": 12,
-        "2026": 7
+        "2026": 8
       }
     },
     {
@@ -1511,6 +1511,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 113,
+      "first": "2022-06-05",
+      "id": "5m1i6hq7dmRlp3c1utE48L",
+      "image": "https://i.scdn.co/image/ab67616d000048512c34b754c9f4fb50c37e6982",
+      "last": "2026-12-25",
+      "ms": 30914471,
+      "name": "水平線",
+      "short": 17,
+      "years": {
+        "2022": 29,
+        "2023": 37,
+        "2024": 29,
+        "2025": 11,
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 112,
@@ -1572,6 +1592,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 112,
+      "first": "2022-07-04",
+      "id": "1ZmiUiQn7Q2qEKLlIznoXZ",
+      "image": "https://i.scdn.co/image/ab67616d0000485159a14a1d53eb5610f84c8382",
+      "last": "2026-12-25",
+      "ms": 26218938,
+      "name": "SISTER",
+      "short": 37,
+      "years": {
+        "2022": 28,
+        "2023": 29,
+        "2024": 31,
+        "2025": 15,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
       "count": 112,
@@ -1588,26 +1628,6 @@
         "2024": 40,
         "2025": 63,
         "2026": 1
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 112,
-      "first": "2022-06-05",
-      "id": "5m1i6hq7dmRlp3c1utE48L",
-      "image": "https://i.scdn.co/image/ab67616d000048512c34b754c9f4fb50c37e6982",
-      "last": "2026-07-29",
-      "ms": 30914471,
-      "name": "水平線",
-      "short": 17,
-      "years": {
-        "2022": 29,
-        "2023": 37,
-        "2024": 29,
-        "2025": 11,
-        "2026": 6
       }
     },
     {
@@ -1654,26 +1674,6 @@
         "2024": 25,
         "2025": 9,
         "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 110,
-      "first": "2022-07-04",
-      "id": "1ZmiUiQn7Q2qEKLlIznoXZ",
-      "image": "https://i.scdn.co/image/ab67616d0000485159a14a1d53eb5610f84c8382",
-      "last": "2026-10-17",
-      "ms": 26218938,
-      "name": "SISTER",
-      "short": 37,
-      "years": {
-        "2022": 28,
-        "2023": 29,
-        "2024": 31,
-        "2025": 15,
-        "2026": 7
       }
     },
     {
@@ -1982,6 +1982,27 @@
     },
     {
       "artists": [
+        "The Weeknd"
+      ],
+      "count": 104,
+      "first": "2021-03-13",
+      "id": "0VjIjW4GlUZAMYd2vXMi3b",
+      "image": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36",
+      "last": "2026-12-25",
+      "ms": 19621826,
+      "name": "Blinding Lights",
+      "short": 33,
+      "years": {
+        "2021": 38,
+        "2022": 10,
+        "2023": 6,
+        "2024": 9,
+        "2025": 21,
+        "2026": 20
+      }
+    },
+    {
+      "artists": [
         "OFFICIAL HIGE DANDISM"
       ],
       "count": 104,
@@ -2021,6 +2042,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 104,
+      "first": "2022-07-10",
+      "id": "10Eyo4juZQFthKqlJgGMdp",
+      "image": "https://i.scdn.co/image/ab67616d00004851ae51734d04ef431b65a09a9a",
+      "last": "2026-12-25",
+      "ms": 19873392,
+      "name": "怪盗",
+      "short": 20,
+      "years": {
+        "2022": 26,
+        "2023": 31,
+        "2024": 28,
+        "2025": 12,
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 103,
@@ -2040,27 +2081,6 @@
         "2024": 6,
         "2025": 7,
         "2026": 7
-      }
-    },
-    {
-      "artists": [
-        "The Weeknd"
-      ],
-      "count": 103,
-      "first": "2021-03-13",
-      "id": "0VjIjW4GlUZAMYd2vXMi3b",
-      "image": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36",
-      "last": "2026-09-29",
-      "ms": 19621826,
-      "name": "Blinding Lights",
-      "short": 33,
-      "years": {
-        "2021": 38,
-        "2022": 10,
-        "2023": 6,
-        "2024": 9,
-        "2025": 21,
-        "2026": 19
       }
     },
     {
@@ -2106,26 +2126,6 @@
         "2024": 10,
         "2025": 3,
         "2026": 7
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 102,
-      "first": "2022-07-10",
-      "id": "10Eyo4juZQFthKqlJgGMdp",
-      "image": "https://i.scdn.co/image/ab67616d00004851ae51734d04ef431b65a09a9a",
-      "last": "2026-06-06",
-      "ms": 19873392,
-      "name": "怪盗",
-      "short": 20,
-      "years": {
-        "2022": 26,
-        "2023": 31,
-        "2024": 28,
-        "2025": 12,
-        "2026": 5
       }
     },
     {
@@ -3371,6 +3371,28 @@
     },
     {
       "artists": [
+        "Alan Silvestri"
+      ],
+      "count": 87,
+      "first": "2020-02-18",
+      "id": "3KHrXuByzDnDOaVR15rZH7",
+      "image": "https://i.scdn.co/image/ab67616d00004851ba70a3f1cc9aebbbc1fdfee1",
+      "last": "2026-12-25",
+      "ms": 23419331,
+      "name": "The Real Hero",
+      "short": 27,
+      "years": {
+        "2020": 51,
+        "2021": 9,
+        "2022": 7,
+        "2023": 5,
+        "2024": 6,
+        "2025": 3,
+        "2026": 6
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 87,
@@ -3454,28 +3476,6 @@
         "2024": 27,
         "2025": 9,
         "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "Alan Silvestri"
-      ],
-      "count": 86,
-      "first": "2020-02-18",
-      "id": "3KHrXuByzDnDOaVR15rZH7",
-      "image": "https://i.scdn.co/image/ab67616d00004851ba70a3f1cc9aebbbc1fdfee1",
-      "last": "2026-10-31",
-      "ms": 23419331,
-      "name": "The Real Hero",
-      "short": 27,
-      "years": {
-        "2020": 51,
-        "2021": 9,
-        "2022": 7,
-        "2023": 5,
-        "2024": 6,
-        "2025": 3,
-        "2026": 5
       }
     },
     {
@@ -3775,6 +3775,46 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 84,
+      "first": "2022-06-08",
+      "id": "0ssEfLe9aqPhMmLXKqBw6J",
+      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
+      "last": "2026-12-25",
+      "ms": 25143578,
+      "name": "ハッピーエンド",
+      "short": 32,
+      "years": {
+        "2022": 20,
+        "2023": 20,
+        "2024": 23,
+        "2025": 12,
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 84,
+      "first": "2022-07-04",
+      "id": "7a0rnqKRdCSHqqfx5Nfp6V",
+      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
+      "last": "2026-12-25",
+      "ms": 18237743,
+      "name": "日曜日",
+      "short": 18,
+      "years": {
+        "2022": 25,
+        "2023": 24,
+        "2024": 20,
+        "2025": 10,
+        "2026": 5
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 83,
@@ -3952,46 +3992,6 @@
     },
     {
       "artists": [
-        "back number"
-      ],
-      "count": 83,
-      "first": "2022-06-08",
-      "id": "0ssEfLe9aqPhMmLXKqBw6J",
-      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-12-10",
-      "ms": 25143578,
-      "name": "ハッピーエンド",
-      "short": 32,
-      "years": {
-        "2022": 20,
-        "2023": 20,
-        "2024": 23,
-        "2025": 12,
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 83,
-      "first": "2022-07-04",
-      "id": "7a0rnqKRdCSHqqfx5Nfp6V",
-      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-05-21",
-      "ms": 18237743,
-      "name": "日曜日",
-      "short": 18,
-      "years": {
-        "2022": 25,
-        "2023": 24,
-        "2024": 20,
-        "2025": 10,
-        "2026": 4
-      }
-    },
-    {
-      "artists": [
         "The Beatles"
       ],
       "count": 82,
@@ -4057,6 +4057,26 @@
         "2024": 18,
         "2025": 7,
         "2026": 9
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 82,
+      "first": "2022-09-22",
+      "id": "3TpD7kfsRSbXYzYvug4yey",
+      "image": "https://i.scdn.co/image/ab67616d000048514951a4f5f9d719dfa4ef3d75",
+      "last": "2026-12-25",
+      "ms": 21387051,
+      "name": "チェックのワンピース",
+      "short": 23,
+      "years": {
+        "2022": 16,
+        "2023": 27,
+        "2024": 22,
+        "2025": 11,
+        "2026": 6
       }
     },
     {
@@ -4154,26 +4174,6 @@
         "2023": 39,
         "2024": 17,
         "2025": 20,
-        "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 81,
-      "first": "2022-09-22",
-      "id": "3TpD7kfsRSbXYzYvug4yey",
-      "image": "https://i.scdn.co/image/ab67616d000048514951a4f5f9d719dfa4ef3d75",
-      "last": "2026-05-21",
-      "ms": 21387051,
-      "name": "チェックのワンピース",
-      "short": 23,
-      "years": {
-        "2022": 16,
-        "2023": 27,
-        "2024": 22,
-        "2025": 11,
         "2026": 5
       }
     },
@@ -4605,6 +4605,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 78,
+      "first": "2022-07-10",
+      "id": "3BbxLoUEcvMV4QZtcZyKMO",
+      "image": "https://i.scdn.co/image/ab67616d0000485134891533ed6bd938756bd3b9",
+      "last": "2026-12-25",
+      "ms": 19820676,
+      "name": "思い出せなくなるその日まで",
+      "short": 26,
+      "years": {
+        "2022": 24,
+        "2023": 25,
+        "2024": 16,
+        "2025": 9,
+        "2026": 4
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 77,
@@ -4774,26 +4794,6 @@
         "2024": 16,
         "2025": 9,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 77,
-      "first": "2022-07-10",
-      "id": "3BbxLoUEcvMV4QZtcZyKMO",
-      "image": "https://i.scdn.co/image/ab67616d0000485134891533ed6bd938756bd3b9",
-      "last": "2026-04-30",
-      "ms": 19820676,
-      "name": "思い出せなくなるその日まで",
-      "short": 26,
-      "years": {
-        "2022": 24,
-        "2023": 25,
-        "2024": 16,
-        "2025": 9,
-        "2026": 3
       }
     },
     {
@@ -5714,6 +5714,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 71,
+      "first": "2022-07-10",
+      "id": "4q5eB08azjHq4g1vEJwOMS",
+      "image": "https://i.scdn.co/image/ab67616d0000485193f72f5bcf8e0e00f0a5e739",
+      "last": "2026-12-25",
+      "ms": 19337255,
+      "name": "僕の名前を",
+      "short": 17,
+      "years": {
+        "2022": 24,
+        "2023": 19,
+        "2024": 16,
+        "2025": 8,
+        "2026": 4
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 70,
@@ -5795,6 +5815,26 @@
         "2024": 4,
         "2025": 4,
         "2026": 6
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 70,
+      "first": "2022-07-10",
+      "id": "2u78pHUMyL60GbrmAf2Yhz",
+      "image": "https://i.scdn.co/image/ab67616d00004851c91c895fd7607a6ce650aeb8",
+      "last": "2026-12-25",
+      "ms": 18302249,
+      "name": "繋いだ手から",
+      "short": 25,
+      "years": {
+        "2022": 24,
+        "2023": 21,
+        "2024": 13,
+        "2025": 9,
+        "2026": 3
       }
     },
     {
@@ -5915,6 +5955,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 69,
+      "first": "2022-07-05",
+      "id": "3ouqjpjnDx317thF338oG4",
+      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
+      "last": "2026-12-25",
+      "ms": 20984073,
+      "name": "エンディング",
+      "short": 26,
+      "years": {
+        "2022": 19,
+        "2023": 19,
+        "2024": 17,
+        "2025": 8,
+        "2026": 6
+      }
+    },
+    {
+      "artists": [
         "Lilas Ikuta"
       ],
       "count": 69,
@@ -5929,26 +5989,6 @@
         "2022": 1,
         "2024": 59,
         "2025": 9
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 69,
-      "first": "2022-07-10",
-      "id": "4q5eB08azjHq4g1vEJwOMS",
-      "image": "https://i.scdn.co/image/ab67616d0000485193f72f5bcf8e0e00f0a5e739",
-      "last": "2026-02-02",
-      "ms": 19337255,
-      "name": "僕の名前を",
-      "short": 17,
-      "years": {
-        "2022": 24,
-        "2023": 19,
-        "2024": 16,
-        "2025": 8,
-        "2026": 2
       }
     },
     {
@@ -5977,18 +6017,18 @@
       ],
       "count": 69,
       "first": "2022-07-10",
-      "id": "2u78pHUMyL60GbrmAf2Yhz",
-      "image": "https://i.scdn.co/image/ab67616d00004851c91c895fd7607a6ce650aeb8",
-      "last": "2026-03-07",
-      "ms": 18302249,
-      "name": "繋いだ手から",
-      "short": 25,
+      "id": "3XcLf52WHnE85mLAXDSf2F",
+      "image": "https://i.scdn.co/image/ab67616d00004851ce51ffc5c742ed217779cb9d",
+      "last": "2026-12-25",
+      "ms": 15617428,
+      "name": "雨と僕の話",
+      "short": 19,
       "years": {
-        "2022": 24,
-        "2023": 21,
+        "2022": 20,
+        "2023": 25,
         "2024": 13,
-        "2025": 9,
-        "2026": 2
+        "2025": 8,
+        "2026": 3
       }
     },
     {
@@ -6132,46 +6172,6 @@
         "2024": 18,
         "2025": 7,
         "2026": 1
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 68,
-      "first": "2022-07-05",
-      "id": "3ouqjpjnDx317thF338oG4",
-      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-12-10",
-      "ms": 20984073,
-      "name": "エンディング",
-      "short": 26,
-      "years": {
-        "2022": 19,
-        "2023": 19,
-        "2024": 17,
-        "2025": 8,
-        "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 68,
-      "first": "2022-07-10",
-      "id": "3XcLf52WHnE85mLAXDSf2F",
-      "image": "https://i.scdn.co/image/ab67616d00004851ce51ffc5c742ed217779cb9d",
-      "last": "2026-05-01",
-      "ms": 15617428,
-      "name": "雨と僕の話",
-      "short": 19,
-      "years": {
-        "2022": 20,
-        "2023": 25,
-        "2024": 13,
-        "2025": 8,
-        "2026": 2
       }
     },
     {
@@ -7913,6 +7913,26 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 59,
+      "first": "2022-07-10",
+      "id": "2A1yJLSVRdLGZbRoF8nkAG",
+      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
+      "last": "2026-12-25",
+      "ms": 15494087,
+      "name": "はなびら",
+      "short": 15,
+      "years": {
+        "2022": 21,
+        "2023": 15,
+        "2024": 14,
+        "2025": 7,
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "Mika Nakashima"
       ],
       "count": 59,
@@ -8111,26 +8131,6 @@
     },
     {
       "artists": [
-        "back number"
-      ],
-      "count": 58,
-      "first": "2022-07-10",
-      "id": "2A1yJLSVRdLGZbRoF8nkAG",
-      "image": "https://i.scdn.co/image/ab67616d000048518767a3a986514d6fb5adc2f9",
-      "last": "2026-02-02",
-      "ms": 15494087,
-      "name": "はなびら",
-      "short": 15,
-      "years": {
-        "2022": 21,
-        "2023": 15,
-        "2024": 14,
-        "2025": 7,
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "Yuuri"
       ],
       "count": 58,
@@ -8168,6 +8168,23 @@
         "2024": 21,
         "2025": 7,
         "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Lady Gaga"
+      ],
+      "count": 57,
+      "first": "2025-02-25",
+      "id": "2plbrEY59IikOBgBGLjaoe",
+      "image": "https://i.scdn.co/image/ab67616d0000485182ea2e9e1858aa012c57cd45",
+      "last": "2026-12-25",
+      "ms": 12812293,
+      "name": "Die With A Smile",
+      "short": 7,
+      "years": {
+        "2025": 28,
+        "2026": 29
       }
     },
     {
@@ -8356,23 +8373,6 @@
         "2024": 16,
         "2025": 31,
         "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "Lady Gaga"
-      ],
-      "count": 56,
-      "first": "2025-02-25",
-      "id": "2plbrEY59IikOBgBGLjaoe",
-      "image": "https://i.scdn.co/image/ab67616d0000485182ea2e9e1858aa012c57cd45",
-      "last": "2026-10-26",
-      "ms": 12812293,
-      "name": "Die With A Smile",
-      "short": 7,
-      "years": {
-        "2025": 28,
-        "2026": 28
       }
     },
     {
@@ -9124,6 +9124,23 @@
     },
     {
       "artists": [
+        "Train"
+      ],
+      "count": 52,
+      "first": "2025-02-25",
+      "id": "5P3fYoxh3LnVwANZEDu5vN",
+      "image": "https://i.scdn.co/image/ab67616d000048514d15ce704a8d334145e4994a",
+      "last": "2026-12-25",
+      "ms": 9799706,
+      "name": "Bulletproof Picasso",
+      "short": 4,
+      "years": {
+        "2025": 21,
+        "2026": 31
+      }
+    },
+    {
+      "artists": [
         "Fall Out Boy"
       ],
       "count": 52,
@@ -9250,23 +9267,6 @@
     },
     {
       "artists": [
-        "Train"
-      ],
-      "count": 51,
-      "first": "2025-02-25",
-      "id": "5P3fYoxh3LnVwANZEDu5vN",
-      "image": "https://i.scdn.co/image/ab67616d000048514d15ce704a8d334145e4994a",
-      "last": "2026-12-21",
-      "ms": 9799706,
-      "name": "Bulletproof Picasso",
-      "short": 4,
-      "years": {
-        "2025": 21,
-        "2026": 30
-      }
-    },
-    {
-      "artists": [
         "Jesús Muñoz"
       ],
       "count": 51,
@@ -9362,6 +9362,23 @@
     },
     {
       "artists": [
+        "Charlie Puth"
+      ],
+      "count": 51,
+      "first": "2025-12-20",
+      "id": "5MwIGPDKeDb7SpblcaQP6O",
+      "image": "https://i.scdn.co/image/ab67616d0000485115145482a542a9adb282250b",
+      "last": "2026-12-25",
+      "ms": 7582965,
+      "name": "One Call Away",
+      "short": 7,
+      "years": {
+        "2025": 5,
+        "2026": 46
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 51,
@@ -9420,6 +9437,23 @@
       ],
       "count": 50,
       "first": "2025-12-20",
+      "id": "4kUI0vuDd0Zub4IvxxNreM",
+      "image": "https://i.scdn.co/image/ab67616d000048510bd42a81fa579f7a8d7c1312",
+      "last": "2026-12-25",
+      "ms": 6837727,
+      "name": "Changes",
+      "short": 5,
+      "years": {
+        "2025": 7,
+        "2026": 43
+      }
+    },
+    {
+      "artists": [
+        "Charlie Puth"
+      ],
+      "count": 50,
+      "first": "2025-12-20",
       "id": "4nNZ4ra9sJnsdixXELkfW5",
       "image": "https://i.scdn.co/image/ab67616d0000485166345dc4318d575d294e3567",
       "last": "2026-12-21",
@@ -9446,23 +9480,6 @@
       "years": {
         "2024": 45,
         "2025": 5
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 50,
-      "first": "2025-12-20",
-      "id": "5MwIGPDKeDb7SpblcaQP6O",
-      "image": "https://i.scdn.co/image/ab67616d0000485115145482a542a9adb282250b",
-      "last": "2026-12-03",
-      "ms": 7582965,
-      "name": "One Call Away",
-      "short": 7,
-      "years": {
-        "2025": 5,
-        "2026": 45
       }
     },
     {
@@ -9586,23 +9603,6 @@
         "2024": 19,
         "2025": 11,
         "2026": 11
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 49,
-      "first": "2025-12-20",
-      "id": "4kUI0vuDd0Zub4IvxxNreM",
-      "image": "https://i.scdn.co/image/ab67616d000048510bd42a81fa579f7a8d7c1312",
-      "last": "2026-12-24",
-      "ms": 6837727,
-      "name": "Changes",
-      "short": 5,
-      "years": {
-        "2025": 7,
-        "2026": 42
       }
     },
     {
@@ -11669,6 +11669,23 @@
     },
     {
       "artists": [
+        "Charlie Puth"
+      ],
+      "count": 41,
+      "first": "2025-12-20",
+      "id": "2EbseeW2cr5zK3J8VuYntw",
+      "image": "https://i.scdn.co/image/ab67616d0000485115145482a542a9adb282250b",
+      "last": "2026-12-25",
+      "ms": 6564424,
+      "name": "Dangerously",
+      "short": 2,
+      "years": {
+        "2025": 6,
+        "2026": 35
+      }
+    },
+    {
+      "artists": [
         "Train"
       ],
       "count": 41,
@@ -11914,6 +11931,22 @@
     },
     {
       "artists": [
+        "yung kai"
+      ],
+      "count": 41,
+      "first": "2025-12-20",
+      "id": "3be9ACTxtcL6Zm4vJRUiPG",
+      "image": "https://i.scdn.co/image/ab67616d00004851e3c060bdd41fed06a866c494",
+      "last": "2026-12-25",
+      "ms": 6099472,
+      "name": "blue",
+      "years": {
+        "2025": 8,
+        "2026": 33
+      }
+    },
+    {
+      "artists": [
         "Ken Hirai"
       ],
       "count": 41,
@@ -12097,22 +12130,6 @@
     },
     {
       "artists": [
-        "yung kai"
-      ],
-      "count": 40,
-      "first": "2025-12-20",
-      "id": "3be9ACTxtcL6Zm4vJRUiPG",
-      "image": "https://i.scdn.co/image/ab67616d00004851e3c060bdd41fed06a866c494",
-      "last": "2026-11-05",
-      "ms": 6099472,
-      "name": "blue",
-      "years": {
-        "2025": 8,
-        "2026": 32
-      }
-    },
-    {
-      "artists": [
         "Yumi Kimura"
       ],
       "count": 40,
@@ -12184,23 +12201,6 @@
       "years": {
         "2025": 5,
         "2026": 34
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 39,
-      "first": "2025-12-20",
-      "id": "2EbseeW2cr5zK3J8VuYntw",
-      "image": "https://i.scdn.co/image/ab67616d0000485115145482a542a9adb282250b",
-      "last": "2026-10-31",
-      "ms": 6564424,
-      "name": "Dangerously",
-      "short": 2,
-      "years": {
-        "2025": 6,
-        "2026": 33
       }
     },
     {
@@ -12734,6 +12734,23 @@
     },
     {
       "artists": [
+        "Charlie Puth"
+      ],
+      "count": 37,
+      "first": "2025-12-20",
+      "id": "42nDnUAPjhZFlj5wt2BjJm",
+      "image": "https://i.scdn.co/image/ab67616d00004851a896b26487ab4f09f86316d1",
+      "last": "2026-12-25",
+      "ms": 4773876,
+      "name": "Light Switch - Acoustic",
+      "short": 5,
+      "years": {
+        "2025": 3,
+        "2026": 34
+      }
+    },
+    {
+      "artists": [
         "John Lennon"
       ],
       "count": 37,
@@ -13076,23 +13093,6 @@
       "years": {
         "2025": 1,
         "2026": 35
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 36,
-      "first": "2025-12-20",
-      "id": "42nDnUAPjhZFlj5wt2BjJm",
-      "image": "https://i.scdn.co/image/ab67616d00004851a896b26487ab4f09f86316d1",
-      "last": "2026-12-21",
-      "ms": 4773876,
-      "name": "Light Switch - Acoustic",
-      "short": 5,
-      "years": {
-        "2025": 3,
-        "2026": 33
       }
     },
     {
@@ -15038,6 +15038,21 @@
     },
     {
       "artists": [
+        "Henry Moodie"
+      ],
+      "count": 26,
+      "first": "2026-05-20",
+      "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
+      "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
+      "last": "2026-12-25",
+      "ms": 534762,
+      "name": "drunk text",
+      "years": {
+        "2026": 26
+      }
+    },
+    {
+      "artists": [
         "YOASOBI"
       ],
       "count": 26,
@@ -15347,17 +15362,20 @@
     },
     {
       "artists": [
-        "Henry Moodie"
+        "back number"
       ],
       "count": 25,
-      "first": "2026-05-20",
-      "id": "2XhYeR0oaKHvm4p1Z5Uj1L",
-      "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
-      "last": "2026-12-15",
-      "ms": 534762,
-      "name": "drunk text",
+      "first": "2024-08-29",
+      "id": "25uNN8plmZmN5wBd4F7vEw",
+      "image": "https://i.scdn.co/image/ab67616d00004851ce51ffc5c742ed217779cb9d",
+      "last": "2026-12-25",
+      "ms": 4617363,
+      "name": "大不正解",
+      "short": 5,
       "years": {
-        "2026": 25
+        "2024": 7,
+        "2025": 10,
+        "2026": 8
       }
     },
     {
@@ -15630,24 +15648,6 @@
       "years": {
         "2025": 22,
         "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 24,
-      "first": "2024-08-29",
-      "id": "25uNN8plmZmN5wBd4F7vEw",
-      "image": "https://i.scdn.co/image/ab67616d00004851ce51ffc5c742ed217779cb9d",
-      "last": "2026-12-10",
-      "ms": 4617363,
-      "name": "大不正解",
-      "short": 5,
-      "years": {
-        "2024": 7,
-        "2025": 10,
-        "2026": 7
       }
     },
     {
@@ -16462,6 +16462,22 @@
     },
     {
       "artists": [
+        "Shawn Mendes"
+      ],
+      "count": 21,
+      "first": "2025-07-03",
+      "id": "21TcDbGosp7w9YhTjOszgA",
+      "image": "https://i.scdn.co/image/ab67616d000048512d6a4125a1d62dc6185f74ea",
+      "last": "2026-12-25",
+      "ms": 2652921,
+      "name": "Imagination",
+      "years": {
+        "2025": 2,
+        "2026": 19
+      }
+    },
+    {
+      "artists": [
         "Alesso"
       ],
       "count": 21,
@@ -16879,22 +16895,6 @@
     },
     {
       "artists": [
-        "Shawn Mendes"
-      ],
-      "count": 20,
-      "first": "2025-07-03",
-      "id": "21TcDbGosp7w9YhTjOszgA",
-      "image": "https://i.scdn.co/image/ab67616d000048512d6a4125a1d62dc6185f74ea",
-      "last": "2026-12-24",
-      "ms": 2652921,
-      "name": "Imagination",
-      "years": {
-        "2025": 2,
-        "2026": 18
-      }
-    },
-    {
-      "artists": [
         "John Lennon"
       ],
       "count": 20,
@@ -17087,6 +17087,24 @@
       "short": 1,
       "years": {
         "2026": 20
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 20,
+      "first": "2024-08-29",
+      "id": "55zU7fbOp00Hm8KyIl7Sk9",
+      "image": "https://i.scdn.co/image/ab67616d00004851fd363d834b815375814ae78e",
+      "last": "2026-12-25",
+      "ms": 4241807,
+      "name": "エメラルド",
+      "short": 2,
+      "years": {
+        "2024": 6,
+        "2025": 10,
+        "2026": 4
       }
     },
     {
@@ -17286,6 +17304,22 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 19,
+      "first": "2026-06-24",
+      "id": "1lFHaHvZeLf6XrOqX6iLlS",
+      "image": "https://i.scdn.co/image/ab67616d00004851eedabed826eeb6506a4c700d",
+      "last": "2026-12-25",
+      "ms": 1553682,
+      "name": "Heaven",
+      "short": 1,
+      "years": {
+        "2026": 19
+      }
+    },
+    {
+      "artists": [
         "ZAYN"
       ],
       "count": 19,
@@ -17479,24 +17513,6 @@
     },
     {
       "artists": [
-        "back number"
-      ],
-      "count": 19,
-      "first": "2024-08-29",
-      "id": "55zU7fbOp00Hm8KyIl7Sk9",
-      "image": "https://i.scdn.co/image/ab67616d00004851fd363d834b815375814ae78e",
-      "last": "2026-05-21",
-      "ms": 4241807,
-      "name": "エメラルド",
-      "short": 2,
-      "years": {
-        "2024": 6,
-        "2025": 10,
-        "2026": 3
-      }
-    },
-    {
-      "artists": [
         "Yuuri"
       ],
       "count": 19,
@@ -17586,6 +17602,22 @@
     },
     {
       "artists": [
+        "Katy Perry"
+      ],
+      "count": 18,
+      "first": "2025-08-19",
+      "id": "3lXbHd0EoryoQh3vpevNEP",
+      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
+      "last": "2026-12-25",
+      "ms": 221198,
+      "name": "Firework",
+      "years": {
+        "2025": 1,
+        "2026": 17
+      }
+    },
+    {
+      "artists": [
         "Geek Music"
       ],
       "count": 18,
@@ -17600,22 +17632,6 @@
         "2024": 8,
         "2025": 9,
         "2026": 1
-      }
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 18,
-      "first": "2026-06-24",
-      "id": "1lFHaHvZeLf6XrOqX6iLlS",
-      "image": "https://i.scdn.co/image/ab67616d00004851eedabed826eeb6506a4c700d",
-      "last": "2026-12-20",
-      "ms": 1553682,
-      "name": "Heaven",
-      "short": 1,
-      "years": {
-        "2026": 18
       }
     },
     {
@@ -18259,22 +18275,6 @@
       "years": {
         "2025": 5,
         "2026": 12
-      }
-    },
-    {
-      "artists": [
-        "Katy Perry"
-      ],
-      "count": 17,
-      "first": "2025-08-19",
-      "id": "3lXbHd0EoryoQh3vpevNEP",
-      "image": "https://i.scdn.co/image/ab67616d000048511d955011a3ed477dc77865ad",
-      "last": "2026-12-22",
-      "ms": 221198,
-      "name": "Firework",
-      "years": {
-        "2025": 1,
-        "2026": 16
       }
     },
     {
@@ -19777,6 +19777,21 @@
     },
     {
       "artists": [
+        "ZAYN"
+      ],
+      "count": 15,
+      "first": "2026-05-04",
+      "id": "5hkceiJGJl4qcWUtyjXaJm",
+      "image": "https://i.scdn.co/image/ab67616d00004851cdc5d305c537648861945f0a",
+      "last": "2026-12-25",
+      "ms": 788636,
+      "name": "Side Effects",
+      "years": {
+        "2026": 15
+      }
+    },
+    {
+      "artists": [
         "Rick Astley"
       ],
       "count": 15,
@@ -20402,6 +20417,22 @@
     },
     {
       "artists": [
+        "Ed Sheeran"
+      ],
+      "count": 14,
+      "first": "2026-05-04",
+      "id": "65dt1vedDHPOCCPS3mVhtN",
+      "image": "https://i.scdn.co/image/ab67616d000048513f14d005a195b4dbba7d7b48",
+      "last": "2026-12-25",
+      "ms": 1525064,
+      "name": "Sapphire (feat. Arijit Singh) - Remix",
+      "short": 1,
+      "years": {
+        "2026": 14
+      }
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 14,
@@ -20979,22 +21010,6 @@
       "last": "2026-12-19",
       "ms": 766864,
       "name": "Repeat It",
-      "years": {
-        "2026": 13
-      }
-    },
-    {
-      "artists": [
-        "Ed Sheeran"
-      ],
-      "count": 13,
-      "first": "2026-05-04",
-      "id": "65dt1vedDHPOCCPS3mVhtN",
-      "image": "https://i.scdn.co/image/ab67616d000048513f14d005a195b4dbba7d7b48",
-      "last": "2026-12-23",
-      "ms": 1525064,
-      "name": "Sapphire (feat. Arijit Singh) - Remix",
-      "short": 1,
       "years": {
         "2026": 13
       }
@@ -21581,21 +21596,6 @@
     },
     {
       "artists": [
-        "ZAYN"
-      ],
-      "count": 12,
-      "first": "2026-05-04",
-      "id": "5hkceiJGJl4qcWUtyjXaJm",
-      "image": "https://i.scdn.co/image/ab67616d00004851cdc5d305c537648861945f0a",
-      "last": "2026-12-21",
-      "ms": 788636,
-      "name": "Side Effects",
-      "years": {
-        "2026": 12
-      }
-    },
-    {
-      "artists": [
         "Wings"
       ],
       "count": 12,
@@ -21771,6 +21771,25 @@
       "years": {
         "2022": 1,
         "2025": 11
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 12,
+      "first": "2022-08-11",
+      "id": "0k4KaqElLVjdR6sVHPTS6h",
+      "image": "https://i.scdn.co/image/ab67616d00004851e09353d6028fda18c3699085",
+      "last": "2026-12-25",
+      "ms": 2085907,
+      "name": "君の恋人になったら",
+      "short": 5,
+      "years": {
+        "2022": 2,
+        "2024": 1,
+        "2025": 3,
+        "2026": 6
       }
     },
     {
@@ -22524,6 +22543,21 @@
     },
     {
       "artists": [
+        "Henry Moodie"
+      ],
+      "count": 11,
+      "first": "2026-07-18",
+      "id": "2p94AwHAjRlENlD3NQDnmd",
+      "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
+      "last": "2026-12-25",
+      "ms": 145707,
+      "name": "growing pains",
+      "years": {
+        "2026": 11
+      }
+    },
+    {
+      "artists": [
         "LANY"
       ],
       "count": 11,
@@ -22614,25 +22648,6 @@
       "short": 7,
       "years": {
         "2025": 11
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 11,
-      "first": "2022-08-11",
-      "id": "0k4KaqElLVjdR6sVHPTS6h",
-      "image": "https://i.scdn.co/image/ab67616d00004851e09353d6028fda18c3699085",
-      "last": "2026-11-27",
-      "ms": 2085907,
-      "name": "君の恋人になったら",
-      "short": 5,
-      "years": {
-        "2022": 2,
-        "2024": 1,
-        "2025": 3,
-        "2026": 5
       }
     },
     {
@@ -22777,6 +22792,21 @@
       "ms": 0,
       "name": "Born",
       "short": 1,
+      "years": {
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
+        "The Weeknd"
+      ],
+      "count": 10,
+      "first": "2026-06-06",
+      "id": "22VdIZQfgXJea34mQxlt81",
+      "image": "https://i.scdn.co/image/ab67616d000048517fcead687e99583072cc217b",
+      "last": "2026-12-25",
+      "ms": 626160,
+      "name": "Can't Feel My Face",
       "years": {
         "2026": 10
       }
@@ -23456,6 +23486,21 @@
     },
     {
       "artists": [
+        "ワンリパブリック"
+      ],
+      "count": 10,
+      "first": "2026-07-26",
+      "id": "3wSKESVpeeRrShLTe3tpN1",
+      "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "West Coast",
+      "years": {
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
         "Maroon 5"
       ],
       "count": 10,
@@ -23518,21 +23563,6 @@
       "ms": 1685395,
       "name": "drunk text",
       "short": 1,
-      "years": {
-        "2026": 10
-      }
-    },
-    {
-      "artists": [
-        "Henry Moodie"
-      ],
-      "count": 10,
-      "first": "2026-07-18",
-      "id": "2p94AwHAjRlENlD3NQDnmd",
-      "image": "https://i.scdn.co/image/ab67616d00004851fbcb59071e40163ffc25b6f9",
-      "last": "2026-12-24",
-      "ms": 145707,
-      "name": "growing pains",
       "years": {
         "2026": 10
       }
@@ -23799,21 +23829,6 @@
       "ms": 0,
       "name": "Break Free",
       "short": 3,
-      "years": {
-        "2026": 9
-      }
-    },
-    {
-      "artists": [
-        "The Weeknd"
-      ],
-      "count": 9,
-      "first": "2026-06-06",
-      "id": "22VdIZQfgXJea34mQxlt81",
-      "image": "https://i.scdn.co/image/ab67616d000048517fcead687e99583072cc217b",
-      "last": "2026-11-29",
-      "ms": 626160,
-      "name": "Can't Feel My Face",
       "years": {
         "2026": 9
       }
@@ -24203,6 +24218,21 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 9,
+      "first": "2026-07-20",
+      "id": "5rvS6QdcKCXXLGq4YpinQe",
+      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Prodigal",
+      "years": {
+        "2026": 9
+      }
+    },
+    {
+      "artists": [
         "Matt Hansen"
       ],
       "count": 9,
@@ -24400,21 +24430,6 @@
       "short": 9,
       "years": {
         "2020": 9
-      }
-    },
-    {
-      "artists": [
-        "ワンリパブリック"
-      ],
-      "count": 9,
-      "first": "2026-07-26",
-      "id": "3wSKESVpeeRrShLTe3tpN1",
-      "image": "https://i.scdn.co/image/ab67616d00004851d9b914089ee1525387783989",
-      "last": "2026-12-09",
-      "ms": 0,
-      "name": "West Coast",
-      "years": {
-        "2026": 9
       }
     },
     {
@@ -24901,6 +24916,22 @@
     },
     {
       "artists": [
+        "Sean Kingston"
+      ],
+      "count": 8,
+      "first": "2026-06-08",
+      "id": "4vVTI94F9uJ8lHNDWKv0i2",
+      "image": "https://i.scdn.co/image/ab67616d000048514dea4c1cdf30c359dbaec318",
+      "last": "2026-12-25",
+      "ms": 1413629,
+      "name": "Eenie Meenie",
+      "short": 1,
+      "years": {
+        "2026": 8
+      }
+    },
+    {
+      "artists": [
         "ショーン・キングストン"
       ],
       "count": 8,
@@ -25180,21 +25211,6 @@
       "last": "2026-05-13",
       "ms": 1331029,
       "name": "Plans",
-      "years": {
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 8,
-      "first": "2026-07-20",
-      "id": "5rvS6QdcKCXXLGq4YpinQe",
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "last": "2026-12-06",
-      "ms": 0,
-      "name": "Prodigal",
       "years": {
         "2026": 8
       }
@@ -25973,6 +25989,21 @@
     },
     {
       "artists": [
+        "fun."
+      ],
+      "count": 7,
+      "first": "2026-06-24",
+      "id": "5xZjfKSfTooDP2rcAgjxlH",
+      "image": "https://i.scdn.co/image/ab67616d00004851a036e1724bc7f2bab15cfda8",
+      "last": "2026-12-25",
+      "ms": 556746,
+      "name": "Carry On",
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "John Lennon"
       ],
       "count": 7,
@@ -26005,22 +26036,6 @@
     },
     {
       "artists": [
-        "Sean Kingston"
-      ],
-      "count": 7,
-      "first": "2026-06-08",
-      "id": "4vVTI94F9uJ8lHNDWKv0i2",
-      "image": "https://i.scdn.co/image/ab67616d000048514dea4c1cdf30c359dbaec318",
-      "last": "2026-07-05",
-      "ms": 1413629,
-      "name": "Eenie Meenie",
-      "short": 1,
-      "years": {
-        "2026": 7
-      }
-    },
-    {
-      "artists": [
         "Taylor Swift"
       ],
       "count": 7,
@@ -26030,6 +26045,21 @@
       "last": "2026-10-12",
       "ms": 1026471,
       "name": "End Game",
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
+        "Coldplay"
+      ],
+      "count": 7,
+      "first": "2026-04-28",
+      "id": "5qfZRNjt2TkHEL12r3sDEU",
+      "image": "https://i.scdn.co/image/ab67616d000048518ff7c3580d429c8212b9a3b6",
+      "last": "2026-12-25",
+      "ms": 848079,
+      "name": "Everglow",
       "years": {
         "2026": 7
       }
@@ -26049,6 +26079,22 @@
       "years": {
         "2022": 6,
         "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "ZAYN"
+      ],
+      "count": 7,
+      "first": "2026-04-29",
+      "id": "7LbT1qYiCmO5sKTtSejUp5",
+      "image": "https://i.scdn.co/image/ab67616d00004851dfe6f99373d3fc2784c20f34",
+      "last": "2026-12-25",
+      "ms": 899359,
+      "name": "False Starts",
+      "short": 1,
+      "years": {
+        "2026": 7
       }
     },
     {
@@ -27032,6 +27078,39 @@
     },
     {
       "artists": [
+        "Matt Hansen"
+      ],
+      "count": 7,
+      "first": "2026-08-06",
+      "id": "38MltIuVQE5LeWoSCV7Wxz",
+      "image": "https://i.scdn.co/image/ab67616d0000485109156dea9511aa22976d0798",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "strangers again",
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 7,
+      "first": "2022-11-15",
+      "id": "4gbHag1jhjLTDcrbfpFnYQ",
+      "image": "https://i.scdn.co/image/ab67616d000048515f96f9df056aa682c854e720",
+      "last": "2026-12-25",
+      "ms": 1410287,
+      "name": "アイラブユー",
+      "short": 3,
+      "years": {
+        "2022": 1,
+        "2025": 1,
+        "2026": 5
+      }
+    },
+    {
+      "artists": [
         "ONE OK ROCK"
       ],
       "count": 7,
@@ -27258,21 +27337,6 @@
     },
     {
       "artists": [
-        "fun."
-      ],
-      "count": 6,
-      "first": "2026-06-24",
-      "id": "5xZjfKSfTooDP2rcAgjxlH",
-      "image": "https://i.scdn.co/image/ab67616d00004851a036e1724bc7f2bab15cfda8",
-      "last": "2026-12-15",
-      "ms": 556746,
-      "name": "Carry On",
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "The Chainsmokers"
       ],
       "count": 6,
@@ -27369,21 +27433,6 @@
     },
     {
       "artists": [
-        "Coldplay"
-      ],
-      "count": 6,
-      "first": "2026-04-28",
-      "id": "5qfZRNjt2TkHEL12r3sDEU",
-      "image": "https://i.scdn.co/image/ab67616d000048518ff7c3580d429c8212b9a3b6",
-      "last": "2026-10-16",
-      "ms": 848079,
-      "name": "Everglow",
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "The Police"
       ],
       "count": 6,
@@ -27427,22 +27476,6 @@
       "ms": 1024470,
       "name": "F64",
       "short": 2,
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "ZAYN"
-      ],
-      "count": 6,
-      "first": "2026-04-29",
-      "id": "7LbT1qYiCmO5sKTtSejUp5",
-      "image": "https://i.scdn.co/image/ab67616d00004851dfe6f99373d3fc2784c20f34",
-      "last": "2026-11-01",
-      "ms": 899359,
-      "name": "False Starts",
-      "short": 1,
       "years": {
         "2026": 6
       }
@@ -28234,21 +28267,6 @@
     },
     {
       "artists": [
-        "Matt Hansen"
-      ],
-      "count": 6,
-      "first": "2026-08-06",
-      "id": "38MltIuVQE5LeWoSCV7Wxz",
-      "image": "https://i.scdn.co/image/ab67616d0000485109156dea9511aa22976d0798",
-      "last": "2026-12-21",
-      "ms": 0,
-      "name": "strangers again",
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "keshi"
       ],
       "count": 6,
@@ -28276,24 +28294,6 @@
       "name": "u + me = <3",
       "years": {
         "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 6,
-      "first": "2022-11-15",
-      "id": "4gbHag1jhjLTDcrbfpFnYQ",
-      "image": "https://i.scdn.co/image/ab67616d000048515f96f9df056aa682c854e720",
-      "last": "2026-05-21",
-      "ms": 1410287,
-      "name": "アイラブユー",
-      "short": 3,
-      "years": {
-        "2022": 1,
-        "2025": 1,
-        "2026": 4
       }
     },
     {
@@ -28360,6 +28360,23 @@
       "years": {
         "2024": 5,
         "2025": 1
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 6,
+      "first": "2024-01-24",
+      "id": "6nIoYpfSvie3Ln46dyi8FC",
+      "image": "https://i.scdn.co/image/ab67616d000048513c04a13810ce00e76513409a",
+      "last": "2026-12-25",
+      "ms": 1283932,
+      "name": "冬と春",
+      "short": 3,
+      "years": {
+        "2024": 3,
+        "2026": 3
       }
     },
     {
@@ -29975,23 +29992,6 @@
       "years": {
         "2022": 1,
         "2025": 4
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 5,
-      "first": "2024-01-24",
-      "id": "6nIoYpfSvie3Ln46dyi8FC",
-      "image": "https://i.scdn.co/image/ab67616d000048513c04a13810ce00e76513409a",
-      "last": "2026-05-21",
-      "ms": 1283932,
-      "name": "冬と春",
-      "short": 3,
-      "years": {
-        "2024": 3,
-        "2026": 2
       }
     },
     {
@@ -41362,6 +41362,23 @@
     },
     {
       "artists": [
+        "Justin Bieber"
+      ],
+      "count": 2,
+      "first": "2025-12-17",
+      "id": "4NVCbTM616gB2f1H8AJ8bZ",
+      "image": "https://i.scdn.co/image/ab67616d0000485173e63ed1715cf90a7b1d530e",
+      "last": "2026-12-25",
+      "ms": 182947,
+      "name": "Mistletoe",
+      "short": 1,
+      "years": {
+        "2025": 1,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "TheFatRat"
       ],
       "count": 2,
@@ -42374,6 +42391,22 @@
       "years": {
         "2020": 1,
         "2025": 1
+      }
+    },
+    {
+      "artists": [
+        "Ariana Grande"
+      ],
+      "count": 2,
+      "first": "2025-12-17",
+      "id": "6rSrX1te6gVYcHVXMGfcCQ",
+      "image": "https://i.scdn.co/image/ab67616d00004851e41906113f99a80785494086",
+      "last": "2026-12-25",
+      "ms": 203907,
+      "name": "Santa Tell Me",
+      "years": {
+        "2025": 1,
+        "2026": 1
       }
     },
     {
@@ -44073,6 +44106,21 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "first": "2026-12-10",
+      "id": "6jkGTUFnFqkrZ9u9NaqJ0J",
+      "image": "https://i.scdn.co/image/ab67616d000048515a6a08795790ccc600cc94a8",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Trap Door",
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "Diviners"
       ],
       "count": 2,
@@ -44916,6 +44964,21 @@
       "last": "2026-05-04",
       "ms": 387130,
       "name": "Wrapped Around Your Finger",
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
+        "Kylie Minogue"
+      ],
+      "count": 2,
+      "first": "2026-12-25",
+      "id": "4vEvgcU9aSuI7yQyAXHDsl",
+      "image": "https://i.scdn.co/image/ab67616d000048517ff0b19233b203d9b5a50a48",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "XMAS",
       "years": {
         "2026": 2
       }
@@ -45791,6 +45854,38 @@
     },
     {
       "artists": [
+        "back number"
+      ],
+      "count": 2,
+      "first": "2026-11-27",
+      "id": "35MeePbBnryubkVG0v8GbI",
+      "image": "https://i.scdn.co/image/ab67616d00004851a58f0d10db6a676c3b422fda",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "ブルーアンバー",
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
+        "back number"
+      ],
+      "count": 2,
+      "first": "2022-08-26",
+      "id": "2N4lCwOeFRX7qrbMPRcZ7d",
+      "image": "https://i.scdn.co/image/ab67616d00004851c4ff1f53ad8f7b70ea3256db",
+      "last": "2026-12-25",
+      "ms": 262780,
+      "name": "ベルベットの詩",
+      "short": 2,
+      "years": {
+        "2022": 1,
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "音田 雅則"
       ],
       "count": 2,
@@ -46528,6 +46623,21 @@
       "last": "2026-10-18",
       "ms": 0,
       "name": "'39",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Chicago"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3NaBhXIHXiBR1eILI8R4hs",
+      "image": "https://i.scdn.co/image/ab67616d000048514914293f7c630d45b3d66bdd",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "(Because) It's Christmastime",
       "years": {
         "2026": 1
       }
@@ -47559,6 +47669,21 @@
       "last": "2026-09-07",
       "ms": 0,
       "name": "All You Need Is Love - Remastered 2015",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Hilary Duff"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "6f3Fxckl4Nucl8xiMNYRnB",
+      "image": "https://i.scdn.co/image/ab67616d0000485169f546d515bea82c92710b21",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "All You Want for Christmas is Me",
       "years": {
         "2026": 1
       }
@@ -50314,6 +50439,21 @@
     },
     {
       "artists": [
+        "Idina Menzel"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "6wSb9RlD5IJjP0oN2FMiyl",
+      "image": "https://i.scdn.co/image/ab67616d0000485120127fb098a3f74da1dc262e",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Christmas Eve",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Coldplay"
       ],
       "count": 1,
@@ -51346,6 +51486,22 @@
       "short": 3,
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "artists": [
+        "Cher",
+        "Kelly Clarkson"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "0ZoBFUJ5ZnFU7K3YZbzNN6",
+      "image": "https://i.scdn.co/image/ab67616d000048511a06ccacf88119ddd4df92ef",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "DJ Play A Christmas Song",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -52515,6 +52671,21 @@
     },
     {
       "artists": [
+        "Chris Rea"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3Z3QhZAZpqwZa1phsbQ3JZ",
+      "image": "https://i.scdn.co/image/ab67616d00004851d07faee12aa7e1f801a74264",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Driving Home for Christmas",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "The City of Prague Philharmonic Orchestra"
       ],
       "count": 1,
@@ -53288,6 +53459,22 @@
       "name": "Fairy Tale",
       "years": {
         "2021": 1
+      }
+    },
+    {
+      "artists": [
+        "The Pogues",
+        "Kirsty MacColl"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3wV9G5BhrJ1ntlCQYko0if",
+      "image": "https://i.scdn.co/image/ab67616d00004851498f7d231bb0bea4fe0caee3",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Fairytale of New York (feat. Kirsty MacColl)",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -57668,6 +57855,21 @@
     },
     {
       "artists": [
+        "Ryan Peter Murphy"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "07kfCEQHBp1edleK43MQ5r",
+      "image": "https://i.scdn.co/image/ab67616d000048515c38f649b74df31e395e4d91",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "If I Were Saint Nick",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Import Export"
       ],
       "count": 1,
@@ -61002,6 +61204,22 @@
     },
     {
       "artists": [
+        "Michael Bublé",
+        "Carly Pearce"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3oef7EIlHHOXYIM1OMQAaH",
+      "image": "https://i.scdn.co/image/ab67616d000048517f51fda54765b889851829e0",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Maybe This Christmas",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "リックストン"
       ],
       "count": 1,
@@ -61132,6 +61350,21 @@
       "last": "2026-06-21",
       "ms": 240573,
       "name": "Mercy",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Anne-Marie"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3YFCWqqnR6OEhhPODoqkZx",
+      "image": "https://i.scdn.co/image/ab67616d00004851fbda62d7bf477bdb01dc28ea",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Merry Xmas Everybody",
       "years": {
         "2026": 1
       }
@@ -61443,22 +61676,6 @@
       "name": "Mister you forgot your hat",
       "years": {
         "2024": 1
-      }
-    },
-    {
-      "artists": [
-        "Justin Bieber"
-      ],
-      "count": 1,
-      "first": "2025-12-17",
-      "id": "4NVCbTM616gB2f1H8AJ8bZ",
-      "image": "https://i.scdn.co/image/ab67616d0000485173e63ed1715cf90a7b1d530e",
-      "last": "2025-12-17",
-      "ms": 182947,
-      "name": "Mistletoe",
-      "short": 1,
-      "years": {
-        "2025": 1
       }
     },
     {
@@ -63770,6 +63987,21 @@
     },
     {
       "artists": [
+        "Boyz II Men"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "327yzvdePoFHJ5irFb7FPa",
+      "image": "https://i.scdn.co/image/ab67616d00004851d69dae2ea8f7508831062394",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Peace On Earth (I Heard The Bells On Christmas Day)",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Glimlip"
       ],
       "count": 1,
@@ -65620,17 +65852,17 @@
     },
     {
       "artists": [
-        "Ariana Grande"
+        "Kylie Minogue"
       ],
       "count": 1,
-      "first": "2025-12-17",
-      "id": "6rSrX1te6gVYcHVXMGfcCQ",
-      "image": "https://i.scdn.co/image/ab67616d00004851e41906113f99a80785494086",
-      "last": "2025-12-17",
-      "ms": 203907,
-      "name": "Santa Tell Me",
+      "first": "2026-12-25",
+      "id": "2SBr3MK1sdMs8IxdRcN6qz",
+      "image": "https://i.scdn.co/image/ab67616d000048512bbcf33a95421f7580aa47b6",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Santa Baby",
       "years": {
-        "2025": 1
+        "2026": 1
       }
     },
     {
@@ -65646,6 +65878,22 @@
       "name": "Santa's Coming for Us",
       "years": {
         "2020": 1
+      }
+    },
+    {
+      "artists": [
+        "Kelly Clarkson",
+        "Ariana Grande"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "2O3MQ6H3gjrIWDcpeTrikT",
+      "image": "https://i.scdn.co/image/ab67616d0000485157f2f787970d13c57dfc7f4b",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "Santa, Can’t You Hear Me",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -70478,21 +70726,6 @@
     },
     {
       "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "first": "2026-12-10",
-      "id": "6jkGTUFnFqkrZ9u9NaqJ0J",
-      "image": "https://i.scdn.co/image/ab67616d000048515a6a08795790ccc600cc94a8",
-      "last": "2026-12-10",
-      "ms": 0,
-      "name": "Trap Door",
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "Christy Matterhorn"
       ],
       "count": 1,
@@ -71700,6 +71933,21 @@
       "last": "2026-04-29",
       "ms": 190840,
       "name": "We Still Don't Trust You",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Enya"
+      ],
+      "count": 1,
+      "first": "2026-12-25",
+      "id": "3hjyjwSen6hiiaztDfhZL0",
+      "image": "https://i.scdn.co/image/ab67616d000048513971e69d00cb18eee273a220",
+      "last": "2026-12-25",
+      "ms": 0,
+      "name": "We Wish You a Merry Christmas",
       "years": {
         "2026": 1
       }
@@ -76877,21 +77125,6 @@
     },
     {
       "artists": [
-        "back number"
-      ],
-      "count": 1,
-      "first": "2026-11-27",
-      "id": "35MeePbBnryubkVG0v8GbI",
-      "image": "https://i.scdn.co/image/ab67616d00004851a58f0d10db6a676c3b422fda",
-      "last": "2026-11-27",
-      "ms": 0,
-      "name": "ブルーアンバー",
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "artists": [
         "Mariya Takeuchi"
       ],
       "count": 1,
@@ -76903,22 +77136,6 @@
       "name": "プラスティック・ラブ",
       "years": {
         "2021": 1
-      }
-    },
-    {
-      "artists": [
-        "back number"
-      ],
-      "count": 1,
-      "first": "2022-08-26",
-      "id": "2N4lCwOeFRX7qrbMPRcZ7d",
-      "image": "https://i.scdn.co/image/ab67616d00004851c4ff1f53ad8f7b70ea3256db",
-      "last": "2022-08-26",
-      "ms": 262780,
-      "name": "ベルベットの詩",
-      "short": 2,
-      "years": {
-        "2022": 1
       }
     },
     {

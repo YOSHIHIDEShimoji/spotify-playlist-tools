@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-24T21:00:55.714307+00:00",
+  "generated_at": "2026-12-25T21:03:36.622043+00:00",
   "items": [
+    {
+      "album_id": "1UZjjrODjibmr4so4GiWve",
+      "album_name": "To Love You More",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851d905b5436bead4edf41c7719",
+      "is_new": true,
+      "release_date": "2026-12-26"
+    },
     {
       "album_id": "4izDCy4NsGBkI1Pp6qsrIt",
       "album_name": "Last Song We Danced To (Slowed Down)",
@@ -9,7 +20,7 @@
       "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851c9e4a3144adece8c21221270",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-25"
     },
     {
@@ -20,7 +31,7 @@
       "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851189ad99c743c725785a8c782",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-25"
     },
     {
@@ -33,6 +44,17 @@
       "image": "https://i.scdn.co/image/ab67616d000048517ccfe3d69e453d061c72f04f",
       "is_new": false,
       "release_date": "2026-12-24"
+    },
+    {
+      "album_id": "4UUgexRdDnnaR9QXoIncyP",
+      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
+      "album_type": "album",
+      "artist": "Ai Otsuka",
+      "artist_id": "0q7KOr99MYmwKxivChxpSd",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
+      "is_new": false,
+      "release_date": "2026-12-23"
     },
     {
       "album_id": "6E9dd3CkOxXajy54A9ZHY4",
@@ -57,17 +79,6 @@
       "release_date": "2026-12-23"
     },
     {
-      "album_id": "4UUgexRdDnnaR9QXoIncyP",
-      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
-      "album_type": "album",
-      "artist": "Ai Otsuka",
-      "artist_id": "0q7KOr99MYmwKxivChxpSd",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
-      "is_new": false,
-      "release_date": "2026-12-23"
-    },
-    {
       "album_id": "3NLV984eNwyM82MXn6I6vN",
       "album_name": "last christmas",
       "album_type": "single",
@@ -75,19 +86,8 @@
       "artist_id": "3iri9nBFs9e4wN7PLIetAw",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851d8cd5389c7160cb76f421a6f",
-      "is_new": true,
-      "release_date": "2026-12-20"
-    },
-    {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
-      "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-20"
     },
     {
       "album_id": "5ukyThnm68jtpVykT1eG0u",
@@ -97,6 +97,17 @@
       "artist_id": "67hb7towEyKvt5Z8Bx306c",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
+      "is_new": false,
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
+      "album_name": "Something Good",
+      "album_type": "single",
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -134,17 +145,6 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "4hOpnm35ml3eazNlJwaItd",
-      "album_name": "Dispel",
-      "album_type": "single",
-      "artist": "Hitsujibungaku",
-      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
-      "is_new": false,
-      "release_date": "2026-12-16"
-    },
-    {
       "album_id": "4Eaos5gWjHqi2OlQv13OJ0",
       "album_name": "cigarette smoke (live from The Unraveled Tour)",
       "album_type": "single",
@@ -156,15 +156,15 @@
       "release_date": "2026-12-16"
     },
     {
-      "album_id": "1AIeCVibtMqo2d1nWnGlTX",
-      "album_name": "Gloria (feat. Sonyae)",
+      "album_id": "4hOpnm35ml3eazNlJwaItd",
+      "album_name": "Dispel",
       "album_type": "single",
-      "artist": "Chance the Rapper",
-      "artist_id": "1anyVhU62p31KFi8MEzkbf",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851bd9f3f23baede0e865cc5116",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
       "is_new": false,
-      "release_date": "2026-12-14"
+      "release_date": "2026-12-16"
     },
     {
       "album_id": "5UfGCgXzoPFzDMMTmPwDMs",
@@ -178,15 +178,15 @@
       "release_date": "2026-12-14"
     },
     {
-      "album_id": "6zkTasJyDCpldINzHHhkBW",
-      "album_name": "Time to Dream",
+      "album_id": "1AIeCVibtMqo2d1nWnGlTX",
+      "album_name": "Gloria (feat. Sonyae)",
       "album_type": "single",
-      "artist": "ALI",
-      "artist_id": "2Qqrew4ZcEwf9NY7UqWGfU",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048510d9b301c3f4fe1f22286436f",
+      "artist": "Chance the Rapper",
+      "artist_id": "1anyVhU62p31KFi8MEzkbf",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851bd9f3f23baede0e865cc5116",
       "is_new": false,
-      "release_date": "2026-12-12"
+      "release_date": "2026-12-14"
     },
     {
       "album_id": "7rev9A5zf1NARRNtIG7Eh7",
@@ -200,191 +200,15 @@
       "release_date": "2026-12-12"
     },
     {
-      "album_id": "35LKNSjp6siQT5Vsovq56P",
-      "album_name": "COMPASS (Deluxe)",
-      "album_type": "album",
-      "artist": "MC4D",
-      "artist_id": "2MbY32LPINIi9P6PCkrOJI",
+      "album_id": "6zkTasJyDCpldINzHHhkBW",
+      "album_name": "Time to Dream",
+      "album_type": "single",
+      "artist": "ALI",
+      "artist_id": "2Qqrew4ZcEwf9NY7UqWGfU",
       "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851653efb18192a7c6936c1c5c3",
+      "image": "https://i.scdn.co/image/ab67616d000048510d9b301c3f4fe1f22286436f",
       "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "0Glc2zJaM21t5Urk32g5qW",
-      "album_name": "Lovely Day",
-      "album_type": "single",
-      "artist": "MC4D",
-      "artist_id": "2MbY32LPINIi9P6PCkrOJI",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048517b49fb3966a4853c114ed748",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "7w1mjlug8XhwmM36m7nVRm",
-      "album_name": "Angel Eyes",
-      "album_type": "single",
-      "artist": "gavn!",
-      "artist_id": "2pQzh5cuuqpDErGZNaOULd",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851d2a77ed13dddb53f93bba3d6",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "66VP3YBd30ymDum7fquO50",
-      "album_name": "I Love Myself",
-      "album_type": "single",
-      "artist": "Leony",
-      "artist_id": "2NpPlwwDVYR5dIj0F31EcC",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851349b653951e1bb131daedd4f",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "59iSGRp8yjn5o1YwcrXwOn",
-      "album_name": "夜通し (Piano Ver.)",
-      "album_type": "single",
-      "artist": "音田 雅則",
-      "artist_id": "7KSbqXHO0xzNQhzaIWILIo",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048519b0897839b2a1f46f3ae3725",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "2rZwICWJaGEUwDiI35zuoX",
-      "album_name": "Coloring Book (10 Year Anniversary Edition)",
-      "album_type": "album",
-      "artist": "Chance the Rapper",
-      "artist_id": "1anyVhU62p31KFi8MEzkbf",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485187ce57b1f49808012f0e1997",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "4kxsZ7Z39C7bj9MddiQsjt",
-      "album_name": "Stoney (10 Year Anniversary)",
-      "album_type": "album",
-      "artist": "Post Malone",
-      "artist_id": "246dkjvS1zLTtiykXe5h60",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048513dbf93d22024cd96795ac8d3",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "6gYV3JBdpOv1WAT92zGTfw",
-      "album_name": "Hello",
-      "album_type": "single",
-      "artist": "No Limit",
-      "artist_id": "2Ns3GuAU2LYllDr7z20d0e",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048513cc7ae25598982b2d7b8db37",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "48cF9o0jOVWmXYG08zb6Mz",
-      "album_name": "Airplane Mode Long-Haul Edition",
-      "album_type": "album",
-      "artist": "James Blunt",
-      "artist_id": "7KMqksf0UMdyA0UCf4R3ux",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851a23c301e3cb1eb5cd7f34822",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "0WSPc6pXJ6rgYMCySKHBqW",
-      "album_name": "everything is a lot (still). [Deluxe]",
-      "album_type": "album",
-      "artist": "Wale",
-      "artist_id": "67nwj3Y5sZQLl72VNUHEYE",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485191810eb75e63c791c277ece7",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "7IeUbl7C6wCDujoF0l2MLO",
-      "album_name": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
-      "album_type": "album",
-      "artist": "Alan Silvestri",
-      "artist_id": "0Xk15jHKly4c3AhPr5vjoA",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c441c79ee3bbf1aeb9c40a8e",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "75DrVL1zaEJikfD9Z2jWTo",
-      "album_name": "Lemonade (Slowed)",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851d90c76e4d27bc539ee8499aa",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "6MoFfHnl96G5hffxm5MTef",
-      "album_name": "I'll Be Okay (Pt. 2)",
-      "album_type": "single",
-      "artist": "Bien",
-      "artist_id": "2zhossaaVN2pXg5p8o101X",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485155666850a8feb9c8ee560ad5",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "5ZWFw0A5o2EulZXe8wy8Kd",
-      "album_name": "Kehlani, Live from Blue Note LA",
-      "album_type": "album",
-      "artist": "Kehlani",
-      "artist_id": "0cGUm45nv7Z6M6qdXYQGTX",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851642437b5962971dd65c86b69",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "1XSO3UTv1hWYgNdjHJs5mQ",
-      "album_name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
-      "album_type": "single",
-      "artist": "The Kid LAROI",
-      "artist_id": "2tIP7SsRs7vjIcLrU85W8J",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048517c316b5d21eccdbd6d3cf1b3",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "7jNmgdUlhSbJd9GywXBWiq",
-      "album_name": "Dune: Part Three (Original Motion Picture Soundtrack)",
-      "album_type": "album",
-      "artist": "Hans Zimmer",
-      "artist_id": "0YC192cP3KPCRWx8zr8MfZ",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485101d5588f98cc960bab6f780d",
-      "is_new": false,
-      "release_date": "2026-12-11"
-    },
-    {
-      "album_id": "1H9NmQCF1byfREiQn1mj7A",
-      "album_name": "Combien pour la nuit (Remixes)",
-      "album_type": "single",
-      "artist": "Mylène Farmer",
-      "artist_id": "0e04xgVBPU6mE2QkSHlufD",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851b1f2c95e06a1e9128fe806ef",
-      "is_new": false,
-      "release_date": "2026-12-11"
+      "release_date": "2026-12-12"
     }
   ]
 }
