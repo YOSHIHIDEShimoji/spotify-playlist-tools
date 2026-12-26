@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-25T21:03:36.622043+00:00",
+  "generated_at": "2026-12-26T19:52:30.584406+00:00",
   "items": [
+    {
+      "album_id": "7sFu05GQACEx86NhQKK2LF",
+      "album_name": "Alone - in Unity",
+      "album_type": "single",
+      "artist": "Alan Walker",
+      "artist_id": "7vk5e3vY1uw9plTHJAMwjN",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851359b2f0646076a1733bf7e0f",
+      "is_new": true,
+      "release_date": "2026-12-27"
+    },
     {
       "album_id": "1UZjjrODjibmr4so4GiWve",
       "album_name": "To Love You More",
@@ -9,7 +20,7 @@
       "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d00004851d905b5436bead4edf41c7719",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-26"
     },
     {
@@ -46,13 +57,13 @@
       "release_date": "2026-12-24"
     },
     {
-      "album_id": "4UUgexRdDnnaR9QXoIncyP",
-      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
-      "album_type": "album",
-      "artist": "Ai Otsuka",
-      "artist_id": "0q7KOr99MYmwKxivChxpSd",
+      "album_id": "0mTUxUQUQKhkUZAgX6yAXX",
+      "album_name": "unravel",
+      "album_type": "single",
+      "artist": "ヨルシカ",
+      "artist_id": "4UK2Lzi6fBfUi9rpDt6cik",
       "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
+      "image": "https://i.scdn.co/image/ab67616d00004851170d6efe53df8b589b2353d3",
       "is_new": false,
       "release_date": "2026-12-23"
     },
@@ -68,13 +79,13 @@
       "release_date": "2026-12-23"
     },
     {
-      "album_id": "0mTUxUQUQKhkUZAgX6yAXX",
-      "album_name": "unravel",
-      "album_type": "single",
-      "artist": "ヨルシカ",
-      "artist_id": "4UK2Lzi6fBfUi9rpDt6cik",
+      "album_id": "4UUgexRdDnnaR9QXoIncyP",
+      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
+      "album_type": "album",
+      "artist": "Ai Otsuka",
+      "artist_id": "0q7KOr99MYmwKxivChxpSd",
       "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851170d6efe53df8b589b2353d3",
+      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
       "is_new": false,
       "release_date": "2026-12-23"
     },
@@ -90,24 +101,13 @@
       "release_date": "2026-12-20"
     },
     {
-      "album_id": "5ukyThnm68jtpVykT1eG0u",
-      "album_name": "Way To Go (Alan Walker Remix)",
+      "album_id": "78m22c2DtZPPiELvsTdwvj",
+      "album_name": "Last Song We Danced To",
       "album_type": "single",
-      "artist": "Empire Of The Sun",
-      "artist_id": "67hb7towEyKvt5Z8Bx306c",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
-      "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
+      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -123,17 +123,6 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "78m22c2DtZPPiELvsTdwvj",
-      "album_name": "Last Song We Danced To",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
       "album_id": "3PtsVImJvWzoEeaCZJA0r4",
       "album_name": "Light Year",
       "album_type": "single",
@@ -145,15 +134,26 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "4Eaos5gWjHqi2OlQv13OJ0",
-      "album_name": "cigarette smoke (live from The Unraveled Tour)",
+      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
+      "album_name": "Something Good",
       "album_type": "single",
-      "artist": "Olivia Rodrigo",
-      "artist_id": "1McMsnEElThX1knmY4oliG",
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048514ab425098cbb893b6b7e9389",
+      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "5ukyThnm68jtpVykT1eG0u",
+      "album_name": "Way To Go (Alan Walker Remix)",
+      "album_type": "single",
+      "artist": "Empire Of The Sun",
+      "artist_id": "67hb7towEyKvt5Z8Bx306c",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
+      "is_new": false,
+      "release_date": "2026-12-18"
     },
     {
       "album_id": "4hOpnm35ml3eazNlJwaItd",
@@ -163,6 +163,17 @@
       "artist_id": "6S8w5rLsEwjN21jQeRES0n",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
+      "is_new": false,
+      "release_date": "2026-12-16"
+    },
+    {
+      "album_id": "4Eaos5gWjHqi2OlQv13OJ0",
+      "album_name": "cigarette smoke (live from The Unraveled Tour)",
+      "album_type": "single",
+      "artist": "Olivia Rodrigo",
+      "artist_id": "1McMsnEElThX1knmY4oliG",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048514ab425098cbb893b6b7e9389",
       "is_new": false,
       "release_date": "2026-12-16"
     },
@@ -187,28 +198,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851bd9f3f23baede0e865cc5116",
       "is_new": false,
       "release_date": "2026-12-14"
-    },
-    {
-      "album_id": "7rev9A5zf1NARRNtIG7Eh7",
-      "album_name": "the eternal sunshine tour live",
-      "album_type": "album",
-      "artist": "Ariana Grande",
-      "artist_id": "66CXWjxzNUsdJxJ2JdwvnR",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851d9dcf8e716f8c807316f31a0",
-      "is_new": false,
-      "release_date": "2026-12-12"
-    },
-    {
-      "album_id": "6zkTasJyDCpldINzHHhkBW",
-      "album_name": "Time to Dream",
-      "album_type": "single",
-      "artist": "ALI",
-      "artist_id": "2Qqrew4ZcEwf9NY7UqWGfU",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d000048510d9b301c3f4fe1f22286436f",
-      "is_new": false,
-      "release_date": "2026-12-12"
     }
   ]
 }

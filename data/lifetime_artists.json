@@ -99,11 +99,11 @@
       }
     },
     {
-      "count": 2286,
+      "count": 2293,
       "first": "2021-04-17",
       "id": "5Pwc4xIPtQLFEnJriah9YJ",
       "image": "https://i.scdn.co/image/ab676161000051743202f1bcacc6d8f581f32ffd",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "ms": 335839304,
       "name": "OneRepublic",
       "tracks": 167,
@@ -113,7 +113,7 @@
         "2023": 1,
         "2024": 20,
         "2025": 367,
-        "2026": 1894
+        "2026": 1901
       }
     },
     {
@@ -191,11 +191,11 @@
       }
     },
     {
-      "count": 951,
+      "count": 952,
       "first": "2021-03-31",
       "id": "6VuMaDnrHyPL1p4EHjYLi7",
       "image": "https://i.scdn.co/image/ab676161000051746721f541fb123145d4cb3ace",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "ms": 157605057,
       "name": "Charlie Puth",
       "tracks": 62,
@@ -205,7 +205,7 @@
         "2023": 1,
         "2024": 2,
         "2025": 132,
-        "2026": 810
+        "2026": 811
       }
     },
     {
@@ -501,11 +501,11 @@
       }
     },
     {
-      "count": 297,
+      "count": 299,
       "first": "2021-03-14",
       "id": "4AK6F7OLvEQ5QYCBNiQWHq",
       "image": "https://i.scdn.co/image/45741ba38b51130bb96e00c0e24d17ba311a9293",
-      "last": "2026-12-24",
+      "last": "2026-12-26",
       "ms": 54443477,
       "name": "One Direction",
       "tracks": 14,
@@ -515,7 +515,7 @@
         "2023": 8,
         "2024": 5,
         "2025": 135,
-        "2026": 135
+        "2026": 137
       }
     },
     {
@@ -996,18 +996,18 @@
       }
     },
     {
-      "count": 164,
+      "count": 166,
       "first": "2021-12-22",
       "id": "4gzpq5DPGxSnKTe4SA8HAU",
       "image": "https://i.scdn.co/image/ab676161000051741ba8fc5f5c73e7e9313cc6eb",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "ms": 28586367,
       "name": "Coldplay",
       "tracks": 39,
       "years": {
         "2021": 1,
         "2025": 24,
-        "2026": 139
+        "2026": 141
       }
     },
     {
@@ -1931,6 +1931,24 @@
       }
     },
     {
+      "count": 79,
+      "first": "2020-12-10",
+      "id": "4dpARuHxo51G3z768sgnrY",
+      "image": "https://i.scdn.co/image/ab6761610000517468f6e5892075d7f22615bd17",
+      "last": "2026-12-26",
+      "ms": 13955031,
+      "name": "Adele",
+      "tracks": 24,
+      "years": {
+        "2020": 1,
+        "2021": 7,
+        "2022": 1,
+        "2023": 1,
+        "2025": 11,
+        "2026": 58
+      }
+    },
+    {
       "count": 78,
       "first": "2020-02-19",
       "id": "4kLvhMAuCloLxoP1aVM7Lr",
@@ -1960,24 +1978,6 @@
       "years": {
         "2025": 6,
         "2026": 72
-      }
-    },
-    {
-      "count": 77,
-      "first": "2020-12-10",
-      "id": "4dpARuHxo51G3z768sgnrY",
-      "image": "https://i.scdn.co/image/ab6761610000517468f6e5892075d7f22615bd17",
-      "last": "2026-12-24",
-      "ms": 13955031,
-      "name": "Adele",
-      "tracks": 24,
-      "years": {
-        "2020": 1,
-        "2021": 7,
-        "2022": 1,
-        "2023": 1,
-        "2025": 11,
-        "2026": 56
       }
     },
     {
@@ -5217,6 +5217,19 @@
     },
     {
       "count": 12,
+      "first": "2026-05-06",
+      "id": "5RTLRtXjbXI2lSXc6jxlAz",
+      "image": "https://i.scdn.co/image/ab67616100005174e881d4df24e1b39bd7154778",
+      "last": "2026-12-26",
+      "ms": 366027,
+      "name": "Ravyn Lenae",
+      "tracks": 2,
+      "years": {
+        "2026": 12
+      }
+    },
+    {
+      "count": 12,
       "first": "2021-12-31",
       "id": "2oQJQUIpJFFnfKvHJA0xBu",
       "image": "https://i.scdn.co/image/ab676161000051748c6007c4950dd2361e50be9a",
@@ -5334,19 +5347,6 @@
       "years": {
         "2025": 10,
         "2026": 1
-      }
-    },
-    {
-      "count": 11,
-      "first": "2026-05-06",
-      "id": "5RTLRtXjbXI2lSXc6jxlAz",
-      "image": "https://i.scdn.co/image/ab67616100005174e881d4df24e1b39bd7154778",
-      "last": "2026-12-25",
-      "ms": 366027,
-      "name": "Ravyn Lenae",
-      "tracks": 2,
-      "years": {
-        "2026": 11
       }
     },
     {
@@ -14483,6 +14483,8 @@
     {
       "count": 1,
       "first": "2026-12-25",
+      "id": "2S9W9aSAd7e5mp8WqWxN2h",
+      "image": "https://i.scdn.co/image/ab676161000051742082915576467f9d15d500e9",
       "last": "2026-12-25",
       "ms": 0,
       "name": "Hilary Duff",
@@ -19656,5 +19658,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T21:01:49.658619+00:00"
+  "generated_at": "2026-12-26T19:50:38.003266+00:00"
 }

@@ -801,7 +801,7 @@
       "track_id": "5frMgt4jqRGJk3yMKfqOyl"
     }
   ],
-  "generated_at": "2026-12-25T21:00:52.044722+00:00",
+  "generated_at": "2026-12-26T19:49:42.024108+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,10 +813,10 @@
       5000,
       10000
     ],
-    "total": 67021
+    "total": 67036
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 8,
+  "streak": 9,
   "weekly_top": [
     {
       "artists": [
@@ -849,6 +849,14 @@
       "count": 3,
       "name": "Changes",
       "track_id": "4kUI0vuDd0Zub4IvxxNreM"
+    },
+    {
+      "artists": [
+        "Coldplay"
+      ],
+      "count": 3,
+      "name": "Every Teardrop Is a Waterfall",
+      "track_id": "6lpWMtQoGqQyEZuyIwhbkO"
     },
     {
       "artists": [
@@ -1055,14 +1063,6 @@
     },
     {
       "artists": [
-        "Coldplay"
-      ],
-      "count": 2,
-      "name": "Every Teardrop Is a Waterfall",
-      "track_id": "6lpWMtQoGqQyEZuyIwhbkO"
-    },
-    {
-      "artists": [
         "Henry Moodie"
       ],
       "count": 2,
@@ -1076,6 +1076,14 @@
       "count": 2,
       "name": "Photograph",
       "track_id": "1HNkqx9Ahdgi1Ixy2xkKkL"
+    },
+    {
+      "artists": [
+        "Ravyn Lenae"
+      ],
+      "count": 2,
+      "name": "Love Me Not",
+      "track_id": "1UNEuG9DYOWiikf00ayr52"
     },
     {
       "artists": [
@@ -1143,6 +1151,30 @@
     },
     {
       "artists": [
+        "Coldplay"
+      ],
+      "count": 2,
+      "name": "Everglow",
+      "track_id": "5qfZRNjt2TkHEL12r3sDEU"
+    },
+    {
+      "artists": [
+        "One Direction"
+      ],
+      "count": 2,
+      "name": "Perfect",
+      "track_id": "3NLnwwAQbbFKcEcV8hDItk"
+    },
+    {
+      "artists": [
+        "Adele"
+      ],
+      "count": 2,
+      "name": "Easy On Me",
+      "track_id": "0gplL1WMoJ6iYaPgMCL0gX"
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 1,
@@ -1197,38 +1229,6 @@
       "count": 1,
       "name": "Somewhere Only We Know",
       "track_id": "1SKPmfSYaPsETbRHaiA18G"
-    },
-    {
-      "artists": [
-        "Bruno Mars"
-      ],
-      "count": 1,
-      "name": "I Just Might",
-      "track_id": "6f68Ac5tt5BQOpwr0BV9oN"
-    },
-    {
-      "artists": [
-        "Christina Aguilera"
-      ],
-      "count": 1,
-      "name": "We Remain - From “The Hunger Games: Catching Fire” Soundtrack",
-      "track_id": "0G3iJ1r5SSv7nUBNCgBmwF"
-    },
-    {
-      "artists": [
-        "Shawn Mendes"
-      ],
-      "count": 1,
-      "name": "There's Nothing Holdin' Me Back",
-      "track_id": "7JJmb5XwzOO8jgpou264Ml"
-    },
-    {
-      "artists": [
-        "SIENNA SPIRO"
-      ],
-      "count": 1,
-      "name": "The End Of The World - From “Avengers: Doomsday”",
-      "track_id": "5TD9DWILo3k2FG7GmxyXML"
     }
   ]
 }
