@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:52:30.584406+00:00",
+  "generated_at": "2026-12-27T20:20:01.185834+00:00",
   "items": [
     {
       "album_id": "7sFu05GQACEx86NhQKK2LF",
@@ -9,7 +9,7 @@
       "artist_id": "7vk5e3vY1uw9plTHJAMwjN",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851359b2f0646076a1733bf7e0f",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-27"
     },
     {
@@ -24,17 +24,6 @@
       "release_date": "2026-12-26"
     },
     {
-      "album_id": "4izDCy4NsGBkI1Pp6qsrIt",
-      "album_name": "Last Song We Danced To (Slowed Down)",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c9e4a3144adece8c21221270",
-      "is_new": false,
-      "release_date": "2026-12-25"
-    },
-    {
       "album_id": "6ZgOeujM6kSUI7fxcCGiRX",
       "album_name": "Last Song We Danced To (Sped Up)",
       "album_type": "single",
@@ -42,6 +31,17 @@
       "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851189ad99c743c725785a8c782",
+      "is_new": false,
+      "release_date": "2026-12-25"
+    },
+    {
+      "album_id": "4izDCy4NsGBkI1Pp6qsrIt",
+      "album_name": "Last Song We Danced To (Slowed Down)",
+      "album_type": "single",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851c9e4a3144adece8c21221270",
       "is_new": false,
       "release_date": "2026-12-25"
     },
@@ -101,17 +101,6 @@
       "release_date": "2026-12-20"
     },
     {
-      "album_id": "78m22c2DtZPPiELvsTdwvj",
-      "album_name": "Last Song We Danced To",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
       "album_id": "4E6Leh0Mz5D9ik4G7wlM4o",
       "album_name": "Conscience (feat. Tekitha) [MEDUZA & Ale De Tuglie Remix]",
       "album_type": "single",
@@ -119,28 +108,6 @@
       "artist_id": "3cQA9WH8liZfeja1DxcDYE",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d00004851144416ff1d7dcbb6b5b22e88",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "3PtsVImJvWzoEeaCZJA0r4",
-      "album_name": "Light Year",
-      "album_type": "single",
-      "artist": "The Chainsmokers",
-      "artist_id": "69GGBxA162lTqCwzJG5jLp",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048519830d0a7507def650e811af9",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
-      "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -156,15 +123,37 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "4hOpnm35ml3eazNlJwaItd",
-      "album_name": "Dispel",
+      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
+      "album_name": "Something Good",
       "album_type": "single",
-      "artist": "Hitsujibungaku",
-      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
-      "release_date": "2026-12-16"
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "3PtsVImJvWzoEeaCZJA0r4",
+      "album_name": "Light Year",
+      "album_type": "single",
+      "artist": "The Chainsmokers",
+      "artist_id": "69GGBxA162lTqCwzJG5jLp",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048519830d0a7507def650e811af9",
+      "is_new": false,
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "78m22c2DtZPPiELvsTdwvj",
+      "album_name": "Last Song We Danced To",
+      "album_type": "single",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
+      "is_new": false,
+      "release_date": "2026-12-18"
     },
     {
       "album_id": "4Eaos5gWjHqi2OlQv13OJ0",
@@ -174,6 +163,17 @@
       "artist_id": "1McMsnEElThX1knmY4oliG",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048514ab425098cbb893b6b7e9389",
+      "is_new": false,
+      "release_date": "2026-12-16"
+    },
+    {
+      "album_id": "4hOpnm35ml3eazNlJwaItd",
+      "album_name": "Dispel",
+      "album_type": "single",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
       "is_new": false,
       "release_date": "2026-12-16"
     },
