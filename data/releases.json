@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-27T20:20:01.185834+00:00",
+  "generated_at": "2026-12-29T00:25:43.100557+00:00",
   "items": [
+    {
+      "album_id": "5apspe4HvXIaX094tAh2tM",
+      "album_name": "her (from her pov) (feat. salem ilese & Taylor Felt)",
+      "album_type": "single",
+      "artist": "JVKE",
+      "artist_id": "164Uj4eKjl6zTBKfJLFKKK",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048516c2b61b9f089de0090b92071",
+      "is_new": true,
+      "release_date": "2026-12-29"
+    },
     {
       "album_id": "7sFu05GQACEx86NhQKK2LF",
       "album_name": "Alone - in Unity",
@@ -57,17 +68,6 @@
       "release_date": "2026-12-24"
     },
     {
-      "album_id": "0mTUxUQUQKhkUZAgX6yAXX",
-      "album_name": "unravel",
-      "album_type": "single",
-      "artist": "ヨルシカ",
-      "artist_id": "4UK2Lzi6fBfUi9rpDt6cik",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851170d6efe53df8b589b2353d3",
-      "is_new": false,
-      "release_date": "2026-12-23"
-    },
-    {
       "album_id": "6E9dd3CkOxXajy54A9ZHY4",
       "album_name": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
       "album_type": "single",
@@ -75,6 +75,17 @@
       "artist_id": "4tuJ0bMpJh08umKkEXKUI5",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d0000485138c33f8afb0e52f771aa275b",
+      "is_new": false,
+      "release_date": "2026-12-23"
+    },
+    {
+      "album_id": "0mTUxUQUQKhkUZAgX6yAXX",
+      "album_name": "unravel",
+      "album_type": "single",
+      "artist": "ヨルシカ",
+      "artist_id": "4UK2Lzi6fBfUi9rpDt6cik",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851170d6efe53df8b589b2353d3",
       "is_new": false,
       "release_date": "2026-12-23"
     },
@@ -112,28 +123,6 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "5ukyThnm68jtpVykT1eG0u",
-      "album_name": "Way To Go (Alan Walker Remix)",
-      "album_type": "single",
-      "artist": "Empire Of The Sun",
-      "artist_id": "67hb7towEyKvt5Z8Bx306c",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
-      "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
       "album_id": "3PtsVImJvWzoEeaCZJA0r4",
       "album_name": "Light Year",
       "album_type": "single",
@@ -152,6 +141,28 @@
       "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
+      "is_new": false,
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "5ukyThnm68jtpVykT1eG0u",
+      "album_name": "Way To Go (Alan Walker Remix)",
+      "album_type": "single",
+      "artist": "Empire Of The Sun",
+      "artist_id": "67hb7towEyKvt5Z8Bx306c",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
+      "is_new": false,
+      "release_date": "2026-12-18"
+    },
+    {
+      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
+      "album_name": "Something Good",
+      "album_type": "single",
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -176,28 +187,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
       "is_new": false,
       "release_date": "2026-12-16"
-    },
-    {
-      "album_id": "5UfGCgXzoPFzDMMTmPwDMs",
-      "album_name": "春が灯り - When Spring Glows",
-      "album_type": "single",
-      "artist": "Kenshi Yonezu",
-      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851578007dc814994bed76e601a",
-      "is_new": false,
-      "release_date": "2026-12-14"
-    },
-    {
-      "album_id": "1AIeCVibtMqo2d1nWnGlTX",
-      "album_name": "Gloria (feat. Sonyae)",
-      "album_type": "single",
-      "artist": "Chance the Rapper",
-      "artist_id": "1anyVhU62p31KFi8MEzkbf",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851bd9f3f23baede0e865cc5116",
-      "is_new": false,
-      "release_date": "2026-12-14"
     }
   ]
 }

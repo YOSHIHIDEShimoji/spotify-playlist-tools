@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T20:18:01.921929+00:00",
+  "generated_at": "2026-12-29T00:23:36.358522+00:00",
   "totals": {
-    "artists": 1451,
+    "artists": 1452,
     "days": 2198,
     "ms": 12440720283,
-    "plays": 67117,
+    "plays": 67158,
     "since": "2019-09-05",
-    "tracks": 4913
+    "tracks": 4921
   },
   "tracks": [
     {
@@ -269,11 +269,11 @@
       "artists": [
         "Idina Menzel"
       ],
-      "count": 171,
+      "count": 173,
       "first": "2023-03-05",
       "id": "0qcr5FMsEO85NAQjrlDRKo",
       "image": "https://i.scdn.co/image/ab67616d00004851a985e1e7c6b095da213eaa7c",
-      "last": "2026-10-17",
+      "last": "2026-12-28",
       "ms": 36979845,
       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
       "short": 26,
@@ -281,7 +281,7 @@
         "2023": 104,
         "2024": 16,
         "2025": 32,
-        "2026": 19
+        "2026": 21
       }
     },
     {
@@ -1372,6 +1372,27 @@
     },
     {
       "artists": [
+        "a-ha"
+      ],
+      "count": 116,
+      "first": "2021-02-22",
+      "id": "2WfaOiMkCvy7F5fcp2zZ8L",
+      "image": "https://i.scdn.co/image/ab67616d00004851e8dd4db47e7177c63b0b7d53",
+      "last": "2026-12-28",
+      "ms": 23408577,
+      "name": "Take on Me",
+      "short": 30,
+      "years": {
+        "2021": 56,
+        "2022": 10,
+        "2023": 6,
+        "2024": 10,
+        "2025": 17,
+        "2026": 17
+      }
+    },
+    {
+      "artists": [
         "YOASOBI"
       ],
       "count": 116,
@@ -1389,27 +1410,6 @@
         "2023": 16,
         "2024": 21,
         "2025": 8
-      }
-    },
-    {
-      "artists": [
-        "a-ha"
-      ],
-      "count": 115,
-      "first": "2021-02-22",
-      "id": "2WfaOiMkCvy7F5fcp2zZ8L",
-      "image": "https://i.scdn.co/image/ab67616d00004851e8dd4db47e7177c63b0b7d53",
-      "last": "2026-12-19",
-      "ms": 23408577,
-      "name": "Take on Me",
-      "short": 30,
-      "years": {
-        "2021": 56,
-        "2022": 10,
-        "2023": 6,
-        "2024": 10,
-        "2025": 17,
-        "2026": 16
       }
     },
     {
@@ -4038,6 +4038,27 @@
     },
     {
       "artists": [
+        "Electric Light Orchestra"
+      ],
+      "count": 82,
+      "first": "2020-12-07",
+      "id": "2RlgNHKcydI9sayD2Df2xp",
+      "image": "https://i.scdn.co/image/ab67616d00004851c18c4e6c2978fb6cbdef85e2",
+      "last": "2026-12-28",
+      "ms": 22765276,
+      "name": "Mr. Blue Sky",
+      "short": 13,
+      "years": {
+        "2020": 1,
+        "2021": 2,
+        "2022": 2,
+        "2024": 57,
+        "2025": 17,
+        "2026": 3
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 82,
@@ -4094,27 +4115,6 @@
       "years": {
         "2025": 27,
         "2026": 54
-      }
-    },
-    {
-      "artists": [
-        "Electric Light Orchestra"
-      ],
-      "count": 81,
-      "first": "2020-12-07",
-      "id": "2RlgNHKcydI9sayD2Df2xp",
-      "image": "https://i.scdn.co/image/ab67616d00004851c18c4e6c2978fb6cbdef85e2",
-      "last": "2026-12-21",
-      "ms": 22765276,
-      "name": "Mr. Blue Sky",
-      "short": 13,
-      "years": {
-        "2020": 1,
-        "2021": 2,
-        "2022": 2,
-        "2024": 57,
-        "2025": 17,
-        "2026": 2
       }
     },
     {
@@ -6650,6 +6650,23 @@
     },
     {
       "artists": [
+        "HUNTR/X"
+      ],
+      "count": 65,
+      "first": "2025-12-25",
+      "id": "1CPZ5BxNNd0n0nF4Orb9JS",
+      "image": "https://i.scdn.co/image/ab67616d000048514dcb6c5df15cf74596ab25a4",
+      "last": "2026-12-28",
+      "ms": 11171582,
+      "name": "Golden",
+      "short": 9,
+      "years": {
+        "2025": 3,
+        "2026": 62
+      }
+    },
+    {
+      "artists": [
         "Owl City"
       ],
       "count": 65,
@@ -6776,6 +6793,23 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 64,
+      "first": "2025-10-05",
+      "id": "0baR1QmlC8CruupaxA1IYA",
+      "image": "https://i.scdn.co/image/ab67616d000048515eb338ff72c493d5cce3559f",
+      "last": "2026-12-28",
+      "ms": 8800511,
+      "name": "Beautiful Colors - from Kaiju No. 8",
+      "short": 10,
+      "years": {
+        "2025": 2,
+        "2026": 62
+      }
+    },
+    {
+      "artists": [
         "The Beatles"
       ],
       "count": 64,
@@ -6795,23 +6829,6 @@
         "2024": 5,
         "2025": 5,
         "2026": 6
-      }
-    },
-    {
-      "artists": [
-        "HUNTR/X"
-      ],
-      "count": 64,
-      "first": "2025-12-25",
-      "id": "1CPZ5BxNNd0n0nF4Orb9JS",
-      "image": "https://i.scdn.co/image/ab67616d000048514dcb6c5df15cf74596ab25a4",
-      "last": "2026-12-03",
-      "ms": 11171582,
-      "name": "Golden",
-      "short": 9,
-      "years": {
-        "2025": 3,
-        "2026": 61
       }
     },
     {
@@ -7013,23 +7030,6 @@
         "2024": 6,
         "2025": 3,
         "2026": 5
-      }
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 63,
-      "first": "2025-10-05",
-      "id": "0baR1QmlC8CruupaxA1IYA",
-      "image": "https://i.scdn.co/image/ab67616d000048515eb338ff72c493d5cce3559f",
-      "last": "2026-12-20",
-      "ms": 8800511,
-      "name": "Beautiful Colors - from Kaiju No. 8",
-      "short": 10,
-      "years": {
-        "2025": 2,
-        "2026": 61
       }
     },
     {
@@ -11001,6 +11001,23 @@
     },
     {
       "artists": [
+        "Charlie Puth"
+      ],
+      "count": 44,
+      "first": "2025-12-20",
+      "id": "0wPKDeY4fZXT6k9bzV0kx0",
+      "image": "https://i.scdn.co/image/ab67616d00004851ab7a47f18916a10046212857",
+      "last": "2026-12-28",
+      "ms": 5160272,
+      "name": "That's Hilarious",
+      "short": 3,
+      "years": {
+        "2025": 4,
+        "2026": 40
+      }
+    },
+    {
+      "artists": [
         "ONE OK ROCK"
       ],
       "count": 44,
@@ -11330,23 +11347,6 @@
     },
     {
       "artists": [
-        "Charlie Puth"
-      ],
-      "count": 43,
-      "first": "2025-12-20",
-      "id": "0wPKDeY4fZXT6k9bzV0kx0",
-      "image": "https://i.scdn.co/image/ab67616d00004851ab7a47f18916a10046212857",
-      "last": "2026-12-04",
-      "ms": 5160272,
-      "name": "That's Hilarious",
-      "short": 3,
-      "years": {
-        "2025": 4,
-        "2026": 39
-      }
-    },
-    {
-      "artists": [
         "本名陽子"
       ],
       "count": 43,
@@ -11466,6 +11466,23 @@
       "years": {
         "2020": 32,
         "2021": 10
+      }
+    },
+    {
+      "artists": [
+        "Kygo"
+      ],
+      "count": 42,
+      "first": "2025-12-30",
+      "id": "4sJqSKPc5fZ5OZ8JiVI44N",
+      "image": "https://i.scdn.co/image/ab67616d00004851238d888f4282893ed8f83f2a",
+      "last": "2026-12-28",
+      "ms": 5589784,
+      "name": "Stranger Things (feat. OneRepublic)",
+      "short": 4,
+      "years": {
+        "2025": 1,
+        "2026": 41
       }
     },
     {
@@ -11811,23 +11828,6 @@
         "2024": 16,
         "2025": 4,
         "2026": 4
-      }
-    },
-    {
-      "artists": [
-        "Kygo"
-      ],
-      "count": 41,
-      "first": "2025-12-30",
-      "id": "4sJqSKPc5fZ5OZ8JiVI44N",
-      "image": "https://i.scdn.co/image/ab67616d00004851238d888f4282893ed8f83f2a",
-      "last": "2026-12-27",
-      "ms": 5589784,
-      "name": "Stranger Things (feat. OneRepublic)",
-      "short": 4,
-      "years": {
-        "2025": 1,
-        "2026": 40
       }
     },
     {
@@ -12408,6 +12408,23 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 39,
+      "first": "2025-12-30",
+      "id": "5aIZ2jtxZ4o4GHQXTybkIa",
+      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
+      "last": "2026-12-28",
+      "ms": 5952140,
+      "name": "Something I Need",
+      "short": 2,
+      "years": {
+        "2025": 1,
+        "2026": 38
+      }
+    },
+    {
+      "artists": [
         "Europe"
       ],
       "count": 39,
@@ -12549,19 +12566,19 @@
     },
     {
       "artists": [
-        "OneRepublic"
+        "Charlie Puth"
       ],
       "count": 38,
-      "first": "2025-12-30",
-      "id": "5aIZ2jtxZ4o4GHQXTybkIa",
-      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
-      "last": "2026-12-27",
-      "ms": 5952140,
-      "name": "Something I Need",
-      "short": 2,
+      "first": "2025-12-20",
+      "id": "42nDnUAPjhZFlj5wt2BjJm",
+      "image": "https://i.scdn.co/image/ab67616d00004851a896b26487ab4f09f86316d1",
+      "last": "2026-12-28",
+      "ms": 4773876,
+      "name": "Light Switch - Acoustic",
+      "short": 5,
       "years": {
-        "2025": 1,
-        "2026": 37
+        "2025": 3,
+        "2026": 35
       }
     },
     {
@@ -12781,23 +12798,6 @@
       "years": {
         "2025": 1,
         "2026": 36
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 37,
-      "first": "2025-12-20",
-      "id": "42nDnUAPjhZFlj5wt2BjJm",
-      "image": "https://i.scdn.co/image/ab67616d00004851a896b26487ab4f09f86316d1",
-      "last": "2026-12-25",
-      "ms": 4773876,
-      "name": "Light Switch - Acoustic",
-      "short": 5,
-      "years": {
-        "2025": 3,
-        "2026": 34
       }
     },
     {
@@ -13669,6 +13669,25 @@
     },
     {
       "artists": [
+        "Ed Sheeran"
+      ],
+      "count": 33,
+      "first": "2022-05-08",
+      "id": "3HVWdVOQ0ZA45FuZGSfvns",
+      "image": "https://i.scdn.co/image/ab67616d00004851460675584aa9e4bd2d1a4ce8",
+      "last": "2026-12-28",
+      "ms": 4334982,
+      "name": "I Don't Care (with Justin Bieber)",
+      "short": 12,
+      "years": {
+        "2022": 3,
+        "2023": 3,
+        "2025": 1,
+        "2026": 26
+      }
+    },
+    {
+      "artists": [
         "Taylor Swift"
       ],
       "count": 33,
@@ -13866,25 +13885,6 @@
         "2022": 2,
         "2023": 1,
         "2026": 29
-      }
-    },
-    {
-      "artists": [
-        "Ed Sheeran"
-      ],
-      "count": 32,
-      "first": "2022-05-08",
-      "id": "3HVWdVOQ0ZA45FuZGSfvns",
-      "image": "https://i.scdn.co/image/ab67616d00004851460675584aa9e4bd2d1a4ce8",
-      "last": "2026-12-25",
-      "ms": 4334982,
-      "name": "I Don't Care (with Justin Bieber)",
-      "short": 12,
-      "years": {
-        "2022": 3,
-        "2023": 3,
-        "2025": 1,
-        "2026": 25
       }
     },
     {
@@ -17761,6 +17761,21 @@
     },
     {
       "artists": [
+        "Justin Bieber"
+      ],
+      "count": 18,
+      "first": "2026-05-03",
+      "id": "50kpGaPAhYJ3sGmk6vplg0",
+      "image": "https://i.scdn.co/image/ab67616d00004851f46b9d202509a8f7384b90de",
+      "last": "2026-12-28",
+      "ms": 2103740,
+      "name": "Love Yourself",
+      "years": {
+        "2026": 18
+      }
+    },
+    {
+      "artists": [
         "Olivia Dean"
       ],
       "count": 18,
@@ -18451,21 +18466,6 @@
     },
     {
       "artists": [
-        "Justin Bieber"
-      ],
-      "count": 17,
-      "first": "2026-05-03",
-      "id": "50kpGaPAhYJ3sGmk6vplg0",
-      "image": "https://i.scdn.co/image/ab67616d00004851f46b9d202509a8f7384b90de",
-      "last": "2026-12-04",
-      "ms": 2103740,
-      "name": "Love Yourself",
-      "years": {
-        "2026": 17
-      }
-    },
-    {
-      "artists": [
         "The Beatles"
       ],
       "count": 17,
@@ -18847,6 +18847,22 @@
         "2021": 10,
         "2022": 2,
         "2026": 4
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 16,
+      "first": "2026-07-18",
+      "id": "3cA7Xne5Zp9HEo69oOqLMc",
+      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
+      "last": "2026-12-28",
+      "ms": 97227,
+      "name": "Don't Look Down",
+      "short": 1,
+      "years": {
+        "2026": 16
       }
     },
     {
@@ -19633,22 +19649,6 @@
     },
     {
       "artists": [
-        "OneRepublic"
-      ],
-      "count": 15,
-      "first": "2026-07-18",
-      "id": "3cA7Xne5Zp9HEo69oOqLMc",
-      "image": "https://i.scdn.co/image/ab67616d000048519e2f95ae77cf436017ada9cb",
-      "last": "2026-12-28",
-      "ms": 97227,
-      "name": "Don't Look Down",
-      "short": 1,
-      "years": {
-        "2026": 15
-      }
-    },
-    {
-      "artists": [
         "The Beatles"
       ],
       "count": 15,
@@ -20115,6 +20115,25 @@
     },
     {
       "artists": [
+        "Imagine Dragons"
+      ],
+      "count": 14,
+      "first": "2022-05-04",
+      "id": "0pqnGHJpmpxLKifKRmU6WP",
+      "image": "https://i.scdn.co/image/ab67616d000048515675e83f707f1d7271e5cf8a",
+      "last": "2026-12-28",
+      "ms": 1430423,
+      "name": "Believer",
+      "short": 7,
+      "years": {
+        "2022": 4,
+        "2023": 2,
+        "2025": 1,
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "Justin Bieber"
       ],
       "count": 14,
@@ -20223,6 +20242,25 @@
       "short": 19,
       "years": {
         "2020": 14
+      }
+    },
+    {
+      "artists": [
+        "Adele"
+      ],
+      "count": 14,
+      "first": "2020-12-10",
+      "id": "1Yk0cQdMLx5RzzFTYwmuld",
+      "image": "https://i.scdn.co/image/ab67616d000048517b9888dc365b8f957c63df14",
+      "last": "2026-12-28",
+      "ms": 1988668,
+      "name": "Hello",
+      "short": 6,
+      "years": {
+        "2020": 1,
+        "2023": 1,
+        "2025": 1,
+        "2026": 11
       }
     },
     {
@@ -20708,25 +20746,6 @@
     },
     {
       "artists": [
-        "Imagine Dragons"
-      ],
-      "count": 13,
-      "first": "2022-05-04",
-      "id": "0pqnGHJpmpxLKifKRmU6WP",
-      "image": "https://i.scdn.co/image/ab67616d000048515675e83f707f1d7271e5cf8a",
-      "last": "2026-11-29",
-      "ms": 1430423,
-      "name": "Believer",
-      "short": 7,
-      "years": {
-        "2022": 4,
-        "2023": 2,
-        "2025": 1,
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "Wings"
       ],
       "count": 13,
@@ -20886,25 +20905,6 @@
       "years": {
         "2025": 4,
         "2026": 9
-      }
-    },
-    {
-      "artists": [
-        "Adele"
-      ],
-      "count": 13,
-      "first": "2020-12-10",
-      "id": "1Yk0cQdMLx5RzzFTYwmuld",
-      "image": "https://i.scdn.co/image/ab67616d000048517b9888dc365b8f957c63df14",
-      "last": "2026-12-21",
-      "ms": 1988668,
-      "name": "Hello",
-      "short": 6,
-      "years": {
-        "2020": 1,
-        "2023": 1,
-        "2025": 1,
-        "2026": 10
       }
     },
     {
@@ -21186,6 +21186,21 @@
       "ms": 1187873,
       "name": "The Lazy Song",
       "short": 1,
+      "years": {
+        "2026": 13
+      }
+    },
+    {
+      "artists": [
+        "ワンリパブリック"
+      ],
+      "count": 13,
+      "first": "2026-07-19",
+      "id": "0zDu21d7aHrScpTHXRddNr",
+      "image": "https://i.scdn.co/image/ab67616d00004851780c99d2c7307e9525efa03d",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "The Less I Know",
       "years": {
         "2026": 13
       }
@@ -21677,6 +21692,21 @@
     },
     {
       "artists": [
+        "Charlie Puth"
+      ],
+      "count": 12,
+      "first": "2026-05-20",
+      "id": "3ytuqgUI0BNCDijjxC6jZg",
+      "image": "https://i.scdn.co/image/ab67616d00004851fb7dcc6287dca96c1c8eda29",
+      "last": "2026-12-28",
+      "ms": 710768,
+      "name": "Reply To This",
+      "years": {
+        "2026": 12
+      }
+    },
+    {
+      "artists": [
         "Wings"
       ],
       "count": 12,
@@ -21759,21 +21789,6 @@
     },
     {
       "artists": [
-        "ワンリパブリック"
-      ],
-      "count": 12,
-      "first": "2026-07-19",
-      "id": "0zDu21d7aHrScpTHXRddNr",
-      "image": "https://i.scdn.co/image/ab67616d00004851780c99d2c7307e9525efa03d",
-      "last": "2026-12-27",
-      "ms": 0,
-      "name": "The Less I Know",
-      "years": {
-        "2026": 12
-      }
-    },
-    {
-      "artists": [
         "Ludwig Göransson"
       ],
       "count": 12,
@@ -21800,6 +21815,21 @@
       "last": "2026-11-05",
       "ms": 970407,
       "name": "The Scientist",
+      "years": {
+        "2026": 12
+      }
+    },
+    {
+      "artists": [
+        "Bon Jovi"
+      ],
+      "count": 12,
+      "first": "2026-06-14",
+      "id": "4nnJRbVecvQwqf3OQP4mja",
+      "image": "https://i.scdn.co/image/ab67616d000048518cadefc62ac1c0b7c4ab882a",
+      "last": "2026-12-28",
+      "ms": 775654,
+      "name": "These Days",
       "years": {
         "2026": 12
       }
@@ -21998,6 +22028,22 @@
       "years": {
         "2025": 2,
         "2026": 9
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 11,
+      "first": "2026-07-29",
+      "id": "0bJfgUyjfPJYqRgUxb12Eh",
+      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Come Home",
+      "short": 1,
+      "years": {
+        "2026": 11
       }
     },
     {
@@ -22305,21 +22351,6 @@
       "last": "2026-12-25",
       "ms": 1045684,
       "name": "Pretty Slowly",
-      "years": {
-        "2026": 11
-      }
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 11,
-      "first": "2026-05-20",
-      "id": "3ytuqgUI0BNCDijjxC6jZg",
-      "image": "https://i.scdn.co/image/ab67616d00004851fb7dcc6287dca96c1c8eda29",
-      "last": "2026-11-05",
-      "ms": 710768,
-      "name": "Reply To This",
       "years": {
         "2026": 11
       }
@@ -22748,6 +22779,21 @@
     },
     {
       "artists": [
+        "LANY"
+      ],
+      "count": 10,
+      "first": "2026-06-17",
+      "id": "0WOvSEVpUGkNufX0w0M06F",
+      "image": "https://i.scdn.co/image/ab67616d000048514011de7822423ed7557c3c81",
+      "last": "2026-12-28",
+      "ms": 939272,
+      "name": "13",
+      "years": {
+        "2026": 10
+      }
+    },
+    {
+      "artists": [
         "Paul McCartney"
       ],
       "count": 10,
@@ -22877,22 +22923,6 @@
     },
     {
       "artists": [
-        "OneRepublic"
-      ],
-      "count": 10,
-      "first": "2026-07-29",
-      "id": "0bJfgUyjfPJYqRgUxb12Eh",
-      "image": "https://i.scdn.co/image/ab67616d0000485134ef81d1ff3b4682a4e97f70",
-      "last": "2026-12-28",
-      "ms": 0,
-      "name": "Come Home",
-      "short": 1,
-      "years": {
-        "2026": 10
-      }
-    },
-    {
-      "artists": [
         "Paul McCartney"
       ],
       "count": 10,
@@ -22970,6 +23000,21 @@
         "2023": 5,
         "2024": 1,
         "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "Justin Bieber"
+      ],
+      "count": 10,
+      "first": "2026-04-29",
+      "id": "7rUnZkS1JeOUYt62TOELeh",
+      "image": "https://i.scdn.co/image/ab67616d00004851a958d093e94944dd0e7258b2",
+      "last": "2026-12-28",
+      "ms": 1002000,
+      "name": "FIRST PLACE",
+      "years": {
+        "2026": 10
       }
     },
     {
@@ -23532,21 +23577,6 @@
     },
     {
       "artists": [
-        "Bon Jovi"
-      ],
-      "count": 10,
-      "first": "2026-06-14",
-      "id": "4nnJRbVecvQwqf3OQP4mja",
-      "image": "https://i.scdn.co/image/ab67616d000048518cadefc62ac1c0b7c4ab882a",
-      "last": "2026-12-23",
-      "ms": 775654,
-      "name": "These Days",
-      "years": {
-        "2026": 10
-      }
-    },
-    {
-      "artists": [
         "LANY"
       ],
       "count": 10,
@@ -23827,21 +23857,6 @@
     },
     {
       "artists": [
-        "LANY"
-      ],
-      "count": 9,
-      "first": "2026-06-17",
-      "id": "0WOvSEVpUGkNufX0w0M06F",
-      "image": "https://i.scdn.co/image/ab67616d000048514011de7822423ed7557c3c81",
-      "last": "2026-12-14",
-      "ms": 939272,
-      "name": "13",
-      "years": {
-        "2026": 9
-      }
-    },
-    {
-      "artists": [
         "Christina Perri"
       ],
       "count": 9,
@@ -24067,15 +24082,16 @@
     },
     {
       "artists": [
-        "Justin Bieber"
+        "Sean Kingston"
       ],
       "count": 9,
-      "first": "2026-04-29",
-      "id": "7rUnZkS1JeOUYt62TOELeh",
-      "image": "https://i.scdn.co/image/ab67616d00004851a958d093e94944dd0e7258b2",
-      "last": "2026-11-26",
-      "ms": 1002000,
-      "name": "FIRST PLACE",
+      "first": "2026-06-08",
+      "id": "4vVTI94F9uJ8lHNDWKv0i2",
+      "image": "https://i.scdn.co/image/ab67616d000048514dea4c1cdf30c359dbaec318",
+      "last": "2026-12-28",
+      "ms": 1413629,
+      "name": "Eenie Meenie",
+      "short": 1,
       "years": {
         "2026": 9
       }
@@ -24931,22 +24947,6 @@
     },
     {
       "artists": [
-        "Sean Kingston"
-      ],
-      "count": 8,
-      "first": "2026-06-08",
-      "id": "4vVTI94F9uJ8lHNDWKv0i2",
-      "image": "https://i.scdn.co/image/ab67616d000048514dea4c1cdf30c359dbaec318",
-      "last": "2026-12-25",
-      "ms": 1413629,
-      "name": "Eenie Meenie",
-      "short": 1,
-      "years": {
-        "2026": 8
-      }
-    },
-    {
-      "artists": [
         "ショーン・キングストン"
       ],
       "count": 8,
@@ -25161,6 +25161,21 @@
       "last": "2026-05-14",
       "ms": 1602456,
       "name": "Lose You Tonight",
+      "years": {
+        "2026": 8
+      }
+    },
+    {
+      "artists": [
+        "カイゴ"
+      ],
+      "count": 8,
+      "first": "2026-08-03",
+      "id": "6eKTQs8C5k4wvw5pqQF9tf",
+      "image": "https://i.scdn.co/image/ab67616d00004851d8a83eeef1ad61cf199ce22d",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Love Me Now Or Lose Me Later",
       "years": {
         "2026": 8
       }
@@ -25901,6 +25916,22 @@
     },
     {
       "artists": [
+        "ケンドリック・ラマー"
+      ],
+      "count": 7,
+      "first": "2026-07-29",
+      "id": "3GCdLUSnKSMJhs4Tj6CV3s",
+      "image": "https://i.scdn.co/image/ab67616d00004851c027ad28821777b00dcaa888",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
+      "short": 1,
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 7,
@@ -26144,6 +26175,22 @@
     },
     {
       "artists": [
+        "Ed Sheeran"
+      ],
+      "count": 7,
+      "first": "2026-06-04",
+      "id": "5DFi6D7SrYHRIgZbY5MqqE",
+      "image": "https://i.scdn.co/image/ab67616d00004851baafae79e36d04af99dd9b6f",
+      "last": "2026-12-28",
+      "ms": 1024470,
+      "name": "F64",
+      "short": 2,
+      "years": {
+        "2026": 7
+      }
+    },
+    {
+      "artists": [
         "ZAYN"
       ],
       "count": 7,
@@ -26193,6 +26240,21 @@
         "2021": 1,
         "2023": 1,
         "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "LANY"
+      ],
+      "count": 7,
+      "first": "2026-06-18",
+      "id": "2kMKmb60xVUIWW2Out8ypz",
+      "image": "https://i.scdn.co/image/ab67616d000048514011de7822423ed7557c3c81",
+      "last": "2026-12-28",
+      "ms": 748137,
+      "name": "Good Girls",
+      "years": {
+        "2026": 7
       }
     },
     {
@@ -26478,21 +26540,6 @@
       "last": "2026-11-01",
       "ms": 381066,
       "name": "Look at My Life",
-      "years": {
-        "2026": 7
-      }
-    },
-    {
-      "artists": [
-        "カイゴ"
-      ],
-      "count": 7,
-      "first": "2026-08-03",
-      "id": "6eKTQs8C5k4wvw5pqQF9tf",
-      "image": "https://i.scdn.co/image/ab67616d00004851d8a83eeef1ad61cf199ce22d",
-      "last": "2026-12-24",
-      "ms": 0,
-      "name": "Love Me Now Or Lose Me Later",
       "years": {
         "2026": 7
       }
@@ -27221,22 +27268,6 @@
     },
     {
       "artists": [
-        "ケンドリック・ラマー"
-      ],
-      "count": 6,
-      "first": "2026-07-29",
-      "id": "3GCdLUSnKSMJhs4Tj6CV3s",
-      "image": "https://i.scdn.co/image/ab67616d00004851c027ad28821777b00dcaa888",
-      "last": "2026-12-21",
-      "ms": 0,
-      "name": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
-      "short": 1,
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "Wings"
       ],
       "count": 6,
@@ -27497,22 +27528,6 @@
     },
     {
       "artists": [
-        "Ed Sheeran"
-      ],
-      "count": 6,
-      "first": "2026-06-04",
-      "id": "5DFi6D7SrYHRIgZbY5MqqE",
-      "image": "https://i.scdn.co/image/ab67616d00004851baafae79e36d04af99dd9b6f",
-      "last": "2026-08-19",
-      "ms": 1024470,
-      "name": "F64",
-      "short": 2,
-      "years": {
-        "2026": 6
-      }
-    },
-    {
-      "artists": [
         "John Lennon"
       ],
       "count": 6,
@@ -27526,21 +27541,6 @@
       "years": {
         "2020": 3,
         "2021": 3
-      }
-    },
-    {
-      "artists": [
-        "LANY"
-      ],
-      "count": 6,
-      "first": "2026-06-18",
-      "id": "2kMKmb60xVUIWW2Out8ypz",
-      "image": "https://i.scdn.co/image/ab67616d000048514011de7822423ed7557c3c81",
-      "last": "2026-09-29",
-      "ms": 748137,
-      "name": "Good Girls",
-      "years": {
-        "2026": 6
       }
     },
     {
@@ -28210,6 +28210,21 @@
       "last": "2026-10-26",
       "ms": 620121,
       "name": "XXL",
+      "years": {
+        "2026": 6
+      }
+    },
+    {
+      "artists": [
+        "Alex Warren"
+      ],
+      "count": 6,
+      "first": "2026-06-24",
+      "id": "15ugBBMTmevxMc2WSbRULC",
+      "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+      "last": "2026-12-28",
+      "ms": 322205,
+      "name": "You Can't Stop This",
       "years": {
         "2026": 6
       }
@@ -29899,21 +29914,6 @@
     },
     {
       "artists": [
-        "Alex Warren"
-      ],
-      "count": 5,
-      "first": "2026-06-24",
-      "id": "15ugBBMTmevxMc2WSbRULC",
-      "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
-      "last": "2026-11-01",
-      "ms": 322205,
-      "name": "You Can't Stop This",
-      "years": {
-        "2026": 5
-      }
-    },
-    {
-      "artists": [
         "Henry Moodie"
       ],
       "count": 5,
@@ -30282,6 +30282,21 @@
       "years": {
         "2019": 2,
         "2020": 2
+      }
+    },
+    {
+      "artists": [
+        "ZAYN"
+      ],
+      "count": 4,
+      "first": "2026-05-02",
+      "id": "5CBnWXD8M7e8Q6WubFLtXy",
+      "image": "https://i.scdn.co/image/ab67616d000048519f97ad977094c894acb9aa01",
+      "last": "2026-12-28",
+      "ms": 349040,
+      "name": "Better",
+      "years": {
+        "2026": 4
       }
     },
     {
@@ -32979,21 +32994,6 @@
     },
     {
       "artists": [
-        "ZAYN"
-      ],
-      "count": 3,
-      "first": "2026-05-02",
-      "id": "5CBnWXD8M7e8Q6WubFLtXy",
-      "image": "https://i.scdn.co/image/ab67616d000048519f97ad977094c894acb9aa01",
-      "last": "2026-08-17",
-      "ms": 349040,
-      "name": "Better",
-      "years": {
-        "2026": 3
-      }
-    },
-    {
-      "artists": [
         "Queen"
       ],
       "count": 3,
@@ -33627,6 +33627,21 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 3,
+      "first": "2026-12-20",
+      "id": "2huog03SvMO8Mo5dEBP7k8",
+      "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Everybody Loves Me - 2026 Remastered",
+      "years": {
+        "2026": 3
+      }
+    },
+    {
+      "artists": [
         "Coldplay"
       ],
       "count": 3,
@@ -34224,6 +34239,21 @@
       "short": 2,
       "years": {
         "2025": 3
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 3,
+      "first": "2026-12-28",
+      "id": "3r9iSPJcgIww4RV6Gshz3R",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7d8b62e937bdafee25b74e1ea",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Let's Hurt Tonight - Live From The Honda Stage",
+      "years": {
+        "2026": 3
       }
     },
     {
@@ -38643,21 +38673,6 @@
       "id": "lastfm:everybodylovesme2026remastered|onerepublic",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eaf1144c394cfaaa2767e0b88b12d5b2.jpg",
       "last": "2026-11-23",
-      "ms": 0,
-      "name": "Everybody Loves Me - 2026 Remastered",
-      "years": {
-        "2026": 2
-      }
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 2,
-      "first": "2026-12-20",
-      "id": "2huog03SvMO8Mo5dEBP7k8",
-      "image": "https://i.scdn.co/image/ab67616d000048516823e3a4f0a685140701fcf2",
-      "last": "2026-12-28",
       "ms": 0,
       "name": "Everybody Loves Me - 2026 Remastered",
       "years": {
@@ -44565,6 +44580,21 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "first": "2026-12-28",
+      "id": "3HI2GRaSeEdoQMfp6SNvnn",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7ebc802837b40814243752cf7",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Wanted",
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "artists": [
         "keshi"
       ],
       "count": 2,
@@ -46777,6 +46807,21 @@
       "short": 2,
       "years": {
         "2019": 1
+      }
+    },
+    {
+      "artists": [
+        "Cutting Crew"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "4ByEFOBuLXpCqvO1kw8Wdm",
+      "image": "https://i.scdn.co/image/ab67616d00004851fb2faa3ed46d1d0124ca325e",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "(I Just) Died In Your Arms",
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -59678,6 +59723,51 @@
     },
     {
       "artists": [
+        "OneRepublic"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "6WrceKK1CH3xbkdZuFmPAU",
+      "image": "https://i.scdn.co/image/ab6742d3000052b79363e7a6ed67caea5d896b19",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Let's Hurt Tonight",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "1YBZFwvjRkX9iVfBubI08y",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7cdb20121218c58b8b15ce4c4",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Let's Hurt Tonight - Live On The Ellen DeGeneres Show",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "0pHL03eOZSAfD2c5pww549",
+      "image": "https://i.scdn.co/image/ab6742d3000052b782e8584165e95cf0aa57af7f",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Let's Hurt Tonight - The Lost Video",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
         "Queen"
       ],
       "count": 1,
@@ -65118,6 +65208,36 @@
       "name": "Reputation",
       "years": {
         "2022": 1
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "6GJnZrQBIVpkFrNAjQQvGr",
+      "image": "https://i.scdn.co/image/ab6742d3000052b752ca7d523cfc33d831d7f1c8",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Rescue Me",
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 1,
+      "first": "2026-12-28",
+      "id": "4iRhWhnGlJ6rMOVNqLgVTj",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7f9907c6801e9a324dd13c5b7",
+      "last": "2026-12-28",
+      "ms": 0,
+      "name": "Rescue Me",
+      "years": {
+        "2026": 1
       }
     },
     {
