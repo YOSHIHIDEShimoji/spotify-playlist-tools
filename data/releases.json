@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:25:43.100557+00:00",
+  "generated_at": "2026-12-29T22:01:56.005154+00:00",
   "items": [
     {
       "album_id": "5apspe4HvXIaX094tAh2tM",
@@ -9,7 +9,7 @@
       "artist_id": "164Uj4eKjl6zTBKfJLFKKK",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048516c2b61b9f089de0090b92071",
-      "is_new": true,
+      "is_new": false,
       "release_date": "2026-12-29"
     },
     {
@@ -68,6 +68,17 @@
       "release_date": "2026-12-24"
     },
     {
+      "album_id": "4UUgexRdDnnaR9QXoIncyP",
+      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
+      "album_type": "album",
+      "artist": "Ai Otsuka",
+      "artist_id": "0q7KOr99MYmwKxivChxpSd",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
+      "is_new": false,
+      "release_date": "2026-12-23"
+    },
+    {
       "album_id": "6E9dd3CkOxXajy54A9ZHY4",
       "album_name": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
       "album_type": "single",
@@ -90,17 +101,6 @@
       "release_date": "2026-12-23"
     },
     {
-      "album_id": "4UUgexRdDnnaR9QXoIncyP",
-      "album_name": "LOVE IS BORN ～23rd Anniversary 2026～ (Live)",
-      "album_type": "album",
-      "artist": "Ai Otsuka",
-      "artist_id": "0q7KOr99MYmwKxivChxpSd",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851d93caba6c4796f6b43ce2de6",
-      "is_new": false,
-      "release_date": "2026-12-23"
-    },
-    {
       "album_id": "3NLV984eNwyM82MXn6I6vN",
       "album_name": "last christmas",
       "album_type": "single",
@@ -112,13 +112,13 @@
       "release_date": "2026-12-20"
     },
     {
-      "album_id": "4E6Leh0Mz5D9ik4G7wlM4o",
-      "album_name": "Conscience (feat. Tekitha) [MEDUZA & Ale De Tuglie Remix]",
+      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
+      "album_name": "Something Good",
       "album_type": "single",
-      "artist": "Armand Van Helden",
-      "artist_id": "3cQA9WH8liZfeja1DxcDYE",
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851144416ff1d7dcbb6b5b22e88",
+      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -134,13 +134,13 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "78m22c2DtZPPiELvsTdwvj",
-      "album_name": "Last Song We Danced To",
+      "album_id": "4E6Leh0Mz5D9ik4G7wlM4o",
+      "album_name": "Conscience (feat. Tekitha) [MEDUZA & Ale De Tuglie Remix]",
       "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "artist": "Armand Van Helden",
+      "artist_id": "3cQA9WH8liZfeja1DxcDYE",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
+      "image": "https://i.scdn.co/image/ab67616d00004851144416ff1d7dcbb6b5b22e88",
       "is_new": false,
       "release_date": "2026-12-18"
     },
@@ -156,13 +156,13 @@
       "release_date": "2026-12-18"
     },
     {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
+      "album_id": "78m22c2DtZPPiELvsTdwvj",
+      "album_name": "Last Song We Danced To",
       "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
       "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
+      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
       "is_new": false,
       "release_date": "2026-12-18"
     },
