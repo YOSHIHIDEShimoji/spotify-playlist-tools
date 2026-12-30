@@ -570,6 +570,14 @@
     },
     {
       "artists": [
+        "Maroon 5"
+      ],
+      "count": 113,
+      "name": "Payphone",
+      "track_id": "1XGmzt0PVuFgQYYnV2It7A"
+    },
+    {
+      "artists": [
         "back number"
       ],
       "count": 113,
@@ -591,14 +599,6 @@
       "count": 112,
       "name": "Here Comes The Sun - Remastered 2009",
       "track_id": "6dGnYIeXmHdcikdzNNDMm2"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 112,
-      "name": "Payphone",
-      "track_id": "1XGmzt0PVuFgQYYnV2It7A"
     },
     {
       "artists": [
@@ -801,7 +801,7 @@
       "track_id": "5frMgt4jqRGJk3yMKfqOyl"
     }
   ],
-  "generated_at": "2026-12-29T21:58:51.849427+00:00",
+  "generated_at": "2026-12-30T21:45:30.981934+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,11 +813,20 @@
       5000,
       10000
     ],
-    "total": 67206
+    "total": 67272
   },
   "since": "2019-09-05T13:21:59Z",
-  "streak": 12,
+  "streak": 13,
   "weekly_top": [
+    {
+      "artists": [
+        "Kygo",
+        "OneRepublic"
+      ],
+      "count": 4,
+      "name": "Stranger Things (feat. OneRepublic)",
+      "track_id": "4sJqSKPc5fZ5OZ8JiVI44N"
+    },
     {
       "artists": [
         "OneRepublic"
@@ -885,12 +894,11 @@
     },
     {
       "artists": [
-        "Kygo",
-        "OneRepublic"
+        "LANY"
       ],
       "count": 2,
-      "name": "Stranger Things (feat. OneRepublic)",
-      "track_id": "4sJqSKPc5fZ5OZ8JiVI44N"
+      "name": "13",
+      "track_id": "0WOvSEVpUGkNufX0w0M06F"
     },
     {
       "artists": [
@@ -911,6 +919,14 @@
     },
     {
       "artists": [
+        "LANY"
+      ],
+      "count": 2,
+      "name": "Good Girls",
+      "track_id": "2kMKmb60xVUIWW2Out8ypz"
+    },
+    {
+      "artists": [
         "OneRepublic"
       ],
       "count": 2,
@@ -922,8 +938,24 @@
         "OneRepublic"
       ],
       "count": 2,
+      "name": "Something I Need",
+      "track_id": "5aIZ2jtxZ4o4GHQXTybkIa"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
       "name": "Rescue Me",
       "track_id": "37LNNQNbL1YLyutBG6aWRx"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "name": "Wherever I Go",
+      "track_id": "46jLy47W8rkf8rEX04gMKB"
     },
     {
       "artists": [
@@ -940,6 +972,14 @@
       "count": 2,
       "name": "Dear Mr. Fantasy",
       "track_id": "5CGpPUcUahMuLzkNK9ZgPP"
+    },
+    {
+      "artists": [
+        "LANY"
+      ],
+      "count": 2,
+      "name": "ILYSB",
+      "track_id": "2btKtacOXuMtC9WjcNRvAA"
     },
     {
       "artists": [
@@ -1032,14 +1072,6 @@
       "count": 1,
       "name": "FIRST PLACE",
       "track_id": "7rUnZkS1JeOUYt62TOELeh"
-    },
-    {
-      "artists": [
-        "LANY"
-      ],
-      "count": 1,
-      "name": "13",
-      "track_id": "0WOvSEVpUGkNufX0w0M06F"
     },
     {
       "artists": [
@@ -1159,14 +1191,6 @@
     },
     {
       "artists": [
-        "LANY"
-      ],
-      "count": 1,
-      "name": "Good Girls",
-      "track_id": "2kMKmb60xVUIWW2Out8ypz"
-    },
-    {
-      "artists": [
         "OneRepublic"
       ],
       "count": 1,
@@ -1204,30 +1228,6 @@
       "count": 1,
       "name": "Let's Hurt Tonight - Live On The Ellen DeGeneres Show",
       "track_id": "1YBZFwvjRkX9iVfBubI08y"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "name": "Something I Need",
-      "track_id": "5aIZ2jtxZ4o4GHQXTybkIa"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "name": "Beautiful Colors - from Kaiju No. 8",
-      "track_id": "0baR1QmlC8CruupaxA1IYA"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 1,
-      "name": "Wanted",
-      "track_id": "3fT6xqEkC1jm4mHjOyXbKw"
     }
   ]
 }

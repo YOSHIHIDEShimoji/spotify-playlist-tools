@@ -1,17 +1,81 @@
 {
-  "date": "12-30",
-  "generated_at": "2026-12-29T21:59:48.519869+00:00",
+  "date": "12-31",
+  "generated_at": "2026-12-30T21:46:30.546241+00:00",
   "years": [
     {
-      "plays": 46,
+      "plays": 45,
       "tracks": [
+        {
+          "artists": [
+            "Eve"
+          ],
+          "count": 4,
+          "name": "廻廻奇譚",
+          "track_id": "5MVjxslIF7mVtYo75Nk445"
+        },
+        {
+          "artists": [
+            "ALI"
+          ],
+          "count": 4,
+          "name": "LOST IN PARADISE",
+          "track_id": "7kRKlFCFLAUwt43HWtauhX"
+        },
+        {
+          "artists": [
+            "King Gnu"
+          ],
+          "count": 3,
+          "name": "SPECIALZ",
+          "track_id": "0GWNtMohuYUEHVZ40tcnHF"
+        },
         {
           "artists": [
             "OneRepublic"
           ],
-          "count": 2,
-          "name": "Better Days",
-          "track_id": "2K0r5GD5zYlEMx2M7ZMcqG"
+          "count": 1,
+          "name": "Good Life - from One Night In Malibu",
+          "track_id": "0qdpBSgdFsOPGv9QLxEjdu"
+        },
+        {
+          "artists": [
+            "OneRepublic"
+          ],
+          "count": 1,
+          "name": "Sunshine",
+          "track_id": "6keF0sk7i4WU3cVnMkTtS3"
+        },
+        {
+          "artists": [
+            "Justin Timberlake"
+          ],
+          "count": 1,
+          "name": "Mirrors",
+          "track_id": "4rHZZAmHpZrA3iH5zx8frV"
+        },
+        {
+          "artists": [
+            "Jawsh 685"
+          ],
+          "count": 1,
+          "name": "Savage Love (Laxed - Siren Beat)",
+          "track_id": "1xQ6trAsedVPCdbtDAmk0c"
+        },
+        {
+          "artists": [
+            "Charlie Puth"
+          ],
+          "count": 1,
+          "name": "Dangerously",
+          "track_id": "3qonjOrhFCfTnaaMruHzxW"
+        },
+        {
+          "artists": [
+            "Taylor Swift"
+          ],
+          "count": 1,
+          "name": "Opalite",
+          "track_id": "3euZKF0hmGxQ6h2JHHY4iu"
         },
         {
           "artists": [
@@ -20,22 +84,106 @@
           "count": 1,
           "name": "Laughter",
           "track_id": "75fYFVXHzzwfc5yzFWlIlZ"
+        }
+      ],
+      "year": "2025"
+    },
+    {
+      "plays": 28,
+      "tracks": [
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Julia - Remastered 2009",
+          "track_id": "5FnpXVgDOk2sLT58qM22Of"
         },
         {
           "artists": [
-            "OFFICIAL HIGE DANDISM"
+            "The Beatles"
           ],
           "count": 1,
-          "name": "Same Blue",
-          "track_id": "3tRgmNTaFYgtbt7XCy6Les"
+          "name": "Birthday - Remastered 2009",
+          "track_id": "1ABegtCPBMMJaMpfDyATjE"
         },
         {
           "artists": [
-            "YUNGBLUD"
+            "The Beatles"
           ],
           "count": 1,
-          "name": "Abyss - from Kaiju No. 8",
-          "track_id": "2kLWSmKHhfUBepkIA9oNe5"
+          "name": "Yer Blues - Remastered 2009",
+          "track_id": "2AsGApoUuN8pTM17Lq9eUd"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Mother Nature's Son - Remastered 2009",
+          "track_id": "6TjUg1cTUzWHbal6yQAi7c"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Everybody's Got Something To Hide Except Me And My Monkey - Remastered 2009",
+          "track_id": "64P3zpRsDHIk7YTpRtaKYL"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Sexy Sadie - Remastered 2009",
+          "track_id": "2tBv9tAdqEbLNDi5smSjbg"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Helter Skelter - Remastered 2009",
+          "track_id": "0Bs0hUYxz7REyIHH7tRhL2"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Long, Long, Long - Remastered 2009",
+          "track_id": "40d2EcaOOCUjDzzo2YvUWn"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Revolution 1 - Remastered 2009",
+          "track_id": "1aOzDhi5a1RWWRy5dmYA8I"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Honey Pie - Remastered 2009",
+          "track_id": "1TPcNcmuKlq0PKpYOBgP1U"
+        }
+      ],
+      "year": "2024"
+    },
+    {
+      "plays": 3,
+      "tracks": [
+        {
+          "artists": [
+            "Naomi Scott"
+          ],
+          "count": 1,
+          "name": "Speechless (Full)",
+          "track_id": "0XPsOSYzDJZJArevQNm2AR"
         },
         {
           "artists": [
@@ -47,73 +195,197 @@
         },
         {
           "artists": [
-            "King Gnu"
+            "Taro Iwashiro"
           ],
           "count": 1,
-          "name": "SPECIALZ",
-          "track_id": "0GWNtMohuYUEHVZ40tcnHF"
-        },
-        {
-          "artists": [
-            "Eve"
-          ],
-          "count": 1,
-          "name": "廻廻奇譚",
-          "track_id": "5MVjxslIF7mVtYo75Nk445"
-        },
-        {
-          "artists": [
-            "ALI"
-          ],
-          "count": 1,
-          "name": "LOST IN PARADISE",
-          "track_id": "7kRKlFCFLAUwt43HWtauhX"
-        },
-        {
-          "artists": [
-            "OneRepublic"
-          ],
-          "count": 1,
-          "name": "If I Lose Myself - Alesso vs OneRepublic",
-          "track_id": "3ScJy88F8KqGDfWu8XJhHx"
-        },
-        {
-          "artists": [
-            "Kygo"
-          ],
-          "count": 1,
-          "name": "Chasing Paradise",
-          "track_id": "0xSjAuPhm9tJXX2nRt2Avv"
+          "name": "For Precious One",
+          "track_id": "3Tcu6hwmuaJOd4HRNlaBzd"
         }
       ],
-      "year": "2025"
+      "year": "2023"
     },
     {
-      "plays": 42,
+      "plays": 22,
       "tracks": [
         {
           "artists": [
-            "The Beatles"
+            "back number"
           ],
-          "count": 2,
-          "name": "It's Only Love - Remastered 2009",
-          "track_id": "2ue1KRstSKHF8jQkIJZiNC"
+          "count": 1,
+          "name": "SISTER",
+          "track_id": "1ZmiUiQn7Q2qEKLlIznoXZ"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "思い出せなくなるその日まで",
+          "track_id": "3BbxLoUEcvMV4QZtcZyKMO"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "繋いだ手から",
+          "track_id": "2u78pHUMyL60GbrmAf2Yhz"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "僕の名前を",
+          "track_id": "4q5eB08azjHq4g1vEJwOMS"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "僕は君の事が好きだけど君は僕を別に好きじゃないみたい",
+          "track_id": "1WutVejYvP7220sofj3xId"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "黄色",
+          "track_id": "1MwOfRqCALxvx9keUhGCdV"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "水平線",
+          "track_id": "5m1i6hq7dmRlp3c1utE48L"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "怪盗",
+          "track_id": "10Eyo4juZQFthKqlJgGMdp"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "雨と僕の話",
+          "track_id": "3XcLf52WHnE85mLAXDSf2F"
+        },
+        {
+          "artists": [
+            "back number"
+          ],
+          "count": 1,
+          "name": "HAPPY BIRTHDAY",
+          "track_id": "4FMz2RFrbDGzJO7K4D0vS3"
+        }
+      ],
+      "year": "2022"
+    },
+    {
+      "plays": 87,
+      "tracks": [
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 3,
+          "name": "You Rock My World",
+          "track_id": "1Lhwn4PqeGpM4LTVUowW76"
         },
         {
           "artists": [
             "Michael Jackson"
           ],
-          "count": 1,
-          "name": "Heal the World",
-          "track_id": "7woW97CfcWaKtuC6W5BP2K"
+          "count": 3,
+          "name": "Stranger in Moscow",
+          "track_id": "64KrFHj9p5AyCX2yZQr4YJ"
         },
         {
           "artists": [
-            "a-ha"
+            "The Jacksons"
+          ],
+          "count": 3,
+          "name": "Torture",
+          "track_id": "79rIsbqmsjvz8umdE91J2s"
+        },
+        {
+          "artists": [
+            "Paul McCartney"
+          ],
+          "count": 2,
+          "name": "Band On The Run - 2010 Remaster",
+          "track_id": "1H4idkmruFoJBg1DvUv2tY"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "Heal the World",
+          "track_id": "37HyO9EKIh9jgQcPNq1RfL"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "History",
+          "track_id": "1EdzLQKCE066beJkDfaagd"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "(I Like) The Way You Love Me",
+          "track_id": "0DnKKKmHKzojMODmrQ7F9i"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "I Can't Help It",
+          "track_id": "1HibhNhwk2tljwC4BGGLXV"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "You Are Not Alone",
+          "track_id": "3AoeaZs8dFemFJr3JdzOL0"
+        },
+        {
+          "artists": [
+            "Michael Jackson"
+          ],
+          "count": 2,
+          "name": "Human Nature",
+          "track_id": "4cgjA7B4fJBHyB9Ya2bu0t"
+        }
+      ],
+      "year": "2021"
+    },
+    {
+      "plays": 4,
+      "tracks": [
+        {
+          "artists": [
+            "Sia"
           ],
           "count": 1,
-          "name": "Take on Me",
-          "track_id": "2WfaOiMkCvy7F5fcp2zZ8L"
+          "name": "Big Girls Cry",
+          "track_id": "75xgoXAGed7jiNDdV8TNOe"
         },
         {
           "artists": [
@@ -125,30 +397,6 @@
         },
         {
           "artists": [
-            "Carly Rae Jepsen"
-          ],
-          "count": 1,
-          "name": "Call Me Maybe",
-          "track_id": "4L3Vw8hTyqJ1AdyypY4e61"
-        },
-        {
-          "artists": [
-            "Sia"
-          ],
-          "count": 1,
-          "name": "Big Girls Cry",
-          "track_id": "75xgoXAGed7jiNDdV8TNOe"
-        },
-        {
-          "artists": [
-            "Ellie Goulding"
-          ],
-          "count": 1,
-          "name": "Love Me Like You Do - From \"Fifty Shades Of Grey\"",
-          "track_id": "3kEeZiBHzg8aIJ7iVJPl7y"
-        },
-        {
-          "artists": [
             "Clean Bandit"
           ],
           "count": 1,
@@ -157,261 +405,41 @@
         },
         {
           "artists": [
-            "Michael Jackson"
+            "Zara Larsson"
           ],
           "count": 1,
-          "name": "Black or White",
-          "track_id": "7EsjkelQuoUlJXEw7SeVV4"
-        },
-        {
-          "artists": [
-            "The Weeknd"
-          ],
-          "count": 1,
-          "name": "Save Your Tears",
-          "track_id": "5QO79kh1waicV47BqGRL3g"
+          "name": "Don't Worry Bout Me",
+          "track_id": "507tQXutCPYNFkpOq8tmKF"
         }
       ],
-      "year": "2024"
+      "year": "2020"
     },
     {
-      "plays": 16,
+      "plays": 31,
       "tracks": [
         {
           "artists": [
-            "SEKAI NO OWARI"
+            "John Lennon"
           ],
           "count": 2,
-          "name": "silent",
-          "track_id": "6c5k0VC9TBzlcKwtjpzFW2"
+          "name": "Happy Xmas (War Is Over) - Remastered 2010",
+          "track_id": "3zJw3rugfpVrmBeDDnUYzy"
         },
         {
           "artists": [
-            "Rei Yasuda"
-          ],
-          "count": 1,
-          "name": "Best of my Love",
-          "track_id": "1q9CwY8w7SKWkMMTuY6GOF"
-        },
-        {
-          "artists": [
-            "Yuuri"
-          ],
-          "count": 1,
-          "name": "ドライフラワー",
-          "track_id": "7dH0dpi751EoguDDg3xx6J"
-        },
-        {
-          "artists": [
-            "Ikimonogakari"
-          ],
-          "count": 1,
-          "name": "SAKURA",
-          "track_id": "47llhtLFunfzq4KBwzZmOP"
-        },
-        {
-          "artists": [
-            "Ikimonogakari"
-          ],
-          "count": 1,
-          "name": "ありがとう",
-          "track_id": "3hlQBw2Z5YQQqIiX9JmLG4"
-        },
-        {
-          "artists": [
-            "Mika Nakashima"
-          ],
-          "count": 1,
-          "name": "雪の華",
-          "track_id": "6Zyizxfz4NXdCgVLwhuBNw"
-        },
-        {
-          "artists": [
-            "Uru"
-          ],
-          "count": 1,
-          "name": "プロローグ",
-          "track_id": "4YMukCV1BsdK8V9kZoQpT6"
-        },
-        {
-          "artists": [
-            "Aimyon"
-          ],
-          "count": 1,
-          "name": "マリーゴールド",
-          "track_id": "2cKiHG16JBiqHdi7Llq0r7"
-        },
-        {
-          "artists": [
-            "YOASOBI"
-          ],
-          "count": 1,
-          "name": "夜に駆ける",
-          "track_id": "3dPtXHP0oXQ4HCWHsOA9js"
-        },
-        {
-          "artists": [
-            "Shawn Mendes"
-          ],
-          "count": 1,
-          "name": "In My Blood",
-          "track_id": "2QZ7WLBE8h2y1Y5Fb8RYbH"
-        }
-      ],
-      "year": "2022"
-    },
-    {
-      "plays": 12,
-      "tracks": [
-        {
-          "artists": [
-            "Paul McCartney"
+            "The Beatles"
           ],
           "count": 2,
-          "name": "No More Lonely Nights",
-          "track_id": "5uogMVrrsisSarR4RO4E7K"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Press - 1993 Digital Remaster",
-          "track_id": "6wvBLdQQHLCNds52FbZpZL"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Only Love Remains - 1993 Digital Remaster",
-          "track_id": "4Sl4cJFonzHMn2VN2i8Dfg"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "My Brave Face - Remastered 2017",
-          "track_id": "5ZI6c6IMIZ5jIQY08dggXi"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Distractions - Remastered 2017",
-          "track_id": "4Mb0UlRSngtorl1RmBm1CY"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "We Got Married - Remastered 2017",
-          "track_id": "624V1943cYo2MdviKIUaHN"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Put It There - Remastered 2017",
-          "track_id": "2IKdCureXQQG5RAf3byYZ9"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "This One - Remastered 2017",
-          "track_id": "3ANon3v45h2kHUxTiy6MBQ"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Golden Earth Girl",
-          "track_id": "3YoUoGtmfi3aocfa4QCBjJ"
-        },
-        {
-          "artists": [
-            "Paul McCartney"
-          ],
-          "count": 1,
-          "name": "Beautiful Night - 2020 Remaster",
-          "track_id": "3gTVZ87MqnpEQ9XGMYEYV8"
-        }
-      ],
-      "year": "2021"
-    },
-    {
-      "plays": 20,
-      "tracks": [
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "Glass Onion - Remastered 2009",
-          "track_id": "2jAojvUaPoHPFSPpF0UNRo"
+          "name": "Strawberry Fields Forever - Remastered 2009",
+          "track_id": "3Am0IbOxmvlSXro7N5iSfZ"
         },
         {
           "artists": [
             "The Beatles"
           ],
-          "count": 1,
-          "name": "I'll Be Back - Remastered 2009",
-          "track_id": "3lSi6qfnp2YZazTzcOLBZk"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "You Won't See Me - Remastered 2009",
-          "track_id": "4LLBKnNCrSRrSjSTuiwjE9"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "Nowhere Man - Remastered 2009",
-          "track_id": "5SUlhldQJtOhUr2GzH5RI7"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "Think For Yourself - Remastered 2009",
-          "track_id": "64bKVrkaXQAKx04dLHqCNz"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "It Won't Be Long - Remastered 2009",
-          "track_id": "4ekUX4pWizXXksJe0JfS9U"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "All I've Got To Do - Remastered 2009",
-          "track_id": "5tztLBvTlNC15Np2tnQ5Ll"
-        },
-        {
-          "artists": [
-            "The Beatles"
-          ],
-          "count": 1,
-          "name": "All My Loving - Remastered 2009",
-          "track_id": "4joiWvli4qJVEW6qZV2i2J"
+          "count": 2,
+          "name": "We Can Work It Out - Remastered 2009",
+          "track_id": "7LNiAjyg9P2GKINTtN6Yt8"
         },
         {
           "artists": [
@@ -426,8 +454,48 @@
             "The Beatles"
           ],
           "count": 1,
-          "name": "I'm A Loser - Remastered 2009",
-          "track_id": "7wC4EW11mBVxDK3xdC7FTf"
+          "name": "Get Back - Remastered 2009",
+          "track_id": "4MLBqAEzNN89o2M9h92Z26"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Yesterday - Remastered 2009",
+          "track_id": "3BQHpFgAp4l80e1XslIjNI"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Hello, Goodbye - Remastered 2009",
+          "track_id": "0vZ97gHhemKm6c64hTfJNA"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Oh! Darling - Remastered 2009",
+          "track_id": "2mxByJWOajjiVsLWjNXvDJ"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "And Your Bird Can Sing - Remastered 2009",
+          "track_id": "4KRgqwb4kvBuTz1utbYxfb"
+        },
+        {
+          "artists": [
+            "The Beatles"
+          ],
+          "count": 1,
+          "name": "Girl - Remastered 2009",
+          "track_id": "6tQvjqDIK9GXWIC6mejms8"
         }
       ],
       "year": "2019"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:01:56.005154+00:00",
+  "generated_at": "2026-12-30T21:48:40.642720+00:00",
   "items": [
     {
       "album_id": "5apspe4HvXIaX094tAh2tM",
@@ -79,17 +79,6 @@
       "release_date": "2026-12-23"
     },
     {
-      "album_id": "6E9dd3CkOxXajy54A9ZHY4",
-      "album_name": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
-      "album_type": "single",
-      "artist": "Gracie Abrams",
-      "artist_id": "4tuJ0bMpJh08umKkEXKUI5",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485138c33f8afb0e52f771aa275b",
-      "is_new": false,
-      "release_date": "2026-12-23"
-    },
-    {
       "album_id": "0mTUxUQUQKhkUZAgX6yAXX",
       "album_name": "unravel",
       "album_type": "single",
@@ -97,6 +86,17 @@
       "artist_id": "4UK2Lzi6fBfUi9rpDt6cik",
       "class": "japanese",
       "image": "https://i.scdn.co/image/ab67616d00004851170d6efe53df8b589b2353d3",
+      "is_new": false,
+      "release_date": "2026-12-23"
+    },
+    {
+      "album_id": "6E9dd3CkOxXajy54A9ZHY4",
+      "album_name": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
+      "album_type": "single",
+      "artist": "Gracie Abrams",
+      "artist_id": "4tuJ0bMpJh08umKkEXKUI5",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485138c33f8afb0e52f771aa275b",
       "is_new": false,
       "release_date": "2026-12-23"
     },
@@ -110,6 +110,17 @@
       "image": "https://i.scdn.co/image/ab67616d00004851d8cd5389c7160cb76f421a6f",
       "is_new": false,
       "release_date": "2026-12-20"
+    },
+    {
+      "album_id": "78m22c2DtZPPiELvsTdwvj",
+      "album_name": "Last Song We Danced To",
+      "album_type": "single",
+      "artist": "Cheat Codes",
+      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
+      "is_new": false,
+      "release_date": "2026-12-18"
     },
     {
       "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
@@ -154,39 +165,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
       "is_new": false,
       "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "78m22c2DtZPPiELvsTdwvj",
-      "album_name": "Last Song We Danced To",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "4Eaos5gWjHqi2OlQv13OJ0",
-      "album_name": "cigarette smoke (live from The Unraveled Tour)",
-      "album_type": "single",
-      "artist": "Olivia Rodrigo",
-      "artist_id": "1McMsnEElThX1knmY4oliG",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048514ab425098cbb893b6b7e9389",
-      "is_new": false,
-      "release_date": "2026-12-16"
-    },
-    {
-      "album_id": "4hOpnm35ml3eazNlJwaItd",
-      "album_name": "Dispel",
-      "album_type": "single",
-      "artist": "Hitsujibungaku",
-      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
-      "class": "japanese",
-      "image": "https://i.scdn.co/image/ab67616d00004851e62cc92330239b8d3e0edbd4",
-      "is_new": false,
-      "release_date": "2026-12-16"
     }
   ]
 }
