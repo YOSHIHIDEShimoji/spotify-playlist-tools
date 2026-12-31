@@ -60,21 +60,22 @@
       }
     },
     {
-      "count": 2404,
+      "count": 2437,
       "first": "2021-04-17",
       "id": "5Pwc4xIPtQLFEnJriah9YJ",
       "image": "https://i.scdn.co/image/ab676161000051743202f1bcacc6d8f581f32ffd",
-      "last": "2026-12-30",
+      "last": "2027-01-01",
       "ms": 335839304,
       "name": "OneRepublic",
-      "tracks": 175,
+      "tracks": 177,
       "years": {
         "2021": 1,
         "2022": 3,
         "2023": 1,
         "2024": 20,
         "2025": 367,
-        "2026": 2012
+        "2026": 2036,
+        "2027": 9
       }
     },
     {
@@ -191,21 +192,22 @@
       }
     },
     {
-      "count": 956,
+      "count": 958,
       "first": "2021-03-31",
       "id": "6VuMaDnrHyPL1p4EHjYLi7",
       "image": "https://i.scdn.co/image/ab676161000051746721f541fb123145d4cb3ace",
-      "last": "2026-12-28",
+      "last": "2027-01-01",
       "ms": 157605057,
       "name": "Charlie Puth",
-      "tracks": 62,
+      "tracks": 63,
       "years": {
         "2021": 3,
         "2022": 3,
         "2023": 1,
         "2024": 2,
         "2025": 132,
-        "2026": 815
+        "2026": 816,
+        "2027": 1
       }
     },
     {
@@ -263,6 +265,26 @@
       }
     },
     {
+      "count": 565,
+      "first": "2020-05-19",
+      "id": "04gDigrS5kc9YWfZHwBETP",
+      "image": "https://i.scdn.co/image/ab67616100005174f8349dfb619a7f842242de77",
+      "last": "2027-01-01",
+      "ms": 83904831,
+      "name": "Maroon 5",
+      "tracks": 34,
+      "years": {
+        "2020": 2,
+        "2021": 43,
+        "2022": 15,
+        "2023": 8,
+        "2024": 9,
+        "2025": 74,
+        "2026": 413,
+        "2027": 1
+      }
+    },
+    {
       "count": 557,
       "first": "2024-04-15",
       "id": "3qqjOqSKN1IKax9C8VmFmZ",
@@ -278,43 +300,24 @@
       }
     },
     {
-      "count": 545,
-      "first": "2020-05-19",
-      "id": "04gDigrS5kc9YWfZHwBETP",
-      "image": "https://i.scdn.co/image/ab67616100005174f8349dfb619a7f842242de77",
-      "last": "2026-12-30",
-      "ms": 83904831,
-      "name": "Maroon 5",
-      "tracks": 34,
-      "years": {
-        "2020": 2,
-        "2021": 43,
-        "2022": 15,
-        "2023": 8,
-        "2024": 9,
-        "2025": 74,
-        "2026": 394
-      }
-    },
-    {
-      "count": 455,
+      "count": 470,
       "first": "2026-03-31",
       "id": "7hr9W3IjXcm3UlLY7guLk5",
       "image": "https://i.scdn.co/image/ab67616100005174eb112262ba2e60bf90053a02",
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "ms": 19430514,
       "name": "Henry Moodie",
       "tracks": 30,
       "years": {
-        "2026": 455
+        "2026": 470
       }
     },
     {
-      "count": 446,
+      "count": 450,
       "first": "2021-07-21",
       "id": "6eUKZXaKkcviH0Ku9w2n3V",
       "image": "https://i.scdn.co/image/ab67616100005174d55c95ad400aed87da52daec",
-      "last": "2026-12-28",
+      "last": "2027-01-01",
       "ms": 83091198,
       "name": "Ed Sheeran",
       "tracks": 51,
@@ -324,15 +327,16 @@
         "2023": 23,
         "2024": 8,
         "2025": 66,
-        "2026": 326
+        "2026": 329,
+        "2027": 1
       }
     },
     {
-      "count": 428,
+      "count": 430,
       "first": "2021-03-14",
       "id": "1uNFoZAHBGtllmzznpCI3s",
       "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034",
-      "last": "2026-12-28",
+      "last": "2027-01-01",
       "ms": 58614017,
       "name": "Justin Bieber",
       "tracks": 55,
@@ -340,7 +344,22 @@
         "2021": 12,
         "2023": 5,
         "2025": 19,
-        "2026": 392
+        "2026": 392,
+        "2027": 2
+      }
+    },
+    {
+      "count": 392,
+      "first": "2025-02-24",
+      "id": "3FUY2gzHeIiaesXtOAdB7A",
+      "image": "https://i.scdn.co/image/ab67616100005174fe613747ea3666f4c75b9884",
+      "last": "2026-12-31",
+      "ms": 71695371,
+      "name": "Train",
+      "tracks": 30,
+      "years": {
+        "2025": 135,
+        "2026": 257
       }
     },
     {
@@ -352,20 +371,6 @@
       "tracks": 90,
       "years": {
         "2026": 392
-      }
-    },
-    {
-      "count": 391,
-      "first": "2025-02-24",
-      "id": "3FUY2gzHeIiaesXtOAdB7A",
-      "image": "https://i.scdn.co/image/ab67616100005174fe613747ea3666f4c75b9884",
-      "last": "2026-12-25",
-      "ms": 71695371,
-      "name": "Train",
-      "tracks": 30,
-      "years": {
-        "2025": 135,
-        "2026": 256
       }
     },
     {
@@ -400,11 +405,11 @@
       }
     },
     {
-      "count": 371,
+      "count": 372,
       "first": "2020-02-18",
       "id": "0Xk15jHKly4c3AhPr5vjoA",
       "image": "https://i.scdn.co/image/5b80afa78a9da41b497012fe8210f34ef28a27e4",
-      "last": "2026-12-25",
+      "last": "2027-01-01",
       "ms": 69073947,
       "name": "Alan Silvestri",
       "tracks": 15,
@@ -415,7 +420,8 @@
         "2023": 20,
         "2024": 27,
         "2025": 13,
-        "2026": 21
+        "2026": 21,
+        "2027": 1
       }
     },
     {
@@ -433,24 +439,24 @@
       }
     },
     {
-      "count": 356,
+      "count": 359,
       "first": "2026-06-14",
       "id": "49tQo2QULno7gxHutgccqF",
       "image": "https://i.scdn.co/image/ab676161000051748218332656745840f9ed0a50",
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "ms": 27469299,
       "name": "LANY",
       "tracks": 41,
       "years": {
-        "2026": 356
+        "2026": 359
       }
     },
     {
-      "count": 348,
+      "count": 350,
       "first": "2021-03-23",
       "id": "7n2wHs1TKAczGzO7Dd2rGr",
       "image": "https://i.scdn.co/image/ab6761610000517458b4b9419486550f6fda0535",
-      "last": "2026-12-27",
+      "last": "2027-01-01",
       "ms": 57177259,
       "name": "Shawn Mendes",
       "tracks": 36,
@@ -460,7 +466,8 @@
         "2023": 20,
         "2024": 13,
         "2025": 86,
-        "2026": 197
+        "2026": 198,
+        "2027": 1
       }
     },
     {
@@ -501,11 +508,11 @@
       }
     },
     {
-      "count": 299,
+      "count": 300,
       "first": "2021-03-14",
       "id": "4AK6F7OLvEQ5QYCBNiQWHq",
       "image": "https://i.scdn.co/image/45741ba38b51130bb96e00c0e24d17ba311a9293",
-      "last": "2026-12-26",
+      "last": "2026-12-31",
       "ms": 54443477,
       "name": "One Direction",
       "tracks": 14,
@@ -515,7 +522,7 @@
         "2023": 8,
         "2024": 5,
         "2025": 135,
-        "2026": 137
+        "2026": 138
       }
     },
     {
@@ -620,11 +627,11 @@
       }
     },
     {
-      "count": 253,
+      "count": 254,
       "first": "2020-07-24",
       "id": "6jJ0s89eD6GaHleKKya26X",
       "image": "https://i.scdn.co/image/ab67616100005174cd50e745cf782f905769f482",
-      "last": "2026-12-25",
+      "last": "2026-12-31",
       "ms": 43890734,
       "name": "Katy Perry",
       "tracks": 16,
@@ -635,15 +642,15 @@
         "2023": 9,
         "2024": 12,
         "2025": 47,
-        "2026": 61
+        "2026": 62
       }
     },
     {
-      "count": 253,
+      "count": 254,
       "first": "2021-03-06",
       "id": "1Xyo4u8uXC1ZmMpatF05PJ",
       "image": "https://i.scdn.co/image/ab67616100005174c1719ac9e6a75c1c25835018",
-      "last": "2026-12-25",
+      "last": "2026-12-31",
       "ms": 48369716,
       "name": "The Weeknd",
       "tracks": 23,
@@ -653,15 +660,15 @@
         "2023": 14,
         "2024": 19,
         "2025": 50,
-        "2026": 65
+        "2026": 66
       }
     },
     {
-      "count": 242,
+      "count": 246,
       "first": "2021-03-12",
       "id": "0du5cEVh5yTK9QJze8zA0C",
       "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26",
-      "last": "2026-12-27",
+      "last": "2027-01-01",
       "ms": 35680025,
       "name": "Bruno Mars",
       "tracks": 33,
@@ -670,15 +677,16 @@
         "2022": 3,
         "2023": 1,
         "2025": 43,
-        "2026": 190
+        "2026": 193,
+        "2027": 1
       }
     },
     {
-      "count": 225,
+      "count": 226,
       "first": "2019-09-06",
       "id": "0YC192cP3KPCRWx8zr8MfZ",
       "image": "https://i.scdn.co/image/ab67616100005174371632043a8c12bb7eeeaf9d",
-      "last": "2026-12-24",
+      "last": "2027-01-01",
       "ms": 48945154,
       "name": "Hans Zimmer",
       "tracks": 28,
@@ -690,7 +698,8 @@
         "2023": 4,
         "2024": 35,
         "2025": 35,
-        "2026": 19
+        "2026": 19,
+        "2027": 1
       }
     },
     {
@@ -712,11 +721,11 @@
       }
     },
     {
-      "count": 222,
+      "count": 223,
       "first": "2020-12-08",
       "id": "5ZsFI1h6hIdQRw2ti0hz81",
       "image": "https://i.scdn.co/image/ab67616100005174830845d2fa6c5c7874176951",
-      "last": "2026-12-28",
+      "last": "2026-12-31",
       "ms": 40267550,
       "name": "ZAYN",
       "tracks": 25,
@@ -727,7 +736,7 @@
         "2023": 8,
         "2024": 11,
         "2025": 38,
-        "2026": 92
+        "2026": 93
       }
     },
     {
@@ -788,17 +797,18 @@
       }
     },
     {
-      "count": 207,
+      "count": 209,
       "first": "2025-08-22",
       "id": "6Ad91Jof8Niiw0lGLLi3NW",
       "image": "https://i.scdn.co/image/ab676161000051747c9287712c4355e54c94e0d0",
-      "last": "2026-12-23",
+      "last": "2027-01-01",
       "ms": 24981897,
       "name": "YUNGBLUD",
       "tracks": 18,
       "years": {
         "2025": 144,
-        "2026": 63
+        "2026": 64,
+        "2027": 1
       }
     },
     {
@@ -873,11 +883,11 @@
       }
     },
     {
-      "count": 180,
+      "count": 181,
       "first": "2020-12-09",
       "id": "6MDME20pz9RveH9rEXvrOM",
       "image": "https://i.scdn.co/image/ab67616100005174f995542c4f68f8ae4f05b5f6",
-      "last": "2026-12-25",
+      "last": "2027-01-01",
       "ms": 33057790,
       "name": "Clean Bandit",
       "tracks": 6,
@@ -888,7 +898,8 @@
         "2023": 17,
         "2024": 17,
         "2025": 27,
-        "2026": 31
+        "2026": 31,
+        "2027": 1
       }
     },
     {
@@ -927,6 +938,22 @@
     },
     {
       "count": 177,
+      "first": "2023-03-05",
+      "id": "73Np75Wv2tju61Eo9Zw4IR",
+      "image": "https://i.scdn.co/image/ab67616100005174625a308151078e181f38da1f",
+      "last": "2026-12-31",
+      "ms": 37708401,
+      "name": "Idina Menzel",
+      "tracks": 4,
+      "years": {
+        "2023": 106,
+        "2024": 16,
+        "2025": 32,
+        "2026": 23
+      }
+    },
+    {
+      "count": 177,
       "first": "2023-02-24",
       "id": "5XKFrudbV4IiuE5WuTPRmT",
       "image": "https://i.scdn.co/image/ab67616100005174f72f412524899c92e4757429",
@@ -939,22 +966,6 @@
         "2024": 44,
         "2025": 26,
         "2026": 24
-      }
-    },
-    {
-      "count": 176,
-      "first": "2023-03-05",
-      "id": "73Np75Wv2tju61Eo9Zw4IR",
-      "image": "https://i.scdn.co/image/ab67616100005174625a308151078e181f38da1f",
-      "last": "2026-12-28",
-      "ms": 37708401,
-      "name": "Idina Menzel",
-      "tracks": 4,
-      "years": {
-        "2023": 106,
-        "2024": 16,
-        "2025": 32,
-        "2026": 22
       }
     },
     {
@@ -996,18 +1007,19 @@
       }
     },
     {
-      "count": 167,
+      "count": 169,
       "first": "2021-12-22",
       "id": "4gzpq5DPGxSnKTe4SA8HAU",
       "image": "https://i.scdn.co/image/ab676161000051741ba8fc5f5c73e7e9313cc6eb",
-      "last": "2026-12-27",
+      "last": "2027-01-01",
       "ms": 28586367,
       "name": "Coldplay",
       "tracks": 39,
       "years": {
         "2021": 1,
         "2025": 24,
-        "2026": 142
+        "2026": 143,
+        "2027": 1
       }
     },
     {
@@ -1029,17 +1041,17 @@
       }
     },
     {
-      "count": 157,
+      "count": 158,
       "first": "2025-02-23",
       "id": "4UXqAaa6dQYAk18Lv7PEgX",
       "image": "https://i.scdn.co/image/ab67616100005174362011ebe6064c38e97e9aac",
-      "last": "2026-12-27",
+      "last": "2026-12-31",
       "ms": 30400737,
       "name": "Fall Out Boy",
       "tracks": 7,
       "years": {
         "2025": 91,
-        "2026": 66
+        "2026": 67
       }
     },
     {
@@ -1205,11 +1217,11 @@
       }
     },
     {
-      "count": 131,
+      "count": 132,
       "first": "2021-02-21",
       "id": "69GGBxA162lTqCwzJG5jLp",
       "image": "https://i.scdn.co/image/ab676161000051744567279fac84a0375c3d819b",
-      "last": "2026-12-24",
+      "last": "2026-12-31",
       "ms": 25515080,
       "name": "The Chainsmokers",
       "tracks": 8,
@@ -1219,7 +1231,7 @@
         "2023": 1,
         "2024": 4,
         "2025": 40,
-        "2026": 47
+        "2026": 48
       }
     },
     {
@@ -1532,6 +1544,23 @@
       }
     },
     {
+      "count": 104,
+      "first": "2021-03-23",
+      "id": "1HY2Jd0NmPuamShAr6KMms",
+      "image": "https://i.scdn.co/image/ab67616100005174aadc18cac8d48124357c38e6",
+      "last": "2027-01-01",
+      "ms": 19771780,
+      "name": "Lady Gaga",
+      "tracks": 17,
+      "years": {
+        "2021": 17,
+        "2022": 9,
+        "2025": 33,
+        "2026": 44,
+        "2027": 1
+      }
+    },
+    {
       "count": 102,
       "first": "2020-02-19",
       "id": "109FvbnDVNag1UcJDVpFlr",
@@ -1635,22 +1664,6 @@
     },
     {
       "count": 101,
-      "first": "2021-03-23",
-      "id": "1HY2Jd0NmPuamShAr6KMms",
-      "image": "https://i.scdn.co/image/ab67616100005174aadc18cac8d48124357c38e6",
-      "last": "2026-12-25",
-      "ms": 19771780,
-      "name": "Lady Gaga",
-      "tracks": 17,
-      "years": {
-        "2021": 17,
-        "2022": 9,
-        "2025": 33,
-        "2026": 42
-      }
-    },
-    {
-      "count": 101,
       "first": "2026-07-23",
       "last": "2026-11-21",
       "ms": 0,
@@ -1661,14 +1674,14 @@
       }
     },
     {
-      "count": 98,
+      "count": 99,
       "first": "2020-05-19",
       "id": "7vk5e3vY1uw9plTHJAMwjN",
       "image": "https://i.scdn.co/image/ab67616100005174572a8eae56feae217f618078",
-      "last": "2026-12-24",
+      "last": "2026-12-31",
       "ms": 18925599,
       "name": "Alan Walker",
-      "tracks": 6,
+      "tracks": 7,
       "years": {
         "2020": 13,
         "2021": 21,
@@ -1676,7 +1689,7 @@
         "2023": 6,
         "2024": 6,
         "2025": 24,
-        "2026": 15
+        "2026": 16
       }
     },
     {
@@ -1777,6 +1790,22 @@
       }
     },
     {
+      "count": 90,
+      "first": "2024-05-24",
+      "id": "22wbnEMDvgVIAGdFeek6ET",
+      "image": "https://i.scdn.co/image/ab67616100005174fe3bab531cafaf7189d7b1a4",
+      "last": "2027-01-01",
+      "ms": 9647324,
+      "name": "Benson Boone",
+      "tracks": 8,
+      "years": {
+        "2024": 1,
+        "2025": 22,
+        "2026": 66,
+        "2027": 1
+      }
+    },
+    {
       "count": 89,
       "first": "2024-02-02",
       "id": "4FrFdi2hHpulQOxDihRIQD",
@@ -1789,21 +1818,6 @@
         "2024": 73,
         "2025": 8,
         "2026": 8
-      }
-    },
-    {
-      "count": 89,
-      "first": "2024-05-24",
-      "id": "22wbnEMDvgVIAGdFeek6ET",
-      "image": "https://i.scdn.co/image/ab67616100005174fe3bab531cafaf7189d7b1a4",
-      "last": "2026-12-25",
-      "ms": 9647324,
-      "name": "Benson Boone",
-      "tracks": 8,
-      "years": {
-        "2024": 1,
-        "2025": 22,
-        "2026": 66
       }
     },
     {
@@ -1835,16 +1849,35 @@
       }
     },
     {
-      "count": 85,
+      "count": 86,
       "first": "2026-07-21",
       "id": "6wlhqnATSJIc0NQ64VxOVJ",
       "image": "https://i.scdn.co/image/ab67616100005174713ac7c6b57aed53c124fc99",
-      "last": "2026-12-28",
+      "last": "2027-01-01",
       "ms": 0,
       "name": "Matt Hansen",
       "tracks": 19,
       "years": {
-        "2026": 85
+        "2026": 85,
+        "2027": 1
+      }
+    },
+    {
+      "count": 84,
+      "first": "2021-09-14",
+      "id": "2tIP7SsRs7vjIcLrU85W8J",
+      "image": "https://i.scdn.co/image/ab67616100005174ec28585ddac052aece0faae5",
+      "last": "2027-01-01",
+      "ms": 10262221,
+      "name": "The Kid LAROI",
+      "tracks": 2,
+      "years": {
+        "2021": 6,
+        "2022": 4,
+        "2024": 7,
+        "2025": 37,
+        "2026": 29,
+        "2027": 1
       }
     },
     {
@@ -1866,35 +1899,19 @@
       }
     },
     {
-      "count": 83,
-      "first": "2021-09-14",
-      "id": "2tIP7SsRs7vjIcLrU85W8J",
-      "image": "https://i.scdn.co/image/ab67616100005174ec28585ddac052aece0faae5",
-      "last": "2026-12-23",
-      "ms": 10262221,
-      "name": "The Kid LAROI",
-      "tracks": 2,
-      "years": {
-        "2021": 6,
-        "2022": 4,
-        "2024": 7,
-        "2025": 37,
-        "2026": 29
-      }
-    },
-    {
-      "count": 81,
+      "count": 82,
       "first": "2024-05-26",
       "id": "7Cf73Z3RZQTH4V69GSDxnv",
       "image": "https://i.scdn.co/image/5f6f7de6551efefa7f7b08f94b16c65f6bd340e8",
-      "last": "2026-12-24",
+      "last": "2027-01-01",
       "ms": 11245117,
       "name": "Harold Faltermeyer",
       "tracks": 7,
       "years": {
         "2024": 36,
         "2025": 3,
-        "2026": 42
+        "2026": 42,
+        "2027": 1
       }
     },
     {
@@ -2030,11 +2047,11 @@
       }
     },
     {
-      "count": 75,
+      "count": 76,
       "first": "2021-01-30",
       "id": "1McMsnEElThX1knmY4oliG",
       "image": "https://i.scdn.co/image/ab67616100005174b14eb4dcfd2f3858bed06e44",
-      "last": "2026-12-23",
+      "last": "2026-12-31",
       "ms": 8397945,
       "name": "Olivia Rodrigo",
       "tracks": 20,
@@ -2043,7 +2060,7 @@
         "2022": 1,
         "2024": 3,
         "2025": 3,
-        "2026": 63
+        "2026": 64
       }
     },
     {
@@ -2063,18 +2080,36 @@
       }
     },
     {
-      "count": 73,
+      "count": 74,
       "first": "2023-04-16",
       "id": "31TPClRtHm23RisEBtV3X7",
       "image": "https://i.scdn.co/image/ab676161000051747a5cfe2597665a3d160e805e",
-      "last": "2026-12-21",
+      "last": "2026-12-31",
       "ms": 15728670,
       "name": "Justin Timberlake",
       "tracks": 3,
       "years": {
         "2023": 1,
         "2025": 52,
-        "2026": 20
+        "2026": 21
+      }
+    },
+    {
+      "count": 74,
+      "first": "2021-07-20",
+      "id": "07QEuhtrNmmZ0zEcqE9SF6",
+      "image": "https://i.scdn.co/image/ab67616100005174ce3fbd73ae4f8b3ff54a0a5c",
+      "last": "2026-12-31",
+      "ms": 13063373,
+      "name": "Owl City",
+      "tracks": 4,
+      "years": {
+        "2021": 7,
+        "2022": 4,
+        "2023": 1,
+        "2024": 6,
+        "2025": 25,
+        "2026": 31
       }
     },
     {
@@ -2094,24 +2129,6 @@
     },
     {
       "count": 73,
-      "first": "2021-07-20",
-      "id": "07QEuhtrNmmZ0zEcqE9SF6",
-      "image": "https://i.scdn.co/image/ab67616100005174ce3fbd73ae4f8b3ff54a0a5c",
-      "last": "2026-12-04",
-      "ms": 13063373,
-      "name": "Owl City",
-      "tracks": 4,
-      "years": {
-        "2021": 7,
-        "2022": 4,
-        "2023": 1,
-        "2024": 6,
-        "2025": 25,
-        "2026": 30
-      }
-    },
-    {
-      "count": 73,
       "first": "2020-01-02",
       "id": "1LQQtqc1vQ1neUgZrjYlEU",
       "image": "https://i.scdn.co/image/ab6761610000517410588e49397ab79da2ba465c",
@@ -2124,6 +2141,21 @@
         "2023": 26,
         "2024": 39,
         "2025": 6
+      }
+    },
+    {
+      "count": 72,
+      "first": "2025-12-23",
+      "id": "0fTSzq9jAh4c36UVb4V7CB",
+      "image": "https://i.scdn.co/image/ab67616100005174e027df2e591e1a050e5235cc",
+      "last": "2027-01-01",
+      "ms": 6829193,
+      "name": "Alex Warren",
+      "tracks": 9,
+      "years": {
+        "2025": 1,
+        "2026": 69,
+        "2027": 2
       }
     },
     {
@@ -2162,20 +2194,6 @@
         "2024": 1,
         "2025": 1,
         "2026": 6
-      }
-    },
-    {
-      "count": 70,
-      "first": "2025-12-23",
-      "id": "0fTSzq9jAh4c36UVb4V7CB",
-      "image": "https://i.scdn.co/image/ab67616100005174e027df2e591e1a050e5235cc",
-      "last": "2026-12-28",
-      "ms": 6829193,
-      "name": "Alex Warren",
-      "tracks": 9,
-      "years": {
-        "2025": 1,
-        "2026": 69
       }
     },
     {
@@ -2881,18 +2899,35 @@
       }
     },
     {
-      "count": 50,
+      "count": 51,
       "first": "2024-07-12",
       "id": "4xuWl9MpICwyNQIIlsUPNT",
       "image": "https://i.scdn.co/image/ab676161000051747f6a03dd41d36602789f0812",
-      "last": "2026-12-25",
+      "last": "2027-01-01",
       "ms": 8417231,
       "name": "Side Saddle",
       "tracks": 1,
       "years": {
         "2024": 32,
         "2025": 10,
-        "2026": 8
+        "2026": 8,
+        "2027": 1
+      }
+    },
+    {
+      "count": 50,
+      "first": "2020-12-06",
+      "id": "3iri9nBFs9e4wN7PLIetAw",
+      "image": "https://i.scdn.co/image/ab676161000051742ad5bfa97ccc44b4149db61f",
+      "last": "2027-01-01",
+      "ms": 8558958,
+      "name": "gnash",
+      "tracks": 1,
+      "years": {
+        "2020": 1,
+        "2025": 26,
+        "2026": 22,
+        "2027": 1
       }
     },
     {
@@ -2949,21 +2984,6 @@
         "2021": 19,
         "2022": 1,
         "2026": 3
-      }
-    },
-    {
-      "count": 49,
-      "first": "2020-12-06",
-      "id": "3iri9nBFs9e4wN7PLIetAw",
-      "image": "https://i.scdn.co/image/ab676161000051742ad5bfa97ccc44b4149db61f",
-      "last": "2026-12-24",
-      "ms": 8558958,
-      "name": "gnash",
-      "tracks": 1,
-      "years": {
-        "2020": 1,
-        "2025": 26,
-        "2026": 22
       }
     },
     {
@@ -3487,6 +3507,21 @@
     },
     {
       "count": 39,
+      "first": "2021-03-27",
+      "id": "0xRXCcSX89eobfrshSVdyu",
+      "image": "https://i.scdn.co/image/ab676161000051741b3b3325a43e81577b03b9c9",
+      "last": "2026-12-31",
+      "ms": 4728928,
+      "name": "MEDUZA",
+      "tracks": 3,
+      "years": {
+        "2021": 2,
+        "2025": 1,
+        "2026": 36
+      }
+    },
+    {
+      "count": 39,
       "first": "2025-02-23",
       "id": "6fOMl44jA4Sp5b9PpYCkzz",
       "image": "https://i.scdn.co/image/ab676161000051748fcc5c49d2116d7251ecbd65",
@@ -3572,21 +3607,6 @@
         "2024": 6,
         "2025": 13,
         "2026": 3
-      }
-    },
-    {
-      "count": 38,
-      "first": "2021-03-27",
-      "id": "0xRXCcSX89eobfrshSVdyu",
-      "image": "https://i.scdn.co/image/ab676161000051741b3b3325a43e81577b03b9c9",
-      "last": "2026-12-29",
-      "ms": 4728928,
-      "name": "MEDUZA",
-      "tracks": 3,
-      "years": {
-        "2021": 2,
-        "2025": 1,
-        "2026": 35
       }
     },
     {
@@ -3697,6 +3717,20 @@
     },
     {
       "count": 35,
+      "first": "2025-12-20",
+      "id": "4xnihxcoXWK3UqryOSnbw5",
+      "image": "https://i.scdn.co/image/ab6761610000517410b7ef8a43b16465acdc0e1d",
+      "last": "2026-12-31",
+      "ms": 4011150,
+      "name": "Sasha Alex Sloan",
+      "tracks": 1,
+      "years": {
+        "2025": 3,
+        "2026": 32
+      }
+    },
+    {
+      "count": 35,
       "first": "2020-07-24",
       "id": "5RSxs4Rb82wINvjv5KJ7JK",
       "image": "https://i.scdn.co/image/ab67616d00001e02b07eb83a3edd466bd78a7c58",
@@ -3759,20 +3793,6 @@
     },
     {
       "count": 34,
-      "first": "2025-12-20",
-      "id": "4xnihxcoXWK3UqryOSnbw5",
-      "image": "https://i.scdn.co/image/ab6761610000517410b7ef8a43b16465acdc0e1d",
-      "last": "2026-10-25",
-      "ms": 4011150,
-      "name": "Sasha Alex Sloan",
-      "tracks": 1,
-      "years": {
-        "2025": 3,
-        "2026": 31
-      }
-    },
-    {
-      "count": 34,
       "first": "2020-07-12",
       "id": "6vJFQLD25Df5uZW77gVv0k",
       "image": "https://i.scdn.co/image/ab676161000051747c21cd41e9fad9e99a8fbf73",
@@ -3785,6 +3805,20 @@
         "2021": 1,
         "2024": 23,
         "2025": 6
+      }
+    },
+    {
+      "count": 33,
+      "first": "2025-12-30",
+      "id": "4sTQVOfp9vEMCemLw50sbu",
+      "image": "https://i.scdn.co/image/ab67616100005174b947c471a3d7e0111889ed2e",
+      "last": "2026-12-31",
+      "ms": 5326745,
+      "name": "Galantis",
+      "tracks": 1,
+      "years": {
+        "2025": 1,
+        "2026": 32
       }
     },
     {
@@ -3805,6 +3839,22 @@
       }
     },
     {
+      "count": 33,
+      "first": "2020-12-09",
+      "id": "137W8MRPWKqSmrBGDBFSop",
+      "image": "https://i.scdn.co/image/ab67616100005174c66b0a8c3268f0b6556f64a8",
+      "last": "2026-12-31",
+      "ms": 5487721,
+      "name": "Wiz Khalifa",
+      "tracks": 3,
+      "years": {
+        "2020": 3,
+        "2023": 1,
+        "2025": 2,
+        "2026": 27
+      }
+    },
+    {
       "count": 32,
       "first": "2025-02-25",
       "id": "1JzRD3TtaoGhsHbh8NthXR",
@@ -3816,20 +3866,6 @@
       "years": {
         "2025": 17,
         "2026": 15
-      }
-    },
-    {
-      "count": 32,
-      "first": "2025-12-30",
-      "id": "4sTQVOfp9vEMCemLw50sbu",
-      "image": "https://i.scdn.co/image/ab67616100005174b947c471a3d7e0111889ed2e",
-      "last": "2026-12-29",
-      "ms": 5326745,
-      "name": "Galantis",
-      "tracks": 1,
-      "years": {
-        "2025": 1,
-        "2026": 31
       }
     },
     {
@@ -3873,22 +3909,6 @@
       "tracks": 1,
       "years": {
         "2026": 32
-      }
-    },
-    {
-      "count": 32,
-      "first": "2020-12-09",
-      "id": "137W8MRPWKqSmrBGDBFSop",
-      "image": "https://i.scdn.co/image/ab67616100005174c66b0a8c3268f0b6556f64a8",
-      "last": "2026-12-30",
-      "ms": 5487721,
-      "name": "Wiz Khalifa",
-      "tracks": 3,
-      "years": {
-        "2020": 3,
-        "2023": 1,
-        "2025": 2,
-        "2026": 26
       }
     },
     {
@@ -4189,6 +4209,20 @@
     },
     {
       "count": 23,
+      "first": "2025-12-25",
+      "id": "7GlBOeep6PqTfFi59PTUUN",
+      "image": "https://i.scdn.co/image/ab67616100005174d258ecb0d66244e6300bcf64",
+      "last": "2026-12-31",
+      "ms": 4905417,
+      "name": "Chappell Roan",
+      "tracks": 2,
+      "years": {
+        "2025": 8,
+        "2026": 15
+      }
+    },
+    {
+      "count": 23,
       "first": "2026-01-12",
       "id": "0LlH6J1tj2TPq7AlwXAkY5",
       "image": "https://i.scdn.co/image/ab67616100005174e095ec88926b7756d5671a63",
@@ -4260,20 +4294,6 @@
         "2021": 9,
         "2022": 2,
         "2026": 9
-      }
-    },
-    {
-      "count": 22,
-      "first": "2025-12-25",
-      "id": "7GlBOeep6PqTfFi59PTUUN",
-      "image": "https://i.scdn.co/image/ab67616100005174d258ecb0d66244e6300bcf64",
-      "last": "2026-04-18",
-      "ms": 4905417,
-      "name": "Chappell Roan",
-      "tracks": 2,
-      "years": {
-        "2025": 8,
-        "2026": 14
       }
     },
     {
@@ -4668,6 +4688,21 @@
       }
     },
     {
+      "count": 17,
+      "first": "2021-03-27",
+      "id": "7tYKF4w9nC0nq9CsPZTHyP",
+      "image": "https://i.scdn.co/image/ab67616100005174fd0a9fb6c252a3ba44079acf",
+      "last": "2026-12-31",
+      "ms": 2207725,
+      "name": "SZA",
+      "tracks": 6,
+      "years": {
+        "2021": 2,
+        "2023": 3,
+        "2026": 12
+      }
+    },
+    {
       "count": 16,
       "first": "2025-12-21",
       "id": "6d8NscVVbeMVINZwJDOoN5",
@@ -4755,16 +4790,15 @@
     {
       "count": 16,
       "first": "2021-03-27",
-      "id": "7tYKF4w9nC0nq9CsPZTHyP",
-      "image": "https://i.scdn.co/image/ab67616100005174fd0a9fb6c252a3ba44079acf",
-      "last": "2026-12-28",
-      "ms": 2207725,
-      "name": "SZA",
-      "tracks": 6,
+      "id": "3mIj9lX2MWuHmhNCA7LSCW",
+      "image": "https://i.scdn.co/image/ab676161000051740c6e752cbb1e6d1416970f5a",
+      "last": "2026-12-31",
+      "ms": 897223,
+      "name": "The 1975",
+      "tracks": 4,
       "years": {
         "2021": 2,
-        "2023": 3,
-        "2026": 11
+        "2026": 14
       }
     },
     {
@@ -4876,20 +4910,6 @@
         "2020": 2,
         "2024": 1,
         "2025": 12
-      }
-    },
-    {
-      "count": 15,
-      "first": "2021-03-27",
-      "id": "3mIj9lX2MWuHmhNCA7LSCW",
-      "image": "https://i.scdn.co/image/ab676161000051740c6e752cbb1e6d1416970f5a",
-      "last": "2026-11-26",
-      "ms": 897223,
-      "name": "The 1975",
-      "tracks": 4,
-      "years": {
-        "2021": 2,
-        "2026": 13
       }
     },
     {
@@ -5511,6 +5531,20 @@
     },
     {
       "count": 10,
+      "first": "2025-12-30",
+      "id": "6DARBhWbfcS9E4yJzcliqQ",
+      "image": "https://i.scdn.co/image/ab676161000051748a4c60d0eebe893f72e42979",
+      "last": "2026-12-31",
+      "ms": 424435,
+      "name": "Karan Aujla",
+      "tracks": 1,
+      "years": {
+        "2025": 1,
+        "2026": 9
+      }
+    },
+    {
+      "count": 10,
       "first": "2025-02-22",
       "id": "4FyAgiZa3q0eeljDvcOXFh",
       "image": "https://i.scdn.co/image/ab676161000051747422d67cfd28d0050695f3a9",
@@ -5611,6 +5645,19 @@
     },
     {
       "count": 9,
+      "first": "2026-07-18",
+      "id": "1l7ZsJRRS8wlW3WfJfPfNS",
+      "image": "https://i.scdn.co/image/ab676161000051744a69ef1c3d566709985ce452",
+      "last": "2026-12-31",
+      "ms": 240160,
+      "name": "Christina Aguilera",
+      "tracks": 2,
+      "years": {
+        "2026": 9
+      }
+    },
+    {
+      "count": 9,
       "first": "2020-06-12",
       "id": "4r63FhuTkUYltbVAg5TQnk",
       "image": "https://i.scdn.co/image/ab676161000051743552638b88297e6ec45a3934",
@@ -5637,20 +5684,6 @@
         "2020": 1,
         "2021": 1,
         "2026": 7
-      }
-    },
-    {
-      "count": 9,
-      "first": "2025-12-30",
-      "id": "6DARBhWbfcS9E4yJzcliqQ",
-      "image": "https://i.scdn.co/image/ab676161000051748a4c60d0eebe893f72e42979",
-      "last": "2026-12-20",
-      "ms": 424435,
-      "name": "Karan Aujla",
-      "tracks": 1,
-      "years": {
-        "2025": 1,
-        "2026": 8
       }
     },
     {
@@ -5738,19 +5771,6 @@
       "tracks": 1,
       "years": {
         "2026": 9
-      }
-    },
-    {
-      "count": 8,
-      "first": "2026-07-18",
-      "id": "1l7ZsJRRS8wlW3WfJfPfNS",
-      "image": "https://i.scdn.co/image/ab676161000051744a69ef1c3d566709985ce452",
-      "last": "2026-12-30",
-      "ms": 240160,
-      "name": "Christina Aguilera",
-      "tracks": 2,
-      "years": {
-        "2026": 8
       }
     },
     {
@@ -6221,6 +6241,21 @@
     },
     {
       "count": 7,
+      "first": "2022-02-23",
+      "id": "6dU7gPN2BhEPfO5QHLt7es",
+      "image": "https://i.scdn.co/image/ab676161000051749f83c28b83ec36891d73cc9c",
+      "last": "2027-01-01",
+      "ms": 156140,
+      "name": "Lorne Balfe",
+      "tracks": 4,
+      "years": {
+        "2022": 3,
+        "2026": 3,
+        "2027": 1
+      }
+    },
+    {
+      "count": 7,
       "first": "2022-06-08",
       "id": "2CLVPk9FcywjClBcTvWPkT",
       "image": "https://i.scdn.co/image/ab6761610000517402a7fb52455eea92035311dc",
@@ -6386,6 +6421,19 @@
     },
     {
       "count": 6,
+      "first": "2026-07-23",
+      "id": "3xvaSlT4xsyk6lY1ESOspO",
+      "image": "https://i.scdn.co/image/ab67616100005174129de9f205c1a63203238d6c",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Disney",
+      "tracks": 3,
+      "years": {
+        "2026": 6
+      }
+    },
+    {
+      "count": 6,
       "first": "2025-02-20",
       "id": "4v5IVXt3oH0iNuxW9O36BV",
       "image": "https://i.scdn.co/image/ab67616100005174d1296bbf164ea0b769e9fd09",
@@ -6469,6 +6517,20 @@
     },
     {
       "count": 6,
+      "first": "2025-12-25",
+      "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+      "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918",
+      "last": "2026-12-31",
+      "ms": 88744,
+      "name": "Kendrick Lamar",
+      "tracks": 4,
+      "years": {
+        "2025": 2,
+        "2026": 4
+      }
+    },
+    {
+      "count": 6,
       "first": "2026-04-01",
       "id": "0ryyI8NGZJ4MLeRfwbkODZ",
       "image": "https://i.scdn.co/image/ab676161000051745963d289733abd3cb0d9eb34",
@@ -6491,20 +6553,6 @@
       "tracks": 1,
       "years": {
         "2025": 6
-      }
-    },
-    {
-      "count": 6,
-      "first": "2022-02-23",
-      "id": "6dU7gPN2BhEPfO5QHLt7es",
-      "image": "https://i.scdn.co/image/ab676161000051749f83c28b83ec36891d73cc9c",
-      "last": "2026-12-24",
-      "ms": 156140,
-      "name": "Lorne Balfe",
-      "tracks": 4,
-      "years": {
-        "2022": 3,
-        "2026": 3
       }
     },
     {
@@ -6822,19 +6870,6 @@
     },
     {
       "count": 5,
-      "first": "2026-07-23",
-      "id": "3xvaSlT4xsyk6lY1ESOspO",
-      "image": "https://i.scdn.co/image/ab67616100005174129de9f205c1a63203238d6c",
-      "last": "2026-12-28",
-      "ms": 0,
-      "name": "Disney",
-      "tracks": 3,
-      "years": {
-        "2026": 5
-      }
-    },
-    {
-      "count": 5,
       "first": "2020-05-17",
       "id": "01amjyTlohCQrBLbM1scoO",
       "image": "https://i.scdn.co/image/ab6761610000517431643d5741325effc85f267d",
@@ -6871,6 +6906,19 @@
       "tracks": 5,
       "years": {
         "2021": 5
+      }
+    },
+    {
+      "count": 5,
+      "first": "2026-04-29",
+      "id": "1RyvyyTE3xzB2ZywiAwp0i",
+      "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583",
+      "last": "2026-12-31",
+      "ms": 477597,
+      "name": "Future",
+      "tracks": 4,
+      "years": {
+        "2026": 5
       }
     },
     {
@@ -6929,20 +6977,6 @@
       "years": {
         "2021": 1,
         "2022": 4
-      }
-    },
-    {
-      "count": 5,
-      "first": "2025-12-25",
-      "id": "2YZyLoL8N0Wb9xBt1NhZWg",
-      "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918",
-      "last": "2026-12-28",
-      "ms": 88744,
-      "name": "Kendrick Lamar",
-      "tracks": 3,
-      "years": {
-        "2025": 2,
-        "2026": 3
       }
     },
     {
@@ -7481,13 +7515,13 @@
     },
     {
       "count": 4,
-      "first": "2026-04-29",
-      "id": "1RyvyyTE3xzB2ZywiAwp0i",
-      "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583",
-      "last": "2026-12-08",
-      "ms": 477597,
-      "name": "Future",
-      "tracks": 4,
+      "first": "2026-10-05",
+      "id": "5DYAABs8rkY9VhwtENoQCz",
+      "image": "https://i.scdn.co/image/ab676161000051745ddcc8e4678ca527cb361162",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Gavin DeGraw",
+      "tracks": 1,
       "years": {
         "2026": 4
       }
@@ -7582,6 +7616,19 @@
       "tracks": 3,
       "years": {
         "2021": 4
+      }
+    },
+    {
+      "count": 4,
+      "first": "2026-12-03",
+      "id": "2NpPlwwDVYR5dIj0F31EcC",
+      "image": "https://i.scdn.co/image/ab6761610000517413d4ebaee6c50fc78a073fb0",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Leony",
+      "tracks": 2,
+      "years": {
+        "2026": 4
       }
     },
     {
@@ -7844,6 +7891,20 @@
       "tracks": 1,
       "years": {
         "2020": 4
+      }
+    },
+    {
+      "count": 4,
+      "first": "2025-12-30",
+      "id": "08dJ0NJ9jMf8qdLmdhQ2yA",
+      "image": "https://i.scdn.co/image/ab6761610000517481877b5938b2350179d5c609",
+      "last": "2026-12-31",
+      "ms": 452448,
+      "name": "The Supermen Lovers",
+      "tracks": 1,
+      "years": {
+        "2025": 1,
+        "2026": 3
       }
     },
     {
@@ -8477,19 +8538,6 @@
     },
     {
       "count": 3,
-      "first": "2026-10-05",
-      "id": "5DYAABs8rkY9VhwtENoQCz",
-      "image": "https://i.scdn.co/image/ab676161000051745ddcc8e4678ca527cb361162",
-      "last": "2026-12-21",
-      "ms": 0,
-      "name": "Gavin DeGraw",
-      "tracks": 1,
-      "years": {
-        "2026": 3
-      }
-    },
-    {
-      "count": 3,
       "first": "2021-04-15",
       "id": "19ra5tSw0tWufvUp8GotLo",
       "image": "https://i.scdn.co/image/ab6761610000517489caf0227244708a91a016e5",
@@ -8608,6 +8656,20 @@
     },
     {
       "count": 3,
+      "first": "2026-12-22",
+      "id": "4ScCswdRlyA23odg9thgIO",
+      "image": "https://i.scdn.co/image/ab67616100005174954fa7ee5108a613c3f27edc",
+      "last": "2027-01-01",
+      "ms": 0,
+      "name": "Jess Glynne",
+      "tracks": 1,
+      "years": {
+        "2026": 2,
+        "2027": 1
+      }
+    },
+    {
+      "count": 3,
       "first": "2021-07-18",
       "id": "2gsggkzM5R49q6jpPvazou",
       "image": "https://i.scdn.co/image/ab6761610000517492b8a2548ec8c91bb5ef418e",
@@ -8698,19 +8760,6 @@
     },
     {
       "count": 3,
-      "first": "2026-12-03",
-      "id": "2NpPlwwDVYR5dIj0F31EcC",
-      "image": "https://i.scdn.co/image/ab6761610000517413d4ebaee6c50fc78a073fb0",
-      "last": "2026-12-29",
-      "ms": 0,
-      "name": "Leony",
-      "tracks": 1,
-      "years": {
-        "2026": 3
-      }
-    },
-    {
-      "count": 3,
       "first": "2021-03-26",
       "id": "5f7VJjfbwm532GiveGC0ZK",
       "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e",
@@ -8772,6 +8821,20 @@
       "tracks": 1,
       "years": {
         "2024": 3
+      }
+    },
+    {
+      "count": 3,
+      "first": "2021-03-27",
+      "id": "181bsRPaVXVlUKXrxwZfHK",
+      "image": "https://i.scdn.co/image/ab6761610000517465a9ac943abab7c9935ea282",
+      "last": "2026-12-31",
+      "ms": 322860,
+      "name": "Megan Thee Stallion",
+      "tracks": 2,
+      "years": {
+        "2021": 2,
+        "2026": 1
       }
     },
     {
@@ -9090,20 +9153,6 @@
       "tracks": 3,
       "years": {
         "2026": 3
-      }
-    },
-    {
-      "count": 3,
-      "first": "2025-12-30",
-      "id": "08dJ0NJ9jMf8qdLmdhQ2yA",
-      "image": "https://i.scdn.co/image/ab6761610000517481877b5938b2350179d5c609",
-      "last": "2026-05-09",
-      "ms": 452448,
-      "name": "The Supermen Lovers",
-      "tracks": 1,
-      "years": {
-        "2025": 1,
-        "2026": 2
       }
     },
     {
@@ -9682,6 +9731,20 @@
     },
     {
       "count": 2,
+      "first": "2026-04-27",
+      "id": "3wcj11K77LjEY1PkEazffa",
+      "image": "https://i.scdn.co/image/ab67616100005174b4e44d0f4e3e47af2cf06f3f",
+      "last": "2027-01-01",
+      "ms": 159124,
+      "name": "Burna Boy",
+      "tracks": 2,
+      "years": {
+        "2026": 1,
+        "2027": 1
+      }
+    },
+    {
+      "count": 2,
       "first": "2023-02-10",
       "id": "7krx6UBDKLwE0q3s3fesqF",
       "image": "https://i.scdn.co/image/ab67616100005174dbe2d33239c7ea19da857479",
@@ -9718,6 +9781,19 @@
       "tracks": 1,
       "years": {
         "2025": 2
+      }
+    },
+    {
+      "count": 2,
+      "first": "2026-12-08",
+      "id": "4kYSro6naA4h99UJvo89HB",
+      "image": "https://i.scdn.co/image/ab67616100005174a23286f24edd4a7dbdc6311d",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Cardi B",
+      "tracks": 1,
+      "years": {
+        "2026": 2
       }
     },
     {
@@ -10230,6 +10306,19 @@
     },
     {
       "count": 2,
+      "first": "2026-12-20",
+      "id": "3nqS8jzqmsPKFJTp0BOIel",
+      "image": "https://i.scdn.co/image/ab67616100005174f4d9ec31f98d559d7918b21d",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Ikky",
+      "tracks": 1,
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "count": 2,
       "first": "2020-02-22",
       "last": "2022-11-20",
       "ms": 91229,
@@ -10294,6 +10383,19 @@
     },
     {
       "count": 2,
+      "first": "2026-12-23",
+      "id": "19k8AgwwTSxeaxkOuCQEJs",
+      "image": "https://i.scdn.co/image/ab6761610000517442541adf960bdf295dc0cd98",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Jelly Roll",
+      "tracks": 2,
+      "years": {
+        "2026": 2
+      }
+    },
+    {
+      "count": 2,
       "first": "2020-05-18",
       "id": "76xBywfRQxjlUmWpeKCIhy",
       "image": "https://i.scdn.co/image/ab67616100005174900e9fb1040e13d4e790f837",
@@ -10304,19 +10406,6 @@
       "years": {
         "2020": 1,
         "2024": 1
-      }
-    },
-    {
-      "count": 2,
-      "first": "2026-12-22",
-      "id": "4ScCswdRlyA23odg9thgIO",
-      "image": "https://i.scdn.co/image/ab67616100005174954fa7ee5108a613c3f27edc",
-      "last": "2026-12-25",
-      "ms": 0,
-      "name": "Jess Glynne",
-      "tracks": 1,
-      "years": {
-        "2026": 2
       }
     },
     {
@@ -10740,19 +10829,6 @@
       "tracks": 1,
       "years": {
         "2024": 2
-      }
-    },
-    {
-      "count": 2,
-      "first": "2021-03-27",
-      "id": "181bsRPaVXVlUKXrxwZfHK",
-      "image": "https://i.scdn.co/image/ab6761610000517465a9ac943abab7c9935ea282",
-      "last": "2021-04-13",
-      "ms": 322860,
-      "name": "Megan Thee Stallion",
-      "tracks": 1,
-      "years": {
-        "2021": 2
       }
     },
     {
@@ -12490,6 +12566,19 @@
     },
     {
       "count": 1,
+      "first": "2026-12-31",
+      "id": "5ct8AlcDgWMp4O25vbcjpC",
+      "image": "https://i.scdn.co/image/ab67616100005174cd219b884bd0120e8cde48bc",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Assassin's Creed",
+      "tracks": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "count": 1,
       "first": "2026-03-17",
       "id": "31CS3BVHi90UvNwVw2zEnN",
       "image": "https://i.scdn.co/image/ab67616100005174f8f248694759415f6d17462b",
@@ -12512,6 +12601,19 @@
       "tracks": 1,
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "count": 1,
+      "first": "2026-12-31",
+      "id": "1eMmoIprPDWeFdB1FxU6ZV",
+      "image": "https://i.scdn.co/image/ab676161000051744092a065cc77d1a7ed615b54",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Au/Ra",
+      "tracks": 1,
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -12958,19 +13060,6 @@
     },
     {
       "count": 1,
-      "first": "2026-04-27",
-      "id": "3wcj11K77LjEY1PkEazffa",
-      "image": "https://i.scdn.co/image/ab67616100005174b4e44d0f4e3e47af2cf06f3f",
-      "last": "2026-04-27",
-      "ms": 159124,
-      "name": "Burna Boy",
-      "tracks": 1,
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "count": 1,
       "first": "2026-01-21",
       "id": "2vjeuQwzSP5ErC1S41gONX",
       "image": "https://i.scdn.co/image/ab676161000051743c6a121a9f2ce9015fefdad1",
@@ -13055,19 +13144,6 @@
       "last": "2026-11-03",
       "ms": 0,
       "name": "Capital Cities",
-      "tracks": 1,
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "count": 1,
-      "first": "2026-12-08",
-      "id": "4kYSro6naA4h99UJvo89HB",
-      "image": "https://i.scdn.co/image/ab67616100005174a23286f24edd4a7dbdc6311d",
-      "last": "2026-12-08",
-      "ms": 0,
-      "name": "Cardi B",
       "tracks": 1,
       "years": {
         "2026": 1
@@ -13940,6 +14016,19 @@
     },
     {
       "count": 1,
+      "first": "2027-01-01",
+      "id": "0jIWKlfmD4Ew7HeVVrq03g",
+      "image": "https://i.scdn.co/image/ab67616100005174169c54cbb8fddb9c4d62845c",
+      "last": "2027-01-01",
+      "ms": 0,
+      "name": "Elyanna",
+      "tracks": 1,
+      "years": {
+        "2027": 1
+      }
+    },
+    {
+      "count": 1,
       "first": "2024-10-07",
       "id": "76epfImetf9M3joFnNTrlJ",
       "image": "https://i.scdn.co/image/ab67616100005174ef3684a96288f0705f4e018b",
@@ -14638,19 +14727,6 @@
     },
     {
       "count": 1,
-      "first": "2026-12-20",
-      "id": "3nqS8jzqmsPKFJTp0BOIel",
-      "image": "https://i.scdn.co/image/ab67616100005174f4d9ec31f98d559d7918b21d",
-      "last": "2026-12-20",
-      "ms": 0,
-      "name": "Ikky",
-      "tracks": 1,
-      "years": {
-        "2026": 1
-      }
-    },
-    {
-      "count": 1,
       "first": "2021-01-31",
       "id": "0IXo2RN5Z2J7T6W1oyrBWX",
       "image": "https://i.scdn.co/image/ab67616100005174c2f50a4a4f022ec127ac7892",
@@ -14894,19 +14970,6 @@
       "tracks": 1,
       "years": {
         "2020": 1
-      }
-    },
-    {
-      "count": 1,
-      "first": "2026-12-23",
-      "id": "19k8AgwwTSxeaxkOuCQEJs",
-      "image": "https://i.scdn.co/image/ab6761610000517442541adf960bdf295dc0cd98",
-      "last": "2026-12-23",
-      "ms": 0,
-      "name": "Jelly Roll",
-      "tracks": 1,
-      "years": {
-        "2026": 1
       }
     },
     {
@@ -15568,6 +15631,32 @@
     },
     {
       "count": 1,
+      "first": "2027-01-01",
+      "id": "6eXZu6O7nAUA5z6vLV8NKI",
+      "image": "https://i.scdn.co/image/ab67616100005174a22264dfbad2d96ffc6ee2e0",
+      "last": "2027-01-01",
+      "ms": 0,
+      "name": "Little Simz",
+      "tracks": 1,
+      "years": {
+        "2027": 1
+      }
+    },
+    {
+      "count": 1,
+      "first": "2026-12-31",
+      "id": "4xRYI6VqpkE3UwrDrAZL8L",
+      "image": "https://i.scdn.co/image/ab676161000051744309e7be1610df9a1fd34793",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Logic",
+      "tracks": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "count": 1,
       "first": "2024-05-20",
       "id": "6ltzsmQQbmdoHHbLZ4ZN25",
       "image": "https://i.scdn.co/image/ab676161000051740d4d3bb72e9375017fd94f71",
@@ -16002,6 +16091,19 @@
       "tracks": 1,
       "years": {
         "2024": 1
+      }
+    },
+    {
+      "count": 1,
+      "first": "2026-12-31",
+      "id": "2NM1t8dMvgeu9Lfl06574g",
+      "image": "https://i.scdn.co/image/ab67616100005174d6f9ea09ff4dbf759e7814b0",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Mishaal Tamer",
+      "tracks": 1,
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -17482,6 +17584,19 @@
     },
     {
       "count": 1,
+      "first": "2027-01-01",
+      "id": "7vXDAI8JwjW531ouMGbfcp",
+      "image": "https://i.scdn.co/image/ab6761610000517443f8f52ac55da2d54fc8fdca",
+      "last": "2027-01-01",
+      "ms": 0,
+      "name": "TINI",
+      "tracks": 1,
+      "years": {
+        "2027": 1
+      }
+    },
+    {
+      "count": 1,
       "first": "2021-08-06",
       "id": "0PFtn5NtBbbUNbU9EAmIWF",
       "image": "https://i.scdn.co/image/ab67616100005174a59a5bcab211f964fe9bfb06",
@@ -17943,6 +18058,19 @@
       "tracks": 1,
       "years": {
         "2021": 1
+      }
+    },
+    {
+      "count": 1,
+      "first": "2026-12-31",
+      "id": "6064pL9Hu3Wx2bwJMeOx6o",
+      "image": "https://i.scdn.co/image/ab676161000051744acbf7be9806096fc323c26f",
+      "last": "2026-12-31",
+      "ms": 0,
+      "name": "Tomine Harket",
+      "tracks": 1,
+      "years": {
+        "2026": 1
       }
     },
     {
@@ -19699,5 +19827,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-30T21:46:30.424716+00:00"
+  "generated_at": "2026-12-31T21:41:03.561938+00:00"
 }
