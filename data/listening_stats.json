@@ -801,7 +801,7 @@
       "track_id": "5frMgt4jqRGJk3yMKfqOyl"
     }
   ],
-  "generated_at": "2026-12-31T21:40:01.825983+00:00",
+  "generated_at": "2027-01-01T21:54:20.140791+00:00",
   "milestone": {
     "next": null,
     "reached": [
@@ -813,7 +813,7 @@
       5000,
       10000
     ],
-    "total": 67384
+    "total": 67413
   },
   "since": "2019-09-05T13:21:59Z",
   "streak": 15,
@@ -842,6 +842,14 @@
       "count": 3,
       "name": "Let's Hurt Tonight",
       "track_id": "05sCp83gcMm1iecYydKJS3"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 3,
+      "name": "Didn't I",
+      "track_id": "2IpeTEPICyB66jjg2hU4Vg"
     },
     {
       "artists": [
@@ -890,6 +898,14 @@
         "OneRepublic"
       ],
       "count": 3,
+      "name": "All We Are",
+      "track_id": "1Jx69b09LKTuBQxkEiFfVX"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 3,
       "name": "Lift Me Up",
       "track_id": "0x7oCog91UWqiYJQEee3uK"
     },
@@ -916,14 +932,6 @@
       "count": 3,
       "name": "In Other Words",
       "track_id": "5PXJtvL22ZCxvXilaqCwxA"
-    },
-    {
-      "artists": [
-        "OneRepublic"
-      ],
-      "count": 2,
-      "name": "Didn't I",
-      "track_id": "2IpeTEPICyB66jjg2hU4Vg"
     },
     {
       "artists": [
@@ -972,6 +980,14 @@
       "count": 2,
       "name": "You Can't Stop This",
       "track_id": "15ugBBMTmevxMc2WSbRULC"
+    },
+    {
+      "artists": [
+        "Justin Bieber"
+      ],
+      "count": 2,
+      "name": "Love Yourself",
+      "track_id": "50kpGaPAhYJ3sGmk6vplg0"
     },
     {
       "artists": [
@@ -1042,8 +1058,8 @@
         "OneRepublic"
       ],
       "count": 2,
-      "name": "All We Are",
-      "track_id": "1Jx69b09LKTuBQxkEiFfVX"
+      "name": "Someone To Save You",
+      "track_id": "1mXiSrqOdR09yT43TwkSLh"
     },
     {
       "artists": [
@@ -1130,6 +1146,14 @@
         "LANY"
       ],
       "count": 2,
+      "name": "Thick And Thin",
+      "track_id": "3D110t9ctcoOoylXsc3iR8"
+    },
+    {
+      "artists": [
+        "LANY"
+      ],
+      "count": 2,
       "name": "Sugar & Cinnamon",
       "track_id": "1I8WriGDeR8LrsYDNB554B"
     },
@@ -1140,6 +1164,14 @@
       "count": 2,
       "name": "Act My Age",
       "track_id": "5UkRlF0Xidx4JJ5ph4za6c"
+    },
+    {
+      "artists": [
+        "LANY"
+      ],
+      "count": 2,
+      "name": "Stuck",
+      "track_id": "0GfWxo8gFJKgQ96tBrq3qo"
     },
     {
       "artists": [
@@ -1190,38 +1222,6 @@
       "count": 2,
       "name": "Lucky Strike",
       "track_id": "4rpzPAbwJboZQw2p9T5T3f"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 2,
-      "name": "Beautiful Goodbye",
-      "track_id": "0ehxWIhybOYQ3acRhmcNVF"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 2,
-      "name": "Daylight",
-      "track_id": "1NNAI51EuoRWw1ydX1zV7S"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 2,
-      "name": "Love Somebody",
-      "track_id": "5H0ajL4EHsrcAEGESo2Lzx"
-    },
-    {
-      "artists": [
-        "Maroon 5"
-      ],
-      "count": 2,
-      "name": "Animals",
-      "track_id": "6R68hi6blw52Kg73DzICnM"
     }
   ]
 }

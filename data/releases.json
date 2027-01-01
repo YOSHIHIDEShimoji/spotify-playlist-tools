@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:42:56.134640+00:00",
+  "generated_at": "2027-01-01T21:57:05.072251+00:00",
   "items": [
     {
       "album_id": "4OTgX2HbQdGXQZqr2zglA2",
@@ -9,8 +9,41 @@
       "artist_id": "1h6Cn3P4NGzXbaXidqURXs",
       "class": "western",
       "image": "https://i.scdn.co/image/ab67616d000048513e5b7cf9f0074bc7458648a6",
+      "is_new": false,
+      "release_date": "2027-01-01"
+    },
+    {
+      "album_id": "5QgJPwDLxQuC20fI5eRs9j",
+      "album_name": "Glimmer",
+      "album_type": "single",
+      "artist": "Beverly",
+      "artist_id": "5AJRsYTgSVuUTT2SbhLLxu",
+      "class": "japanese",
+      "image": "https://i.scdn.co/image/ab67616d00004851e481c5188a9f3a3359ea7562",
       "is_new": true,
       "release_date": "2027-01-01"
+    },
+    {
+      "album_id": "6WWDY48JGfOySfdpqcSc9K",
+      "album_name": "petal – the complete live album",
+      "album_type": "album",
+      "artist": "Ariana Grande",
+      "artist_id": "66CXWjxzNUsdJxJ2JdwvnR",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d00004851a3e56530fc5ca5705852abb1",
+      "is_new": true,
+      "release_date": "2027-01-01"
+    },
+    {
+      "album_id": "0HSljgpd946bo9b0umHlKT",
+      "album_name": "Ride All Night",
+      "album_type": "single",
+      "artist": "Lainey Wilson",
+      "artist_id": "6tPHARSq45lQ8BSALCfkFC",
+      "class": "western",
+      "image": "https://i.scdn.co/image/ab67616d000048517601049501dca0f4b4ef4c44",
+      "is_new": true,
+      "release_date": "2026-12-31"
     },
     {
       "album_id": "5apspe4HvXIaX094tAh2tM",
@@ -121,61 +154,6 @@
       "image": "https://i.scdn.co/image/ab67616d00004851d8cd5389c7160cb76f421a6f",
       "is_new": false,
       "release_date": "2026-12-20"
-    },
-    {
-      "album_id": "78m22c2DtZPPiELvsTdwvj",
-      "album_name": "Last Song We Danced To",
-      "album_type": "single",
-      "artist": "Cheat Codes",
-      "artist_id": "7DMveApC7UnC2NPfPvlHSU",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d0000485120913579e6825e3b9dd864c2",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "5zCmbgr18xJ0S4bVGgAHRw",
-      "album_name": "Something Good",
-      "album_type": "single",
-      "artist": "Obongjayar",
-      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851c38aaf2ebe3718699c835db5",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "5ukyThnm68jtpVykT1eG0u",
-      "album_name": "Way To Go (Alan Walker Remix)",
-      "album_type": "single",
-      "artist": "Empire Of The Sun",
-      "artist_id": "67hb7towEyKvt5Z8Bx306c",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851e9ffdebe9055c99d594ce48b",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "4E6Leh0Mz5D9ik4G7wlM4o",
-      "album_name": "Conscience (feat. Tekitha) [MEDUZA & Ale De Tuglie Remix]",
-      "album_type": "single",
-      "artist": "Armand Van Helden",
-      "artist_id": "3cQA9WH8liZfeja1DxcDYE",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d00004851144416ff1d7dcbb6b5b22e88",
-      "is_new": false,
-      "release_date": "2026-12-18"
-    },
-    {
-      "album_id": "3PtsVImJvWzoEeaCZJA0r4",
-      "album_name": "Light Year",
-      "album_type": "single",
-      "artist": "The Chainsmokers",
-      "artist_id": "69GGBxA162lTqCwzJG5jLp",
-      "class": "western",
-      "image": "https://i.scdn.co/image/ab67616d000048519830d0a7507def650e811af9",
-      "is_new": false,
-      "release_date": "2026-12-18"
     }
   ]
 }

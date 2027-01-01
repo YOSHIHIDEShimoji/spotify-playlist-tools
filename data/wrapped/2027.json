@@ -1,21 +1,29 @@
 {
   "months": [
     {
-      "count": 27,
+      "count": 56,
       "month": "2027-01"
     }
   ],
   "ms": 0,
-  "new_tracks": 0,
+  "new_tracks": 1,
   "peak": {
     "dow": 4,
     "hour": 0
   },
-  "plays": 27,
+  "plays": 56,
   "top_artists": [
     {
-      "count": 9,
+      "count": 17,
       "name": "OneRepublic"
+    },
+    {
+      "count": 4,
+      "name": "Justin Bieber"
+    },
+    {
+      "count": 3,
+      "name": "Ed Sheeran"
     },
     {
       "count": 2,
@@ -23,11 +31,27 @@
     },
     {
       "count": 2,
-      "name": "Justin Bieber"
+      "name": "Charlie Puth"
     },
     {
-      "count": 1,
-      "name": "Ed Sheeran"
+      "count": 2,
+      "name": "Shawn Mendes"
+    },
+    {
+      "count": 2,
+      "name": "Coldplay"
+    },
+    {
+      "count": 2,
+      "name": "Owl City"
+    },
+    {
+      "count": 2,
+      "name": "Carly Rae Jepsen"
+    },
+    {
+      "count": 2,
+      "name": "LANY"
     },
     {
       "count": 1,
@@ -68,30 +92,6 @@
     {
       "count": 1,
       "name": "Maroon 5"
-    },
-    {
-      "count": 1,
-      "name": "YUNGBLUD"
-    },
-    {
-      "count": 1,
-      "name": "The Kid LAROI"
-    },
-    {
-      "count": 1,
-      "name": "Bruno Mars"
-    },
-    {
-      "count": 1,
-      "name": "Matt Hansen"
-    },
-    {
-      "count": 1,
-      "name": "Charlie Puth"
-    },
-    {
-      "count": 1,
-      "name": "Shawn Mendes"
     }
   ],
   "top_tracks": [
@@ -110,6 +110,31 @@
       "count": 2,
       "name": "Room For You",
       "track_id": "0ZR0D8BOyH1b8vtrSnA5Xu"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "name": "Sunshine",
+      "track_id": "7qKIbKpRqsDoXG5vMK6fuT"
+    },
+    {
+      "artists": [
+        "Owl City",
+        "Carly Rae Jepsen"
+      ],
+      "count": 2,
+      "name": "Good Time",
+      "track_id": "1kPpge9JDLpcj15qgrPbYX"
+    },
+    {
+      "artists": [
+        "OneRepublic"
+      ],
+      "count": 2,
+      "name": "All These Things",
+      "track_id": "5SlNjNaibdMLveJPYqAAaE"
     },
     {
       "artists": [
@@ -235,30 +260,6 @@
       "count": 1,
       "name": "Preacher",
       "track_id": "5ESl7nKS7eZDMkH4hfXY7r"
-    },
-    {
-      "artists": [
-        "Bruno Mars"
-      ],
-      "count": 1,
-      "name": "Just the Way You Are",
-      "track_id": "47Slg6LuqLaX0VodpSCvPt"
-    },
-    {
-      "artists": [
-        "Matt Hansen"
-      ],
-      "count": 1,
-      "name": "CHEMICALS",
-      "track_id": "2XMXsM29VG71gcKokMtsK5"
-    },
-    {
-      "artists": [
-        "Charlie Puth"
-      ],
-      "count": 1,
-      "name": "The Way I Am",
-      "track_id": "6qNALlmZa1ESnCxJmXE1K9"
     }
   ],
   "year": "2027"
